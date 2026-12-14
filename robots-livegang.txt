@@ -1,0 +1,6 @@
+# Bij livegang hernoemen naar robots.txt
+User-agent: *
+Allow: /
+Disallow: /go/
+
+Sitemap: https://sfeerlichtgids.nl/sitemap.xml

@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/go/:path*",
+      "destination": "https://www.meerdanlicht.nl/:path*?utm_source=sfeerlichtgids&utm_medium=affiliate&utm_campaign=hanglamp-eettafel",
+      "permanent": false
+    }
+  ]
+}

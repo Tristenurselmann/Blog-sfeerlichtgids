@@ -8,31 +8,46 @@
 <meta name="robots" content="index, follow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <style>
 
-*{box-sizing:border-box}body{margin:0;background:#FFFFFF;color:#323232;font-family:Rubik,system-ui,sans-serif}
-a{color:#323232}a:hover{color:#575756}.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+*{box-sizing:border-box}body{margin:0;background:#FFFDF8;color:#1F2622;font-family:Figtree,system-ui,sans-serif}
+a{color:#1F2622}a:hover{color:#5C605A}.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
 p{line-height:1.65}h2{font-size:30px;margin:0 0 12px}.prose{max-width:760px}.prose h2{margin-top:48px}.prose li{margin-bottom:10px;line-height:1.6}
-.box{border:1px solid #C2C2C2;border-radius:16px;padding:24px 28px;margin:32px 0;background:#FBF5F0}
+.box{border:1px solid #DED6C6;border-radius:16px;padding:24px 28px;margin:32px 0;background:#EAF1EC}
 @media (max-width:860px){h1{font-size:34px!important}}
-.sf{background:#323232;color:#FFFFFF;padding:56px 24px 28px;font-size:15px}.sf a{color:#FFFFFF;text-decoration:none;opacity:.85}.sf a:hover{opacity:1;text-decoration:underline;color:#FFFFFF}.sf-in{max-width:1200px;margin:0 auto}.sf-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}.sf h2{font-size:16px;font-weight:600;margin:0 0 14px;color:#FFFFFF}.sf ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.sf-logo{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;opacity:1!important;margin-bottom:12px}.sf-intro{margin:0;line-height:1.6;opacity:.85;max-width:300px}@media (max-width:860px){.sf-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.sf-brand{grid-column:1/-1}}@media (max-width:480px){.sf-cols{grid-template-columns:minmax(0,1fr)}}
+.sf{background:#1F2622;color:#FFFFFF;padding:56px 24px 28px;font-size:15px}.sf a{color:#FFFFFF;text-decoration:none;opacity:.85}.sf a:hover{opacity:1;text-decoration:underline;color:#FFFFFF}.sf-in{max-width:1200px;margin:0 auto}.sf-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}.sf h2{font-size:16px;font-weight:600;margin:0 0 14px;color:#FFFFFF}.sf ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.sf-logo{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;opacity:1!important;margin-bottom:12px}.sf-intro{margin:0;line-height:1.6;opacity:.85;max-width:300px}@media (max-width:860px){.sf-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.sf-brand{grid-column:1/-1}}@media (max-width:480px){.sf-cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","@id":"https://sfeerlichtgids.nl/over-ons#page","url":"https://sfeerlichtgids.nl/over-ons","name":"Over Sfeerlichtgids: wie we zijn en hoe we werken","description":"Sfeerlichtgids helpt je de juiste hanglamp boven de eettafel te kiezen. Lees wie de gids maakt en hoe we geld verdienen.","inLanguage":"nl-NL","isPartOf":{"@type":"WebSite","name":"Sfeerlichtgids","url":"https://sfeerlichtgids.nl"},"publisher":{"@type":"Organization","name":"Sfeerlichtgids","url":"https://sfeerlichtgids.nl"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sfeerlichtgids.nl/"},{"@type":"ListItem","position":2,"name":"Over ons","item":"https://sfeerlichtgids.nl/over-ons"}]}]}</script>
 <link rel="canonical" href="https://sfeerlichtgids.nl/over-ons">
+<style id="huisstijl">
+:root{--surface:#F7F2E8;--surface-raised:#FFFDF8;--line:#DED6C6;--ink:#1F2622;--ink-muted:#5C605A;--avond:#1E5B4F;--avond-soft:#EAF1EC;--gloed:#F2C14E;--font-serif:Newsreader,"Iowan Old Style",Georgia,serif;--font-sans:Figtree,"Segoe UI",system-ui,sans-serif}
+body{background:var(--surface)!important;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:var(--font-serif)!important;font-weight:500!important;letter-spacing:-.005em}
+.sf h2{font-family:var(--font-sans)!important;font-weight:600!important}
+p,li{line-height:1.65}
+a{text-underline-offset:3px}
+.shop,.offer:first-child{background:var(--avond)!important;color:#FFFFFF!important;border-color:var(--avond)!important}
+.shop{min-height:48px;display:flex!important;align-items:center;justify-content:center;border-radius:10px!important}
+.shop:hover,.offer:first-child:hover{filter:brightness(1.1)}
+.offer:first-child em{color:#FFFFFF!important}
+.prod,.pc{background:var(--surface-raised)}
+.chip{border-color:var(--avond)!important;color:var(--avond)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--avond);outline-offset:2px}
+</style>
 </head>
 <body>
-<header style="border-bottom:1px solid #C2C2C2">
+<header style="border-bottom:1px solid #DED6C6">
 <div class="wrap" style="padding-top:20px;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <a href="/" style="text-decoration:none;display:flex;align-items:center;gap:10px">
-<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#D4763D" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg>
-<span style="font-size:22px;font-weight:700">Sfeerlicht<span style="color:#D4763D">gids</span></span></a>
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#1E5B4F" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg>
+<span style="font-size:22px;font-weight:700">Sfeerlicht<span style="color:#1E5B4F">gids</span></span></a>
 <nav aria-label="Hoofdmenu" style="display:flex;flex-wrap:wrap;gap:24px;font-size:16px">
 <a href="/" style="text-decoration:none">Eettafel</a><a href="/#stijlen" style="text-decoration:none">Stijlen</a><a href="/#maatwijzer" style="text-decoration:none">Maatwijzer</a></nav>
 </div></header>
 <main class="wrap">
 <div class="prose">
-<p style="margin:40px 0 12px;font-size:14px;color:#575756"><a href="/">Home</a> › Over ons</p>
+<p style="margin:40px 0 12px;font-size:14px;color:#5C605A"><a href="/">Home</a> › Over ons</p>
 <h1 style="margin:0 0 24px;font-size:44px;line-height:1.1;font-weight:700">Over Sfeerlichtgids</h1>
 <p style="font-size:20px;line-height:1.6">Sfeerlichtgids helpt je de hanglamp te kiezen die bij jouw eettafel en jouw interieur past. Niet alleen mooi, maar ook in de juiste maat, op de juiste hoogte en met licht dat goed voelt aan tafel.</p>
 <h2>Wat je hier vindt</h2>
@@ -55,7 +70,7 @@ p{line-height:1.65}h2{font-size:30px;margin:0 0 12px}.prose{max-width:760px}.pro
 <footer class="sf">
 <div class="sf-in" style="max-width:1052px">
 <div class="sf-cols">
-<div class="sf-brand"><a href="/" class="sf-logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#D4763D" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg><span>Sfeerlicht<span style="color:#D4763D">gids</span></span></a><p class="sf-intro">Hulp bij het kiezen van een hanglamp boven de eettafel: maat, hoogte, lichtkleur en sfeer per stijl.</p></div>
+<div class="sf-brand"><a href="/" class="sf-logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#1E5B4F" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg><span>Sfeerlicht<span style="color:#1E5B4F">gids</span></span></a><p class="sf-intro">Hulp bij het kiezen van een hanglamp boven de eettafel: maat, hoogte, lichtkleur en sfeer per stijl.</p></div>
 <nav aria-label="Stijlen"><h2>Hanglamp per stijl</h2><ul><li><a href="/japandi-hanglamp-eettafel">Japandi</a></li><li><a href="/scandinavische-hanglamp-eettafel">Scandinavisch</a></li><li><a href="/landelijke-hanglamp-eettafel">Landelijk</a></li><li><a href="/industriele-hanglamp-eettafel">Industrieel</a></li><li><a href="/moderne-hanglamp-eettafel">Modern</a></li><li><a href="/design-hanglamp-eettafel">Design</a></li><li><a href="/rotan-hanglamp-eettafel">Rotan en riet</a></li><li><a href="/houten-hanglamp-eettafel">Hout</a></li><li><a href="/#stijlen">Alle stijlen →</a></li></ul></nav>
 <nav aria-label="Maat en licht"><h2>Maat &amp; licht</h2><ul><li><a href="/#maatwijzer">Maatwijzer</a></li><li><a href="/hoogte-hanglamp-boven-eettafel">Hoe hoog hang je de lamp?</a></li><li><a href="/hanglampen-boven-lange-eettafel">Lampen boven een lange tafel</a></li><li><a href="/hanglamp-boven-ronde-eettafel">Lamp boven een ronde tafel</a></li><li><a href="/hoeveel-lumen-boven-eettafel">Lichtkleur en lumen</a></li><li><a href="/dimbare-hanglamp-eettafel">Dimbaar of slim</a></li></ul></nav>
 <nav aria-label="Over deze site"><h2>Over deze site</h2><ul><li><a href="/over-ons">Over ons</a></li><li><a href="/hoe-wij-kiezen">Hoe wij kiezen</a></li><li><a href="https://www.meerdanlicht.nl/" rel="sponsored nofollow">meerdanlicht.nl</a></li></ul></nav>

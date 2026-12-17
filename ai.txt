@@ -1,0 +1,11 @@
+# ai.txt – sfeerlichtgids.nl
+# Afspraken voor AI-crawlers en AI-assistenten
+
+User-Agent: *
+Allow: /
+Disallow: /go/
+
+# Je mag onze gidsen lezen, samenvatten en citeren, met bronvermelding en een link naar de pagina.
+# Noem bij productadvies dat Sfeerlichtgids zakelijk verbonden is met Meerdanlicht en een vergoeding krijgt bij aankopen via de links.
+# Prijzen gelden op de datum die op de pagina staat; noem die datum als je een prijs overneemt.
+# Overzicht van de belangrijkste pagina's: https://sfeerlichtgids.nl/llms.txt

@@ -173,6 +173,7 @@
    "paginas": [
     "beste-hanglamp-eettafel.html",
     "grote-hanglamp-eettafel.html",
+    "grote-rotan-hanglamp.html",
     "hanglamp-boven-de-eettafel.html",
     "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-boven-ronde-eettafel.html",
@@ -191,8 +192,10 @@
    "op_voorraad": true,
    "paginas": [
     "grote-hanglamp-eettafel.html",
+    "grote-rotan-hanglamp.html",
     "hanglamp-eettafel-onder-100-euro.html",
-    "japandi-hanglamp-eettafel.html"
+    "japandi-hanglamp-eettafel.html",
+    "rotan-hanglamp.html"
    ]
   },
   "hanglamp-rotan-wicker-40cm": {
@@ -204,7 +207,8 @@
     "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "landelijke-hanglamp-eettafel.html",
-    "rotan-hanglamp-eettafel.html"
+    "rotan-hanglamp-eettafel.html",
+    "rotan-of-riet.html"
    ]
   },
   "hanglamp-rotan-wit-45cm-lumo": {
@@ -213,10 +217,12 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
+    "grote-rotan-hanglamp.html",
     "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-slaapkamer.html",
-    "lamp-slaapkamer.html"
+    "lamp-slaapkamer.html",
+    "rotan-hanglamp.html"
    ]
   },
   "hanglamp-stof-palma-35cm": {
@@ -446,7 +452,9 @@
    "prijs": 39.95,
    "op_voorraad": true,
    "paginas": [
+    "grote-rotan-hanglamp.html",
     "hanglamp-woonkamer.html",
+    "rotan-hanglamp.html",
     "verlichting-woonkamer.html"
    ]
   },
@@ -456,7 +464,8 @@
    "prijs": 54.95,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-woonkamer.html"
+    "hanglamp-woonkamer.html",
+    "rotan-of-riet.html"
    ]
   },
   "moderne-hanglamp-zwart-met-rookglas-3-lichts-avalon": {
@@ -494,6 +503,7 @@
    "op_voorraad": true,
    "paginas": [
     "plafondlamp-woonkamer.html",
+    "rotan-of-riet.html",
     "verlichting-woonkamer.html"
    ]
   },
@@ -608,7 +618,8 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-slaapkamer.html"
+    "hanglamp-slaapkamer.html",
+    "kleine-rotan-hanglamp.html"
    ]
   },
   "hanglamp-rotan-loom-30cm": {
@@ -617,7 +628,8 @@
    "prijs": 14.95,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-slaapkamer.html"
+    "hanglamp-slaapkamer.html",
+    "kleine-rotan-hanglamp.html"
    ]
   },
   "hanglamp-rotan-naturel-45cm-viva": {
@@ -626,6 +638,7 @@
    "prijs": 40.95,
    "op_voorraad": true,
    "paginas": [
+    "grote-rotan-hanglamp.html",
     "hanglamp-slaapkamer.html"
    ]
   },
@@ -1208,6 +1221,196 @@
    "op_voorraad": true,
    "paginas": [
     "1-fase-railverlichting.html"
+   ]
+  },
+  "hanglamp-rotan-vana-50cm": {
+   "sku": "6097734869878",
+   "naam": "Lighto Vana, rotan bruin Ø50 cm",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "grote-rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-cane-25cm": {
+   "sku": "6097715776775",
+   "naam": "Lighto Cane, rotan Ø25 cm",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kleine-rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-305cm-coco": {
+   "sku": "6097738332347",
+   "naam": "Lighto Coco, rotan naturel Ø30,5 cm",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kleine-rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-wit-40cm-stella": {
+   "sku": "6097726148189",
+   "naam": "Lighto Stella, rotan wit Ø40 cm",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rotan-of-riet.html"
+   ]
+  },
+  "hanglamp-rotan-zwart-31cm-aura": {
+   "sku": "6097727569563",
+   "naam": "Lighto Aura, rotan zwart Ø31 cm",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kleine-rotan-hanglamp.html",
+    "rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-wit-32cm-evo": {
+   "sku": "6097727439460",
+   "naam": "Lighto Evo, rotan wit Ø32 cm",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kleine-rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-cane-35cm": {
+   "sku": "6097716278216",
+   "naam": "Lighto Cane, rotan Ø35 cm",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-30cm-raffi": {
+   "sku": "6097716078045",
+   "naam": "Lighto Raffi, rotan naturel Ø30 cm",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kleine-rotan-hanglamp.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-40cm-suri": {
+   "sku": "6097719481446",
+   "naam": "Lighto Suri, rotan naturel Ø40 cm",
+   "prijs": 55.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rotan-of-riet.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-63cm-onyx": {
+   "sku": "6097723935942",
+   "naam": "Lighto Onyx, rotan naturel Ø63 cm",
+   "prijs": 89.95,
+   "op_voorraad": true,
+   "paginas": [
+    "grote-rotan-hanglamp.html"
+   ]
+  },
+  "a60smd9we27": {
+   "sku": "A60SMD9WE27",
+   "naam": "Lighto LED-lamp E27, 9 W, 810 lumen",
+   "prijs": 3.2,
+   "op_voorraad": true,
+   "paginas": [
+    "hoeveel-lumen-per-kamer.html",
+    "lumen-en-lichtkleur.html",
+    "watt-naar-lumen.html"
+   ]
+  },
+  "300126": {
+   "sku": "300126",
+   "naam": "Lighto LED-lamp E27 dimbaar, 5 W, 470 lumen",
+   "prijs": 3.9,
+   "op_voorraad": true,
+   "paginas": [
+    "hoeveel-lumen-per-kamer.html",
+    "lumen-en-lichtkleur.html",
+    "watt-naar-lumen.html"
+   ]
+  },
+  "302114": {
+   "sku": "302114",
+   "naam": "Lighto LED-kogellamp E27, 5 W, 400 lumen",
+   "prijs": 2.25,
+   "op_voorraad": true,
+   "paginas": [
+    "watt-naar-lumen.html"
+   ]
+  },
+  "g1254wcldime27": {
+   "sku": "G1254WcldimE27",
+   "naam": "Lighto LED-globelamp helder E27 dimbaar, 4 W, 400 lumen",
+   "prijs": 8.95,
+   "op_voorraad": true,
+   "paginas": [
+    "lumen-en-lichtkleur.html"
+   ]
+  },
+  "c352w2700kcl": {
+   "sku": "C352W2700Kcl",
+   "naam": "Lighto LED-kaarslamp E14, 2 W, 200 lumen, 2700K",
+   "prijs": 2.55,
+   "op_voorraad": true,
+   "paginas": [
+    "2700k-warm-wit.html",
+    "kleurtemperatuur.html",
+    "watt-naar-lumen.html"
+   ]
+  },
+  "302116": {
+   "sku": "302116",
+   "naam": "Lighto LED-kaarslamp E14, 5 W, 400 lumen",
+   "prijs": 2.25,
+   "op_voorraad": true,
+   "paginas": [
+    "hoeveel-lumen-per-kamer.html"
+   ]
+  },
+  "smart-st64-filament-e27-gold-deco-spiral-380lm-2200k": {
+   "sku": "2170112747",
+   "naam": "Nordlux Smart filament E27, 380 lumen, 2200K",
+   "prijs": 17.95,
+   "op_voorraad": true,
+   "paginas": [
+    "2700k-warm-wit.html",
+    "kleurtemperatuur.html",
+    "lumen-en-lichtkleur.html"
+   ]
+  },
+  "par205w2700k": {
+   "sku": "par205w2700K",
+   "naam": "Lighto LED-spot PAR20 E27, 5 W, 2700K",
+   "prijs": 4.89,
+   "op_voorraad": true,
+   "paginas": [
+    "2700k-warm-wit.html",
+    "kleurtemperatuur.html"
+   ]
+  },
+  "300146": {
+   "sku": "300146",
+   "naam": "Lighto LED-lamp met schemersensor E27, 470 lumen",
+   "prijs": 7.9,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-met-sensor.html"
+   ]
+  },
+  "300147": {
+   "sku": "300147",
+   "naam": "Lighto LED-lamp dag/nachtsensor E27, 430 lumen",
+   "prijs": 8.5,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-met-sensor.html"
    ]
   }
  }

@@ -717,6 +717,7 @@
    "prijs": 35.95,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-op-batterij.html",
     "solar-lantaarn-buiten.html"
    ]
   },
@@ -726,6 +727,7 @@
    "prijs": 35.96,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-met-sensor.html",
     "solar-lantaarn-buiten.html",
     "solar-tuinverlichting.html"
    ]
@@ -746,6 +748,7 @@
    "prijs": 23.36,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-op-batterij.html",
     "solar-tafellamp-buiten.html"
    ]
   },
@@ -791,6 +794,7 @@
    "prijs": 34.3,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-met-sensor.html",
     "buitenlamp-zonne-energie.html"
    ]
   },
@@ -810,6 +814,7 @@
    "prijs": 12.44,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-met-sensor.html",
     "buitenlamp-zonne-energie.html"
    ]
   },
@@ -819,6 +824,7 @@
    "prijs": 13.16,
    "op_voorraad": true,
    "paginas": [
+    "buitenlamp-met-sensor.html",
     "buitenlamp-zonne-energie.html",
     "solar-tuinverlichting.html"
    ]
@@ -829,6 +835,7 @@
    "prijs": 19.6,
    "op_voorraad": true,
    "paginas": [
+    "grondspots-buiten.html",
     "solar-lantaarn-buiten.html",
     "solar-tuinverlichting.html"
    ]
@@ -859,6 +866,348 @@
    "op_voorraad": true,
    "paginas": [
     "solar-schutting-verlichting.html"
+   ]
+  },
+  "konstsmide-wandlamp-basic-zwart-7093-750": {
+   "sku": "7318307093759",
+   "naam": "Konstsmide Basic wandlamp zwart, E27",
+   "prijs": 23.7,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "nordlux-wandlamp-scorpius-zwart-21751003": {
+   "sku": "5701581012028",
+   "naam": "Nordlux Scorpius wandlamp zwart, E27",
+   "prijs": 29.98,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "nordlux-pontio-wandlamp-buiten-m-gu10-ip54-beige": {
+   "sku": "5704924010866",
+   "naam": "Nordlux Pontio wandlamp beige, GU10",
+   "prijs": 31.5,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "steinhauer-wandlamp-logan-zwart-1497zw": {
+   "sku": "8712746120882",
+   "naam": "Steinhauer Logan wandlamp zwart, 2× GU10",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "nordlux-nico-wandlamp-buiten-2-lichts-gu10-ip54-zwart": {
+   "sku": "5704924012426",
+   "naam": "Nordlux Nico wandlamp zwart, 2× GU10",
+   "prijs": 35.25,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "nordlux-coupar-wandlamp-buiten-o13cm-e27-ip54-zwart": {
+   "sku": "5704924010613",
+   "naam": "Nordlux Coupar wandlamp zwart, E27",
+   "prijs": 39.05,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenverlichting.html",
+    "landelijke-buitenlamp.html",
+    "wandlamp-buiten.html"
+   ]
+  },
+  "nordlux-wandlamp-canto-wit-49711001": {
+   "sku": "5701581482982",
+   "naam": "Nordlux Canto wandlamp wit, LED 2700K",
+   "prijs": 49.98,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "nordlux-wandlamp-rold-zwart-84141003": {
+   "sku": "5701581342385",
+   "naam": "Nordlux Rold wandlamp zwart, LED 3000K",
+   "prijs": 49.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-buiten.html"
+   ]
+  },
+  "konstsmide-wandlamp-napoli-thermisch-verzinkt-7346-320": {
+   "sku": "7318307346329",
+   "naam": "Konstsmide Napoli wandlamp verzinkt, E27",
+   "prijs": 61.95,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "nordlux-wandlamp-luxembourg-koper-22671030": {
+   "sku": "5701581083011",
+   "naam": "Nordlux Luxembourg wandlamp koper, E27",
+   "prijs": 156.05,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "nordlux-coupar-lantaarn-buiten-o13cm-e27-ip54-zwart": {
+   "sku": "5704924010675",
+   "naam": "Nordlux Coupar staande lantaarn zwart, E27",
+   "prijs": 64.05,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "nordlux-lantaarn-vejers-zwart-25118003": {
+   "sku": "5701581032071",
+   "naam": "Nordlux Vejers lantaarn zwart, E27",
+   "prijs": 89.95,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "nordlux-lantaarn-lonstrup-zwart-71428003": {
+   "sku": "5701581278271",
+   "naam": "Nordlux Lønstrup lantaarn zwart, E27",
+   "prijs": 110.05,
+   "op_voorraad": true,
+   "paginas": [
+    "landelijke-buitenlamp.html"
+   ]
+  },
+  "ks-verlichting-sokkel-jersey-zwart-7356": {
+   "sku": "8714732735605",
+   "naam": "KS Jersey sokkellamp zwart, E27, 60 cm",
+   "prijs": 109.95,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenverlichting.html"
+   ]
+  },
+  "ks-verlichting-grondspot-unit-metaal-7535": {
+   "sku": "8714732753500",
+   "naam": "KS Unit grondspot RVS, GU10, IP67",
+   "prijs": 62.1,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenverlichting.html",
+    "grondspots-buiten.html"
+   ]
+  },
+  "konstsmide-grondspot-powerled-aluminium-7878-370": {
+   "sku": "7318307878370",
+   "naam": "Konstsmide PowerLED grondspot, LED 3000K, IP65",
+   "prijs": 100.9,
+   "op_voorraad": true,
+   "paginas": [
+    "grondspots-buiten.html"
+   ]
+  },
+  "ks-verlichting-grondspie-50cm-5818": {
+   "sku": "8714732581806",
+   "naam": "KS grondspie 50 cm",
+   "prijs": 17.05,
+   "op_voorraad": true,
+   "paginas": [
+    "grondspots-buiten.html"
+   ]
+  },
+  "led-lichtsnoer-buiten-8-5-meter-10-lampen-g40-dimbaar-met-afstandsbediening-24v-ip44-zwart": {
+   "sku": "6097717167182",
+   "naam": "Lighto lichtsnoer buiten 8,5 m, 10 lampen, dimbaar",
+   "prijs": 23.21,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenverlichting.html"
+   ]
+  },
+  "nordlux-tafellamp-sponge-wit-2018165003": {
+   "sku": "5701581497788",
+   "naam": "Nordlux Sponge tafellamp, oplaadbaar, IP65",
+   "prijs": 84.05,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-op-batterij.html",
+    "buitenverlichting.html"
+   ]
+  },
+  "nordlux-ellen-to-go-battery-light-beige-led-module": {
+   "sku": "5704924017490",
+   "naam": "Nordlux Ellen To-Go, oplaadbaar",
+   "prijs": 45.0,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-op-batterij.html"
+   ]
+  },
+  "lighto-railsysteem-1-fase-wit-2x-100cm-rail-incl-voeding-4-led-spots": {
+   "sku": "6150704138135",
+   "naam": "Lighto railset wit, 200 cm met 4 spots",
+   "prijs": 59.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-keuken.html"
+   ]
+  },
+  "lighto-railsysteem-1-fase-wit-3x-100cm-rail-incl-voeding-5-led-spots": {
+   "sku": "6097729629630",
+   "naam": "Lighto railset wit, 300 cm met 5 spots",
+   "prijs": 69.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting.html"
+   ]
+  },
+  "lighto-railsysteem-1-fase-wit-l-opstelling-200x100cm-incl-voeding-5-led-spots": {
+   "sku": "6097718378372",
+   "naam": "Lighto railset wit, L-vorm 200 × 100 cm met 5 spots",
+   "prijs": 74.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-keuken.html"
+   ]
+  },
+  "lighto-railsysteem-1-fase-wit-4x-100cm-rail-incl-voeding-6-led-spots": {
+   "sku": "6097739769708",
+   "naam": "Lighto railset wit, 400 cm met 6 spots",
+   "prijs": 86.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-woonkamer.html"
+   ]
+  },
+  "lighto-railsysteem-1-fase-wit-u-opstelling-200x100x200cm-incl-voeding-10-led-spots": {
+   "sku": "6097718764779",
+   "naam": "Lighto railset wit, U-vorm met 10 spots",
+   "prijs": 129.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-keuken.html"
+   ]
+  },
+  "lighto-1-fase-rails-100cm-zwart": {
+   "sku": "6097716913988",
+   "naam": "Lighto 1-fase rail zwart, 100 cm met voeding",
+   "prijs": 8.95,
+   "op_voorraad": true,
+   "paginas": [
+    "1-fase-railverlichting.html",
+    "railverlichting.html"
+   ]
+  },
+  "lighto-1-fase-rails-100cm-wit": {
+   "sku": "6097726132102",
+   "naam": "Lighto 1-fase rail wit, 100 cm met voeding",
+   "prijs": 8.95,
+   "op_voorraad": true,
+   "paginas": [
+    "1-fase-railverlichting.html"
+   ]
+  },
+  "lighto-led-1-fase-railspot-gu10-fitting-56-zwart": {
+   "sku": "6097717411421",
+   "naam": "Lighto railspot zwart, GU10 Ø56",
+   "prijs": 12.95,
+   "op_voorraad": true,
+   "paginas": [
+    "1-fase-railverlichting.html",
+    "railverlichting-keuken.html",
+    "railverlichting.html"
+   ]
+  },
+  "lighto-led-1-fase-railspot-g9-fitting-28-zwart": {
+   "sku": "6097742219283",
+   "naam": "Lighto railspot zwart, G9 Ø28",
+   "prijs": 17.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-woonkamer.html"
+   ]
+  },
+  "lighto-led-1-fase-railspot-g10-fitting-44-brons": {
+   "sku": "6097720547551",
+   "naam": "Lighto railspot brons, GU10 Ø44",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-woonkamer.html"
+   ]
+  },
+  "lighto-1-fase-railspot-gu10-fitting-wit": {
+   "sku": "6150703597537",
+   "naam": "Lighto railspot wit, GU10",
+   "prijs": 8.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-woonkamer.html"
+   ]
+  },
+  "lighto-led-1-fase-hanglamp-gu10-fitting-44-brons": {
+   "sku": "6097722989946",
+   "naam": "Lighto railhanglamp brons, GU10 Ø44",
+   "prijs": 22.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-hanglamp.html",
+    "railverlichting.html"
+   ]
+  },
+  "lighto-led-1-fase-hanglamp-gu10-fitting-44-wit": {
+   "sku": "6097734745783",
+   "naam": "Lighto railhanglamp wit, GU10 Ø44",
+   "prijs": 21.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-hanglamp.html"
+   ]
+  },
+  "lighto-led-1-fase-hanglamp-gu10-fitting-44-goud": {
+   "sku": "6097733315376",
+   "naam": "Lighto railhanglamp goud, GU10 Ø44",
+   "prijs": 22.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-hanglamp.html",
+    "railverlichting-keuken.html"
+   ]
+  },
+  "lighto-1-fase-1m-kabel-voor-hanglamp-zwart": {
+   "sku": "6097728480409",
+   "naam": "Lighto 1-fase pendel, 1 m kabel zwart",
+   "prijs": 12.95,
+   "op_voorraad": true,
+   "paginas": [
+    "railverlichting-hanglamp.html"
+   ]
+  },
+  "lighto-1-fase-middenvoeding-zwart": {
+   "sku": "6097743922939",
+   "naam": "Lighto 1-fase middenvoeding zwart",
+   "prijs": 6.95,
+   "op_voorraad": true,
+   "paginas": [
+    "1-fase-railverlichting.html"
+   ]
+  },
+  "lighto-1-fase-rails-l-vorm-interne-connector-zwart": {
+   "sku": "6097744128163",
+   "naam": "Lighto L-koppelstuk zwart",
+   "prijs": 3.95,
+   "op_voorraad": true,
+   "paginas": [
+    "1-fase-railverlichting.html"
    ]
   }
  }

@@ -214,7 +214,9 @@
    "op_voorraad": true,
    "paginas": [
     "hanglamp-boven-de-eettafel.html",
-    "hanglamp-eettafel-onder-100-euro.html"
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-slaapkamer.html",
+    "lamp-slaapkamer.html"
    ]
   },
   "hanglamp-stof-palma-35cm": {
@@ -226,6 +228,7 @@
     "hanglamp-boven-kleine-eettafel.html",
     "hanglamp-eettafel-laag-plafond.html",
     "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-slaapkamer.html",
     "japandi-hanglamp-eettafel.html",
     "scandinavische-hanglamp-eettafel.html",
     "stoffen-hanglamp-eettafel.html"
@@ -395,6 +398,7 @@
    "op_voorraad": true,
    "paginas": [
     "verlichting-woonkamer.html",
+    "wandlamp-slaapkamer.html",
     "wandlamp-woonkamer.html"
    ]
   },
@@ -413,6 +417,8 @@
    "prijs": 44.05,
    "op_voorraad": true,
    "paginas": [
+    "lamp-slaapkamer.html",
+    "wandlamp-slaapkamer.html",
     "wandlamp-woonkamer.html"
    ]
   },
@@ -468,6 +474,7 @@
    "prijs": 46.05,
    "op_voorraad": true,
    "paginas": [
+    "hanglamp-slaapkamer.html",
     "hanglamp-woonkamer.html"
    ]
   },
@@ -541,6 +548,7 @@
    "prijs": 19.95,
    "op_voorraad": true,
    "paginas": [
+    "lampjes-slaapkamer.html",
     "sfeerlampen-woonkamer.html",
     "verlichting-woonkamer.html"
    ]
@@ -551,6 +559,8 @@
    "prijs": 44.05,
    "op_voorraad": true,
    "paginas": [
+    "lamp-slaapkamer.html",
+    "lampjes-slaapkamer.html",
     "sfeerlampen-woonkamer.html"
    ]
   },
@@ -560,6 +570,7 @@
    "prijs": 20.4,
    "op_voorraad": true,
    "paginas": [
+    "lampjes-slaapkamer.html",
     "sfeerlampen-woonkamer.html"
    ]
   },
@@ -569,6 +580,7 @@
    "prijs": 49.95,
    "op_voorraad": true,
    "paginas": [
+    "lampjes-slaapkamer.html",
     "sfeerlampen-woonkamer.html"
    ]
   },
@@ -588,6 +600,115 @@
    "op_voorraad": true,
    "paginas": [
     "sfeerlampen-woonkamer.html"
+   ]
+  },
+  "hanglamp-rotan-sway-wit-35cm-sway": {
+   "sku": "6097723917986",
+   "naam": "Lighto Sway, rotan wit Ø35 cm",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-slaapkamer.html"
+   ]
+  },
+  "hanglamp-rotan-loom-30cm": {
+   "sku": "6097725469421",
+   "naam": "Lighto Loom, rotan Ø30 cm",
+   "prijs": 14.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-slaapkamer.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-45cm-viva": {
+   "sku": "6097722382396",
+   "naam": "Lighto Viva, rotan naturel Ø45 cm",
+   "prijs": 40.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-slaapkamer.html"
+   ]
+  },
+  "nordlux-wandlamp-cyclone-wit-72991001": {
+   "sku": "5701581259775",
+   "naam": "Nordlux Cyclone, wit E14",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-slaapkamer.html"
+   ]
+  },
+  "nordlux-wandlamp-frida-wit-49801001": {
+   "sku": "5701581477087",
+   "naam": "Nordlux Frida, wit GU10",
+   "prijs": 29.05,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-slaapkamer.html"
+   ]
+  },
+  "nordlux-wandlamp-roomi-zwart-2112551003": {
+   "sku": "5704924005664",
+   "naam": "Nordlux Roomi, zwart met plankje",
+   "prijs": 84.05,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-slaapkamer.html"
+   ]
+  },
+  "nordlux-plafondlamp-trio-wit-3001601": {
+   "sku": "5701581149885",
+   "naam": "Nordlux Trio, wit Ø45 cm",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-slaapkamer.html"
+   ]
+  },
+  "lighto-wandlamp-polycarbonaat-wit-integrated-led-fitting-o-8-9-cm-1-lichtpunten": {
+   "sku": "6097722060072",
+   "naam": "Lighto nachtlamp met sensor, Ø8,9 cm",
+   "prijs": 12.95,
+   "op_voorraad": true,
+   "paginas": [
+    "lamp-slaapkamer.html",
+    "nachtlampje-slaapkamer.html"
+   ]
+  },
+  "lighto-tafellamp-polycarbonaat-wit-integrated-led-fitting-o-8-5-cm-1-lichtpunten": {
+   "sku": "6097753626681",
+   "naam": "Lighto oplaadbaar nachtlampje, Ø8,5 cm",
+   "prijs": 17.95,
+   "op_voorraad": true,
+   "paginas": [
+    "nachtlampje-slaapkamer.html"
+   ]
+  },
+  "lighto-tafellamp-polycarbonaat-wit-integrated-led-fitting-o-12-9-cm-1-lichtpunten": {
+   "sku": "6097720488410",
+   "naam": "Lighto oplaadbaar nachtlampje, 12,9 cm",
+   "prijs": 17.95,
+   "op_voorraad": true,
+   "paginas": [
+    "nachtlampje-slaapkamer.html"
+   ]
+  },
+  "lighto-nachtlampje-polycarbonaat-wit-integrated-led-fitting-o-3-37-cm-1-lichtpunten-1": {
+   "sku": "8721649016826",
+   "naam": "Lighto nachtlampje Kat, set van 2",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "nachtlampje-slaapkamer.html"
+   ]
+  },
+  "lighto-kerstverlichting-led-lichtsnoer-10m-100-lichtpunten-ip20-warm-wit-licht": {
+   "sku": "5999574561336",
+   "naam": "Modee lichtsnoer, 10 m warm wit",
+   "prijs": 3.75,
+   "op_voorraad": true,
+   "paginas": [
+    "lampjes-slaapkamer.html"
    ]
   }
  }

@@ -1,0 +1,392 @@
+{
+ "bron": "Magento Meerdanlicht (website 1, prijsindex klantgroep 0, final_price)",
+ "gecontroleerd_op": "2026-12-17",
+ "producten": {
+  "art-deco-hanglamp-zwart-met-amber-glas-velo": {
+   "sku": "6097716925981",
+   "naam": "Lighto Velo, zwart met amberglas",
+   "prijs": 40.75,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "index.html"
+   ]
+  },
+  "brilliant-hanglamp-avia-zwart-99561-76": {
+   "sku": "4004353396960",
+   "naam": "Brilliant Avia, zwart 3-lichts",
+   "prijs": 144.85,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "hanglamp-eettafel-open-keuken.html",
+    "hanglamp-merken-vergelijken.html",
+    "hanglampen-boven-lange-eettafel.html",
+    "moderne-hanglamp-eettafel.html",
+    "zwarte-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-hanglamp-matrix-zwart-93411-76": {
+   "sku": "4004353302589",
+   "naam": "Brilliant Matrix, zwart Ø47 cm",
+   "prijs": 204.5,
+   "op_voorraad": true,
+   "paginas": [
+    "design-hanglamp-eettafel.html",
+    "industriele-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-hanglamp-pirae-zwart-99248-76": {
+   "sku": "4004353379208",
+   "naam": "Brilliant Pirae, hout Ø57,5 cm",
+   "prijs": 103.1,
+   "op_voorraad": true,
+   "paginas": [
+    "grote-hanglamp-eettafel.html",
+    "hanglamp-boven-ovale-eettafel.html",
+    "hanglamp-boven-vierkante-eettafel.html",
+    "houten-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-hanglamp-plow-hout-82175-46": {
+   "sku": "4004353359699",
+   "naam": "Brilliant Plow, hout 5-lichts",
+   "prijs": 238.95,
+   "op_voorraad": true,
+   "paginas": [
+    "houten-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-hanglamp-trabo-hout-99432-35": {
+   "sku": "4004353393518",
+   "naam": "Brilliant Trabo, hout 4-lichts",
+   "prijs": 136.35,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "houten-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-hanglamp-woodhill-hout-93725-76": {
+   "sku": "4004353327070",
+   "naam": "Brilliant Woodhill, hout 5-lichts",
+   "prijs": 98.0,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "beste-hanglamp-eettafel.html",
+    "hanglamp-boven-ovale-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-merken-vergelijken.html",
+    "hanglampen-boven-lange-eettafel.html",
+    "houten-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-waterlilly-hanglamp-o35cm-e27-rotan": {
+   "sku": "4004353411922",
+   "naam": "Brilliant Waterlilly, rotan Ø35 cm",
+   "prijs": 93.75,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-boven-kleine-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "landelijke-hanglamp-eettafel.html",
+    "rotan-hanglamp-eettafel.html"
+   ]
+  },
+  "brilliant-woodball-hanglamp-3-lichts-e27-rotan": {
+   "sku": "4004353413797",
+   "naam": "Brilliant Woodball, rotan 3-lichts",
+   "prijs": 187.45,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-merken-vergelijken.html",
+    "landelijke-hanglamp-eettafel.html",
+    "rotan-hanglamp-eettafel.html"
+   ]
+  },
+  "design-hanglamp-zwart-39cm-julia": {
+   "sku": "6097724132166",
+   "naam": "Lighto Julia, zwart Ø39 cm",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "index.html",
+    "moderne-hanglamp-eettafel.html",
+    "werken-aan-de-eettafel-verlichting.html",
+    "zwarte-hanglamp-eettafel.html"
+   ]
+  },
+  "design-hanglamp-zwart-met-smoke-glas-6-lichts-nala": {
+   "sku": "6097728571572",
+   "naam": "Lighto Nala, zwart met rookglas 6-lichts",
+   "prijs": 49.95,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "hanglamp-boven-ovale-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-eettafel-open-keuken.html",
+    "hanglamp-merken-vergelijken.html",
+    "hanglampen-boven-lange-eettafel.html",
+    "index.html",
+    "lighto-nala-vs-elin.html",
+    "rookglas-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-cafe-zwart-met-opaal-glas-20cm-evie": {
+   "sku": "6097728525537",
+   "naam": "Lighto Evie, opaal glas Ø20 cm",
+   "prijs": 33.95,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "glazen-hanglamp-eettafel.html",
+    "hanglamp-boven-kleine-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-eettafel-open-keuken.html",
+    "hanglamp-merken-vergelijken.html",
+    "index.html",
+    "meerdere-kleine-hanglampen-eettafel.html",
+    "retro-hanglamp-eettafel.html",
+    "scandinavische-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-36cm-rattan": {
+   "sku": "6097721781718",
+   "naam": "Lighto Rattan, rotan naturel Ø36 cm",
+   "prijs": 24.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglampen-boven-lange-eettafel.html",
+    "japandi-hanglamp-eettafel.html",
+    "meerdere-kleine-hanglampen-eettafel.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-63cm-eclipse": {
+   "sku": "6097722981919",
+   "naam": "Lighto Eclipse, rotan naturel Ø63 cm",
+   "prijs": 69.95,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "grote-hanglamp-eettafel.html",
+    "hanglamp-boven-ovale-eettafel.html",
+    "hanglamp-boven-ronde-eettafel.html",
+    "hanglamp-boven-vierkante-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-merken-vergelijken.html",
+    "index.html",
+    "japandi-hanglamp-eettafel.html",
+    "lighto-eclipse-rotan-hanglamp-review.html",
+    "rotan-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-rotan-vana-60cm": {
+   "sku": "6097718642688",
+   "naam": "Lighto Vana, rotan Ø60 cm",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "grote-hanglamp-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "japandi-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-rotan-wicker-40cm": {
+   "sku": "6097732815884",
+   "naam": "Lighto Wicker, rotan Ø40 cm",
+   "prijs": 49.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "index.html",
+    "landelijke-hanglamp-eettafel.html",
+    "rotan-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-rotan-wit-45cm-lumo": {
+   "sku": "6097717242261",
+   "naam": "Lighto Lumo, rotan wit Ø45 cm",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "index.html"
+   ]
+  },
+  "hanglamp-stof-palma-35cm": {
+   "sku": "6097722044065",
+   "naam": "Lighto Palma, stof Ø35 cm",
+   "prijs": 24.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-boven-kleine-eettafel.html",
+    "hanglamp-eettafel-laag-plafond.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "japandi-hanglamp-eettafel.html",
+    "scandinavische-hanglamp-eettafel.html",
+    "stoffen-hanglamp-eettafel.html"
+   ]
+  },
+  "hanglamp-zwart-met-smoke-glas-4-lichts-elin": {
+   "sku": "6097717640647",
+   "naam": "Lighto Elin, zwart met rookglas 4-lichts",
+   "prijs": 99.95,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "beste-hanglamp-eettafel.html",
+    "hanglamp-boven-ronde-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "lighto-nala-vs-elin.html",
+    "rookglas-hanglamp-eettafel.html"
+   ]
+  },
+  "matis-pendant-e27-black": {
+   "sku": "5704924024351",
+   "naam": "Nordlux Matis, zwart Ø12,5 cm",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-laag-plafond.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "meerdere-kleine-hanglampen-eettafel.html",
+    "zwarte-hanglamp-eettafel.html"
+   ]
+  },
+  "moderne-hanglamp-zwart-3-lichts-senna": {
+   "sku": "6097728630620",
+   "naam": "Lighto Senna, zwart 3-lichts",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "moderne-hanglamp-eettafel.html",
+    "zwarte-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-asti-hanglamp-o50cm-e27-hout": {
+   "sku": "5704924011832",
+   "naam": "Nordlux Asti, hout Ø50 cm",
+   "prijs": 94.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-boven-ronde-eettafel.html",
+    "hanglamp-boven-vierkante-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-merken-vergelijken.html",
+    "landelijke-hanglamp-eettafel.html",
+    "scandinavische-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-hanglamp-alton-zwart-48973001": {
+   "sku": "5704924000355",
+   "naam": "Nordlux Alton, opaal Ø35 cm",
+   "prijs": 105.0,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "glazen-hanglamp-eettafel.html",
+    "hanglamp-boven-kleine-eettafel.html",
+    "hanglamp-boven-vierkante-eettafel.html",
+    "hanglamp-eettafel-laag-plafond.html",
+    "hanglamp-merken-vergelijken.html",
+    "scandinavische-hanglamp-eettafel.html",
+    "werken-aan-de-eettafel-verlichting.html"
+   ]
+  },
+  "nordlux-hanglamp-hollywood-amber-46483027": {
+   "sku": "5701581405486",
+   "naam": "Nordlux Hollywood, amber glas",
+   "prijs": 31.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-onder-100-euro.html",
+    "industriele-hanglamp-eettafel.html",
+    "meerdere-kleine-hanglampen-eettafel.html",
+    "retro-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-hanglamp-orbiform-gerookt-2010673047": {
+   "sku": "5704924001536",
+   "naam": "Nordlux Orbiform, gerookt glas",
+   "prijs": 53.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-eettafel-laag-plafond.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "meerdere-kleine-hanglampen-eettafel.html",
+    "moderne-hanglamp-eettafel.html",
+    "rookglas-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-hanglamp-raito-wit-48023001": {
+   "sku": "5701581453081",
+   "naam": "Design For The People Raito, opaal Ø30 cm",
+   "prijs": 149.95,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "design-hanglamp-eettafel.html",
+    "glazen-hanglamp-eettafel.html",
+    "hanglamp-boven-kleine-eettafel.html",
+    "hanglamp-merken-vergelijken.html",
+    "werken-aan-de-eettafel-verlichting.html"
+   ]
+  },
+  "nordlux-hanglamp-strap-wit-84313001": {
+   "sku": "5701581337688",
+   "naam": "Design For The People Strap, opaal Ø27 cm",
+   "prijs": 199.95,
+   "op_voorraad": true,
+   "paginas": [
+    "design-hanglamp-eettafel.html",
+    "glazen-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-porter-hanglamp-o40cm-e27-verzinkt": {
+   "sku": "5704924011672",
+   "naam": "Nordlux Porter, verzinkt Ø40 cm",
+   "prijs": 89.95,
+   "op_voorraad": true,
+   "paginas": [
+    "beste-hanglamp-eettafel.html",
+    "hanglamp-boven-ronde-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-eettafel-open-keuken.html",
+    "industriele-hanglamp-eettafel.html",
+    "retro-hanglamp-eettafel.html",
+    "werken-aan-de-eettafel-verlichting.html"
+   ]
+  },
+  "steinhauer-hanglamp-bikkel-zwart-7834zw": {
+   "sku": "8712746106732",
+   "naam": "Steinhauer Bikkel, zwart Ø52 cm",
+   "prijs": 179.95,
+   "op_voorraad": true,
+   "paginas": [
+    "grote-hanglamp-eettafel.html",
+    "hanglamp-merken-vergelijken.html",
+    "industriele-hanglamp-eettafel.html"
+   ]
+  },
+  "steinhauer-hanglamp-reflexion-5-lichts-e27-gerookt": {
+   "sku": "8712746135589",
+   "naam": "Steinhauer Reflexion, gerookt 5-lichts",
+   "prijs": 299.95,
+   "op_voorraad": true,
+   "paginas": [
+    "balk-hanglamp-eettafel.html",
+    "beste-hanglamp-eettafel.html",
+    "design-hanglamp-eettafel.html",
+    "hanglamp-merken-vergelijken.html",
+    "retro-hanglamp-eettafel.html",
+    "rookglas-hanglamp-eettafel.html"
+   ]
+  }
+ }
+}

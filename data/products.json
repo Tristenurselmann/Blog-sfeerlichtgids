@@ -710,6 +710,156 @@
    "paginas": [
     "lampjes-slaapkamer.html"
    ]
+  },
+  "lighto-lantaarn-solar-zwart-3000k-ip44-o-11-4-cm": {
+   "sku": "6097757687626",
+   "naam": "Lighto solar lantaarn zwart, 50 cm",
+   "prijs": 35.95,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-lantaarn-buiten.html"
+   ]
+  },
+  "lighto-lantaarn-solar-zwart-70-cm-3000k-ip44-o-11-4-cm": {
+   "sku": "6097719180103",
+   "naam": "Lighto solar lantaarn zwart, 70 cm",
+   "prijs": 35.96,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-lantaarn-buiten.html",
+    "solar-tuinverlichting.html"
+   ]
+  },
+  "lighto-tafellamp-solar-bruin-dimbaar-ip44-o-13-2-cm": {
+   "sku": "6097737748767",
+   "naam": "Lighto solar tafellamp bruin, helder glas",
+   "prijs": 23.36,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html",
+    "solar-tuinverlichting.html"
+   ]
+  },
+  "lighto-tafellamp-solar-grijs-dimbaar-ip44-o-13-2-cm": {
+   "sku": "6097716664699",
+   "naam": "Lighto solar tafellamp grijs, helder glas",
+   "prijs": 23.36,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html"
+   ]
+  },
+  "lighto-tafellamp-solar-grijs-rookglas-dimbaar-ip44-o-13-2-cm": {
+   "sku": "6097723069050",
+   "naam": "Lighto solar tafellamp grijs, rookglas",
+   "prijs": 23.36,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html"
+   ]
+  },
+  "lighto-tafellamp-solar-zwart-2700k-ip44-o-13-cm": {
+   "sku": "6097716594507",
+   "naam": "Lighto solar tafellamp zwart",
+   "prijs": 25.16,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html"
+   ]
+  },
+  "lighto-tafellamp-solar-rood-2700k-ip44-o-13-cm": {
+   "sku": "6097716591513",
+   "naam": "Lighto solar tafellamp rood",
+   "prijs": 25.16,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html"
+   ]
+  },
+  "lighto-tafellamp-solar-beige-2700k-ip44-o-13-cm": {
+   "sku": "6097747834825",
+   "naam": "Lighto solar tafellamp beige",
+   "prijs": 25.16,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-tafellamp-buiten.html"
+   ]
+  },
+  "calex-smart-buiten-zonnewandlamp": {
+   "sku": "8712879154921",
+   "naam": "Calex zonnewandlamp",
+   "prijs": 34.3,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-zonne-energie.html"
+   ]
+  },
+  "modee-led-solar-wandlamp-met-sensor-30-lumen-ip44": {
+   "sku": "5999574560995",
+   "naam": "Modee solar wandlamp met bewegingssensor, 30 lumen",
+   "prijs": 7.75,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-zonne-energie.html",
+    "solar-schutting-verlichting.html"
+   ]
+  },
+  "modee-led-solar-wandlamp-ip44-2700k": {
+   "sku": "5999570714699",
+   "naam": "Modee solar wandlamp met bewegingssensor, warm wit",
+   "prijs": 12.44,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-zonne-energie.html"
+   ]
+  },
+  "modee-led-solar-reflector-met-sensor-250-lumen-ip44": {
+   "sku": "5999574560971",
+   "naam": "Modee solar reflector met sensor, 250 lumen",
+   "prijs": 13.16,
+   "op_voorraad": true,
+   "paginas": [
+    "buitenlamp-zonne-energie.html",
+    "solar-tuinverlichting.html"
+   ]
+  },
+  "konstsmide-grondspot-led-solar-7626-000": {
+   "sku": "7318307626001",
+   "naam": "Konstsmide solar grondspot",
+   "prijs": 19.6,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-lantaarn-buiten.html",
+    "solar-tuinverlichting.html"
+   ]
+  },
+  "modee-led-solar-wandlamp-15-lumen-ip44": {
+   "sku": "5999574563361",
+   "naam": "Modee solar wandlamp, 15 lumen",
+   "prijs": 16.34,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-schutting-verlichting.html",
+    "solar-tuinverlichting.html"
+   ]
+  },
+  "modee-led-solar-wandlamp-11cm-ip44": {
+   "sku": "5999574567864",
+   "naam": "Modee solar wandlamp, 11 cm",
+   "prijs": 3.46,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-schutting-verlichting.html"
+   ]
+  },
+  "modee-led-solar-wandlamp-2-stuks-ip44": {
+   "sku": "ML-WS101",
+   "naam": "Modee solar wandlampen, set van 2",
+   "prijs": 14.48,
+   "op_voorraad": true,
+   "paginas": [
+    "solar-schutting-verlichting.html"
+   ]
   }
  }
 }

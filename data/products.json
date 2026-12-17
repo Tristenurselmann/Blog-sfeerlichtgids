@@ -8,8 +8,8 @@
    "prijs": 40.75,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-eettafel-onder-100-euro.html",
-    "index.html"
+    "hanglamp-boven-de-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html"
    ]
   },
   "brilliant-hanglamp-avia-zwart-99561-76": {
@@ -111,8 +111,8 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
+    "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
-    "index.html",
     "moderne-hanglamp-eettafel.html",
     "werken-aan-de-eettafel-verlichting.html",
     "zwarte-hanglamp-eettafel.html"
@@ -125,12 +125,12 @@
    "op_voorraad": true,
    "paginas": [
     "balk-hanglamp-eettafel.html",
+    "hanglamp-boven-de-eettafel.html",
     "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-eettafel-open-keuken.html",
     "hanglamp-merken-vergelijken.html",
     "hanglampen-boven-lange-eettafel.html",
-    "index.html",
     "lighto-nala-vs-elin.html",
     "rookglas-hanglamp-eettafel.html"
    ]
@@ -143,11 +143,11 @@
    "paginas": [
     "beste-hanglamp-eettafel.html",
     "glazen-hanglamp-eettafel.html",
+    "hanglamp-boven-de-eettafel.html",
     "hanglamp-boven-kleine-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-eettafel-open-keuken.html",
     "hanglamp-merken-vergelijken.html",
-    "index.html",
     "meerdere-kleine-hanglampen-eettafel.html",
     "retro-hanglamp-eettafel.html",
     "scandinavische-hanglamp-eettafel.html"
@@ -173,12 +173,12 @@
    "paginas": [
     "beste-hanglamp-eettafel.html",
     "grote-hanglamp-eettafel.html",
+    "hanglamp-boven-de-eettafel.html",
     "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-boven-ronde-eettafel.html",
     "hanglamp-boven-vierkante-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-merken-vergelijken.html",
-    "index.html",
     "japandi-hanglamp-eettafel.html",
     "lighto-eclipse-rotan-hanglamp-review.html",
     "rotan-hanglamp-eettafel.html"
@@ -201,8 +201,8 @@
    "prijs": 49.95,
    "op_voorraad": true,
    "paginas": [
+    "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
-    "index.html",
     "landelijke-hanglamp-eettafel.html",
     "rotan-hanglamp-eettafel.html"
    ]
@@ -213,8 +213,8 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-eettafel-onder-100-euro.html",
-    "index.html"
+    "hanglamp-boven-de-eettafel.html",
+    "hanglamp-eettafel-onder-100-euro.html"
    ]
   },
   "hanglamp-stof-palma-35cm": {
@@ -386,6 +386,208 @@
     "hanglamp-merken-vergelijken.html",
     "retro-hanglamp-eettafel.html",
     "rookglas-hanglamp-eettafel.html"
+   ]
+  },
+  "nordlux-wandlamp-pop-groen-45841023": {
+   "sku": "5701581371583",
+   "naam": "Nordlux Pop, groen E27",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "verlichting-woonkamer.html",
+    "wandlamp-woonkamer.html"
+   ]
+  },
+  "mexlite-spotlamp-cera-zwart-7647zw": {
+   "sku": "8712746101867",
+   "naam": "Mexlite Cera, zwart E27",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-woonkamer.html"
+   ]
+  },
+  "nordlux-wandlamp-fleur-beige-2112101001": {
+   "sku": "5704924005282",
+   "naam": "Nordlux Fleur, beige E14",
+   "prijs": 44.05,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-woonkamer.html"
+   ]
+  },
+  "art-deco-spot-zwart-met-smoke-glas-juna": {
+   "sku": "6097718584568",
+   "naam": "Lighto Juna, rookglas E14",
+   "prijs": 10.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-woonkamer.html"
+   ]
+  },
+  "nordlux-wandlamp-contina-zwart-2010971003": {
+   "sku": "5704924001727",
+   "naam": "Nordlux Contina, zwart G9",
+   "prijs": 71.05,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-woonkamer.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-47cm-tana": {
+   "sku": "6097728959912",
+   "naam": "Lighto Tana, rotan Ø47 cm",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-woonkamer.html",
+    "verlichting-woonkamer.html"
+   ]
+  },
+  "hanglamp-rotan-naturel-40cm-ember": {
+   "sku": "6097719848805",
+   "naam": "Lighto Ember, rotan Ø40 cm",
+   "prijs": 54.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-woonkamer.html"
+   ]
+  },
+  "moderne-hanglamp-zwart-met-rookglas-3-lichts-avalon": {
+   "sku": "6097733747771",
+   "naam": "Lighto Avalon, rookglas 3-lichts",
+   "prijs": 34.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-woonkamer.html"
+   ]
+  },
+  "nordlux-hanglamp-cafe-wit-39573001": {
+   "sku": "5701581103016",
+   "naam": "Nordlux Cafe, wit glas Ø25 cm",
+   "prijs": 46.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-woonkamer.html"
+   ]
+  },
+  "nordlux-hanglamp-paco-messing-2112053035": {
+   "sku": "5704924005220",
+   "naam": "Nordlux Paco, messing fitting",
+   "prijs": 18.0,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-woonkamer.html"
+   ]
+  },
+  "plafonniere-bamboe-3-lichts-nova": {
+   "sku": "6097723543529",
+   "naam": "Lighto Nova, bamboe Ø50 cm",
+   "prijs": 74.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html",
+    "verlichting-woonkamer.html"
+   ]
+  },
+  "moderne-plafonniere-zwart-3-lichts-senna": {
+   "sku": "6097738339339",
+   "naam": "Lighto Senna, plafonnière 3-lichts",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html"
+   ]
+  },
+  "moderne-plafonniere-zwart-met-rookglas-3-lichts-avalon": {
+   "sku": "6097723977904",
+   "naam": "Lighto Avalon, plafonnière rookglas",
+   "prijs": 59.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html"
+   ]
+  },
+  "design-plafondlamp-zwart-39cm-julia": {
+   "sku": "6097728846892",
+   "naam": "Lighto Julia, plafondlamp Ø39 cm",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html"
+   ]
+  },
+  "nordlux-aeron-60-plafondlamp-e27-fitting-wit": {
+   "sku": "2412226001",
+   "naam": "Nordlux Aeron 60, textiel wit",
+   "prijs": 79.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html"
+   ]
+  },
+  "art-deco-plafondlamp-zwart-met-smoke-glas-3-lichts-milo": {
+   "sku": "6097718683698",
+   "naam": "Lighto Milo, rookglas 3-lichts",
+   "prijs": 29.95,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-woonkamer.html"
+   ]
+  },
+  "moderne-tafellamp-zwart-met-smoke-glas-evie": {
+   "sku": "6097727822804",
+   "naam": "Lighto Evie, tafellamp rookglas",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html",
+    "verlichting-woonkamer.html"
+   ]
+  },
+  "nordlux-tafellamp-notti-zwart-2011035003": {
+   "sku": "5704924001802",
+   "naam": "Nordlux Notti, tafellamp opaal",
+   "prijs": 44.05,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html"
+   ]
+  },
+  "nordlux-tafellamp-galloway-zwart-2011075003": {
+   "sku": "5704924001833",
+   "naam": "Nordlux Galloway, zwart en goud",
+   "prijs": 20.4,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html"
+   ]
+  },
+  "nordlux-matis-tafellamp-e27-fitting-wit": {
+   "sku": "2412305001",
+   "naam": "Nordlux Matis, tafellamp wit",
+   "prijs": 49.95,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html"
+   ]
+  },
+  "moderne-vloerlamp-zwart-met-smoke-glas-evie": {
+   "sku": "6097719020041",
+   "naam": "Lighto Evie, vloerlamp rookglas",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html"
+   ]
+  },
+  "mexlite-vloerlamp-bella-metaal-5894st": {
+   "sku": "8712746048094",
+   "naam": "Mexlite Bella, vloerlamp met zwenkarm",
+   "prijs": 79.9,
+   "op_voorraad": true,
+   "paginas": [
+    "sfeerlampen-woonkamer.html"
    ]
   }
  }

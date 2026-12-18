@@ -8,6 +8,7 @@
    "prijs": 40.75,
    "op_voorraad": true,
    "paginas": [
+    "art-deco-lamp.html",
     "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html"
    ]
@@ -132,7 +133,8 @@
     "hanglamp-merken-vergelijken.html",
     "hanglampen-boven-lange-eettafel.html",
     "lighto-nala-vs-elin.html",
-    "rookglas-hanglamp-eettafel.html"
+    "rookglas-hanglamp-eettafel.html",
+    "rookglas-hanglamp.html"
    ]
   },
   "hanglamp-cafe-zwart-met-opaal-glas-20cm-evie": {
@@ -251,7 +253,8 @@
     "hanglamp-boven-ronde-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "lighto-nala-vs-elin.html",
-    "rookglas-hanglamp-eettafel.html"
+    "rookglas-hanglamp-eettafel.html",
+    "rookglas-hanglamp.html"
    ]
   },
   "matis-pendant-e27-black": {
@@ -439,6 +442,8 @@
    "prijs": 10.95,
    "op_voorraad": true,
    "paginas": [
+    "art-deco-lamp.html",
+    "rookglas-lamp.html",
     "wandlamp-binnen.html",
     "wandlamp-woonkamer.html"
    ]
@@ -481,7 +486,9 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
-    "hanglamp-woonkamer.html"
+    "hanglamp-woonkamer.html",
+    "rookglas-hanglamp.html",
+    "rookglas-lamp.html"
    ]
   },
   "nordlux-hanglamp-cafe-wit-39573001": {
@@ -531,7 +538,8 @@
    "prijs": 59.95,
    "op_voorraad": true,
    "paginas": [
-    "plafondlamp-woonkamer.html"
+    "plafondlamp-woonkamer.html",
+    "rookglas-plafondlamp.html"
    ]
   },
   "design-plafondlamp-zwart-39cm-julia": {
@@ -558,7 +566,9 @@
    "prijs": 29.95,
    "op_voorraad": true,
    "paginas": [
-    "plafondlamp-woonkamer.html"
+    "plafondlamp-woonkamer.html",
+    "rookglas-lamp.html",
+    "rookglas-plafondlamp.html"
    ]
   },
   "moderne-tafellamp-zwart-met-smoke-glas-evie": {
@@ -568,6 +578,7 @@
    "op_voorraad": true,
    "paginas": [
     "lampjes-slaapkamer.html",
+    "rookglas-lamp.html",
     "sfeerlampen-woonkamer.html",
     "verlichting-woonkamer.html"
    ]
@@ -609,6 +620,7 @@
    "prijs": 39.95,
    "op_voorraad": true,
    "paginas": [
+    "art-deco-lamp.html",
     "sfeerlampen-woonkamer.html"
    ]
   },
@@ -1553,6 +1565,89 @@
    "op_voorraad": true,
    "paginas": [
     "wandlamp-gu10.html"
+   ]
+  },
+  "design-hanglamp-zwart-met-smoke-glas-3-lichts-nala": {
+   "sku": "6097748649602",
+   "naam": "Lighto Nala 3-lichts, rookglas, E27",
+   "prijs": 39.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-hanglamp.html"
+   ]
+  },
+  "moderne-hanglamp-zwart-met-rookglas-20cm-evie": {
+   "sku": "6097719949991",
+   "naam": "Lighto Evie hanglamp, rookglas Ø20 cm, E14",
+   "prijs": 28.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-hanglamp.html"
+   ]
+  },
+  "art-deco-hanglamp-zwart-met-smoke-glas-4-lichts-juna": {
+   "sku": "6097719196142",
+   "naam": "Lighto Juna art-deco hanglamp 4-lichts, rookglas, E27",
+   "prijs": 49.95,
+   "op_voorraad": true,
+   "paginas": [
+    "art-deco-lamp.html",
+    "rookglas-hanglamp.html"
+   ]
+  },
+  "art-deco-plafondlamp-zwart-met-smoke-glas-milo": {
+   "sku": "6097729478467",
+   "naam": "Lighto Milo art-deco plafondlamp, rookglas, E14",
+   "prijs": 15.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-plafondlamp.html"
+   ]
+  },
+  "art-deco-plafondlamp-zwart-met-smoke-glas-2-lichts-milo": {
+   "sku": "6097731668696",
+   "naam": "Lighto Milo art-deco plafondlamp 2-lichts, rookglas, E14",
+   "prijs": 24.95,
+   "op_voorraad": true,
+   "paginas": [
+    "art-deco-lamp.html",
+    "rookglas-plafondlamp.html"
+   ]
+  },
+  "art-deco-plafondspot-zwart-met-smoke-glas-2-lichts-juna": {
+   "sku": "6097723414478",
+   "naam": "Lighto Juna plafondspot 2-lichts, rookglas, E14",
+   "prijs": 19.95,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-plafondlamp.html"
+   ]
+  },
+  "nordlux-griffin-plafondlamp-smoked-e27": {
+   "sku": "5704924010767",
+   "naam": "Nordlux Griffin plafondlamp, rookglas, E27",
+   "prijs": 66.4,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-plafondlamp.html"
+   ]
+  },
+  "g80-1xd-vbs-gun-color-4-5w-140lm-1800k-220-240v-e27-dimmable": {
+   "sku": "6097721477468",
+   "naam": "Lighto LED-filament globe, smoke, E27, 140 lumen, 1800K",
+   "prijs": 7.49,
+   "op_voorraad": true,
+   "paginas": [
+    "rookglas-lamp.html"
+   ]
+  },
+  "segula-led-floating-globe-150-gerookt-e27-sg-55057": {
+   "sku": "4260751130579",
+   "naam": "Segula Floating Globe Ø15 cm, gerookt, E27, 1900K",
+   "prijs": 61.35,
+   "op_voorraad": true,
+   "paginas": [
+    "art-deco-lamp.html"
    ]
   }
  }

@@ -274,6 +274,8 @@
    "paginas": [
     "beste-hanglamp-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
+    "hanglamp-keuken.html",
+    "keukenverlichting.html",
     "moderne-hanglamp-eettafel.html",
     "zwarte-hanglamp-eettafel.html"
    ]
@@ -404,6 +406,7 @@
    "op_voorraad": true,
    "paginas": [
     "verlichting-woonkamer.html",
+    "wandlamp-e27.html",
     "wandlamp-slaapkamer.html",
     "wandlamp-woonkamer.html"
    ]
@@ -414,6 +417,7 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
+    "wandlamp-e27.html",
     "wandlamp-woonkamer.html"
    ]
   },
@@ -424,6 +428,7 @@
    "op_voorraad": true,
    "paginas": [
     "lamp-slaapkamer.html",
+    "wandlamp-binnen.html",
     "wandlamp-slaapkamer.html",
     "wandlamp-woonkamer.html"
    ]
@@ -434,6 +439,7 @@
    "prijs": 10.95,
    "op_voorraad": true,
    "paginas": [
+    "wandlamp-binnen.html",
     "wandlamp-woonkamer.html"
    ]
   },
@@ -443,6 +449,7 @@
    "prijs": 71.05,
    "op_voorraad": true,
    "paginas": [
+    "wandlamp-binnen.html",
     "wandlamp-woonkamer.html"
    ]
   },
@@ -483,6 +490,7 @@
    "prijs": 46.05,
    "op_voorraad": true,
    "paginas": [
+    "hanglamp-keuken.html",
     "hanglamp-slaapkamer.html",
     "hanglamp-woonkamer.html"
    ]
@@ -513,6 +521,7 @@
    "prijs": 39.95,
    "op_voorraad": true,
    "paginas": [
+    "plafondlamp-keuken.html",
     "plafondlamp-woonkamer.html"
    ]
   },
@@ -657,6 +666,8 @@
    "prijs": 29.05,
    "op_voorraad": true,
    "paginas": [
+    "wandlamp-binnen.html",
+    "wandlamp-gu10.html",
     "wandlamp-slaapkamer.html"
    ]
   },
@@ -666,6 +677,7 @@
    "prijs": 84.05,
    "op_voorraad": true,
    "paginas": [
+    "wandlamp-gu10.html",
     "wandlamp-slaapkamer.html"
    ]
   },
@@ -1411,6 +1423,136 @@
    "op_voorraad": true,
    "paginas": [
     "buitenlamp-met-sensor.html"
+   ]
+  },
+  "nordlux-hanglamp-clyde-zwart-2010813003": {
+   "sku": "5704924001161",
+   "naam": "Nordlux Clyde 4-lichts, LED, dimbaar in 3 stappen",
+   "prijs": 151.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-keuken.html"
+   ]
+  },
+  "nordlux-hanglamp-paco-messing-2112063035": {
+   "sku": "5704924005244",
+   "naam": "Nordlux Paco 3-lichts, messing, E27",
+   "prijs": 64.95,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-keuken.html"
+   ]
+  },
+  "brilliant-hanglamp-bistro-grijs-11170-11": {
+   "sku": "4004353967467",
+   "naam": "Brilliant Bistro, grijs, Ø25 cm, E27",
+   "prijs": 24.7,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-keuken.html"
+   ]
+  },
+  "nordlux-notti-hanglamp-o10cm-e27-grijs": {
+   "sku": "5704924011719",
+   "naam": "Nordlux Notti, grijs, Ø10 cm, E27",
+   "prijs": 20.05,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-keuken.html"
+   ]
+  },
+  "hanglamp-zwart-titanium-classic-e27-1-5m": {
+   "sku": "6097732040019",
+   "naam": "Lighto pendel zwart titanium, E27, 1,5 m",
+   "prijs": 10.75,
+   "op_voorraad": true,
+   "paginas": [
+    "hanglamp-keuken.html"
+   ]
+  },
+  "nordlux-mani-plafondlamp-o32-5cm-led-3000k-wit": {
+   "sku": "5701581367883",
+   "naam": "Nordlux Máni plafondlamp, LED 3000K, 1000 lumen",
+   "prijs": 27.95,
+   "op_voorraad": true,
+   "paginas": [
+    "keukenverlichting.html",
+    "plafondlamp-keuken.html"
+   ]
+  },
+  "nordlux-vic-plafondlamp-o35cm-led-4000k-ip40-wit": {
+   "sku": "5704924015380",
+   "naam": "Nordlux Vic plafondlamp, LED 4000K",
+   "prijs": 28.5,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-keuken.html"
+   ]
+  },
+  "led-downlight-120mm-3000k-warm-wit-6w-rond-inbouw": {
+   "sku": "5999097604855",
+   "naam": "Lighto LED-downlight Ø120 mm, 3000K, inbouw",
+   "prijs": 4.5,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-keuken.html"
+   ]
+  },
+  "led-downlight-184mm-3000k-warm-wit-11w-rond-inbouw": {
+   "sku": "5999097604916",
+   "naam": "Lighto LED-downlight Ø184 mm, 3000K, inbouw",
+   "prijs": 5.5,
+   "op_voorraad": true,
+   "paginas": [
+    "plafondlamp-keuken.html"
+   ]
+  },
+  "moderne-plafondspot-zwart-draaibaar-en-kantelbaar-rond": {
+   "sku": "6097719944965",
+   "naam": "Lighto plafondspot zwart, draai- en kantelbaar, GU10",
+   "prijs": 12.95,
+   "op_voorraad": true,
+   "paginas": [
+    "keukenverlichting.html",
+    "plafondlamp-keuken.html"
+   ]
+  },
+  "lighto-kast-verlichting-met-sensor-led-warm-wit-23-cm-magnetisch": {
+   "sku": "6097720240278",
+   "naam": "Lighto LED-kastverlichting met sensor, oplaadbaar, 23 cm",
+   "prijs": 14.95,
+   "op_voorraad": true,
+   "paginas": [
+    "kastverlichting.html",
+    "keukenverlichting.html"
+   ]
+  },
+  "nordlux-sibelis-wandlamp-zwart-e27": {
+   "sku": "5704924017681",
+   "naam": "Nordlux Sibelis wandlamp zwart, E27",
+   "prijs": 35.25,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-binnen.html",
+    "wandlamp-e27.html"
+   ]
+  },
+  "nordlux-explore-wandlamp-gu10-fitting-blauw": {
+   "sku": "2113251006",
+   "naam": "Nordlux Explore wandlamp blauw, GU10",
+   "prijs": 36.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-gu10.html"
+   ]
+  },
+  "brilliant-wandlamp-moka-wit-75711-75": {
+   "sku": "4004353321153",
+   "naam": "Brilliant Moka wandlamp wit met kurk, GU10",
+   "prijs": 12.95,
+   "op_voorraad": true,
+   "paginas": [
+    "wandlamp-gu10.html"
    ]
   }
  }

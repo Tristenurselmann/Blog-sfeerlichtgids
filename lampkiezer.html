@@ -344,6 +344,14 @@ $('copy').onclick=async()=>{const pl=plan();const t=[`Mijn lampadvies van Sfeerl
   try{await navigator.clipboard.writeText(t);$('copied').textContent='Gekopieerd, plak het in een bericht.';}catch(e){const b=$('shareBox');b.value=t;b.style.display='block';b.select();$('copied').textContent='Selecteer en kopieer de tekst hieronder.';}};
 function save(){try{localStorage.setItem('lampkiezer2',JSON.stringify({A,cur}))}catch(e){}}
 try{const s=JSON.parse(localStorage.getItem('lampkiezer2')||'null');if(s&&s.A){Object.assign(A,s.A);if(!Array.isArray(A.stijl))A.stijl=[];cur=Math.min(s.cur|0,STEPS.length-1);}}catch(e){}
+// voorselectie via de link, bijv. /lampkiezer?stijl=japandi&vorm=rond
+try{const q=new URLSearchParams(location.search);let pre=false;
+  const valid=(k,v)=>Q[k]&&Q[k].some(x=>x[0]===v);
+  for(const k of ['vorm','plafond','punt','gebruik','kleur','licht','budget']){const v=q.get(k);if(v&&valid(k,v)){A[k]=v;pre=true;}}
+  if(q.get('stijl')){const s=q.get('stijl').split(',').filter(v=>valid('stijl',v)).slice(0,2);if(s.length){A.stijl=s;pre=true;}}
+  const m=+q.get('maat');if(m>=80&&m<=300){A.maat=m;pre=true;}
+  if(pre){cur=STEPS.findIndex(s=>s!=='res'&&s!=='maat'&&!ok(s));if(cur<0)cur=STEPS.indexOf('budget');if(cur>1&&!q.get('maat'))cur=Math.min(cur,1);}
+}catch(e){}
 document.querySelectorAll('.opts').forEach(paint);
 show();
 }

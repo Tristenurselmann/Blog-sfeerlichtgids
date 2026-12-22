@@ -141,7 +141,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <div class="top"><div class="in"><div>
 <p style="margin:0 0 10px;font-size:14px;color:#D9D3C7"><a href="/" style="color:#FFFFFF">Sfeerlichtgids</a> › Lampkiezer</p><h1>Lampkiezer: vind de hanglamp die bij jouw eettafel past</h1>
 <p>Acht korte vragen, ongeveer een minuut. Dan zie je welke lampen passen, hoe ze boven jouw tafel hangen en welke lichtbronnen erin moeten.</p>
-<div class="prog"><div class="bar" id="bar"></div><span id="stepn">Stap 1 van 8</span></div></div>
+<div class="prog"><div class="bar" id="bar"></div><span id="stepn">Stap 1 van 8</span><button type="button" id="restart" hidden style="background:none;border:1px solid #6b7770;color:#FFFFFF;border-radius:8px;padding:6px 12px;font-size:14px;min-height:36px">Opnieuw</button></div></div>
 <svg viewBox="0 0 150 150" aria-hidden="true"><line x1="75" y1="0" x2="75" y2="40" stroke="#888" stroke-width="2"/><radialGradient id="g"><stop offset="0" stop-color="#F2C14E" stop-opacity=".55"/><stop offset="1" stop-color="#F2C14E" stop-opacity="0"/></radialGradient><circle cx="75" cy="88" r="62" fill="url(#g)"/><path d="M35 92a40 40 0 0 1 80 0z" fill="#C9A26A"/><path d="M35 92h80" stroke="#8a6a3e" stroke-width="3"/><circle cx="75" cy="88" r="7" fill="#FFE6A3"/></svg>
 </div></div>
 
@@ -248,13 +248,14 @@ function upd(){const s=STEPS[cur];$('next').disabled=!ok(s);}
 function go(d){started=true;cur=Math.max(0,Math.min(STEPS.length-1,cur+d));show();}
 function show(){const s=STEPS[cur];document.querySelectorAll('.step').forEach(x=>x.classList.toggle('on',x.dataset.s===s));
   [...$('bar').children].forEach((b,i)=>b.classList.toggle('on',i<cur||s==='res'));
-  $('stepn').textContent=s==='res'?'Klaar':`Stap ${cur+1} van 8`;
+  $('stepn').textContent=s==='res'?'Klaar':`Stap ${cur+1} van 8`;$('restart').hidden=cur===0;
   if(s==='maat')setMaat();if(s==='res'){shown=3;selIdx=0;result();}
   $('prev').style.visibility=cur?'visible':'hidden';$('nav').style.display=s==='res'?'none':'flex';
   upd();$('next').textContent=s==='budget'?'Toon mijn lampen →':'Volgende →';
   (cur||started)&&document.getElementById('lk').scrollIntoView({behavior:'smooth'});save();}
 $('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
-$('again').onclick=()=>{Object.assign(A,JSON.parse(JSON.stringify(DEF)));document.querySelectorAll('.opts').forEach(paint);cur=0;$('shareBox').style.display='none';show();};
+const restart=()=>{Object.assign(A,JSON.parse(JSON.stringify(DEF)));document.querySelectorAll('.opts').forEach(paint);cur=0;$('shareBox').style.display='none';show();};
+$('again').onclick=restart;$('restart').onclick=restart;
 
 function plan(){const m=A.maat,werk=A.gebruik==='werk';
   const drop=+A.plafond-75-65; // plafond tot onderkant lamp
@@ -342,8 +343,7 @@ $('more').onclick=()=>{shown=6;renderPicks();drawScene();};
 $('copy').onclick=async()=>{const pl=plan();const t=[`Mijn lampadvies van Sfeerlichtgids (sfeerlichtgids.nl/lampkiezer)`,`${$('rtitle').textContent}`,`Formaat: ${pl.size} · ophanghoogte 65 cm boven het blad · licht ${pl.lmLo}–${pl.lmHi} lumen, warm wit`,'',
   ...ranked.slice(0,shown).map((x,i)=>`${i+1}. ${x.p[1]}${x.qty>1?` (${x.qty}×)`:''}: ${eur(x.tot)} + lichtbronnen ${eur(x.bulbs.cost)} = ${eur(x.tot+x.bulbs.cost)}\n   https://sfeerlichtgids.nl/go/${x.p[0]}?utm_content=lampkiezer_share`)].join('\n');
   try{await navigator.clipboard.writeText(t);$('copied').textContent='Gekopieerd, plak het in een bericht.';}catch(e){const b=$('shareBox');b.value=t;b.style.display='block';b.select();$('copied').textContent='Selecteer en kopieer de tekst hieronder.';}};
-function save(){try{localStorage.setItem('lampkiezer2',JSON.stringify({A,cur}))}catch(e){}}
-try{const s=JSON.parse(localStorage.getItem('lampkiezer2')||'null');if(s&&s.A){Object.assign(A,s.A);if(!Array.isArray(A.stijl))A.stijl=[];cur=Math.min(s.cur|0,STEPS.length-1);}}catch(e){}
+function save(){}
 // voorselectie via de link, bijv. /lampkiezer?stijl=japandi&vorm=rond
 try{const q=new URLSearchParams(location.search);let pre=false;
   const valid=(k,v)=>Q[k]&&Q[k].some(x=>x[0]===v);

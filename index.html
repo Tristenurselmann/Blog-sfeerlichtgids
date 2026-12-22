@@ -138,6 +138,68 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 </div>
 </section>
 
+<section id="lamp-scroll" aria-label="Een rotan hanglamp die draait en aangaat" style="position:relative;width:100vw;margin-left:calc(50% - 50vw);margin-bottom:64px">
+<style>
+#lamp-scroll .ls-stage{position:relative;height:100vh;height:100svh;overflow:hidden;background:#070908}
+#lamp-scroll video,#lamp-scroll .ls-static{position:absolute;inset:0;width:100%;height:100%}
+#lamp-scroll .ls-static{display:none;object-fit:cover}
+#lamp-scroll video{object-fit:cover}
+#lamp-scroll.is-static video{display:none}
+#lamp-scroll.is-static .ls-static{display:block}
+#lamp-scroll.is-static .ls-stage{height:auto;aspect-ratio:16/9;min-height:420px}
+#lamp-scroll .ls-copy{position:absolute;left:0;right:0;top:7vh;padding:0 24px;text-align:center;color:#FFFFFF;pointer-events:none}
+#lamp-scroll .ls-copy h2{margin:0;font-size:clamp(30px,4.4vw,56px);line-height:1.08;color:#FFFFFF}
+#lamp-scroll .ls-copy p{margin:12px auto 0;max-width:620px;font-size:clamp(16px,1.5vw,20px);color:#D9D3C7}
+#lamp-scroll .ls-steps{position:absolute;left:0;right:0;bottom:7vh;padding:0 24px;text-align:center;color:#FFFFFF}
+#lamp-scroll .ls-step{position:absolute;left:0;right:0;bottom:0;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s}
+#lamp-scroll .ls-step.on{opacity:1;transform:none}
+#lamp-scroll .ls-step b{display:block;font-size:clamp(20px,2vw,26px);margin-bottom:6px}
+#lamp-scroll .ls-step span{display:block;max-width:560px;margin:0 auto;font-size:16px;color:#D9D3C7}
+#lamp-scroll .ls-step a{display:inline-block;margin-top:14px;background:#1E5B4F;color:#FFFFFF;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:10px}
+#lamp-scroll.is-static .ls-step{position:static;opacity:1;transform:none;margin-top:18px}
+#lamp-scroll.is-static .ls-step:not(:last-child){display:none}
+#lamp-scroll .ls-loader{position:absolute;inset:0;display:grid;place-items:center;color:#D9D3C7;font-size:15px;transition:opacity .4s}
+#lamp-scroll.is-ready .ls-loader{opacity:0;pointer-events:none}
+</style>
+<div class="ls-stage">
+<video muted playsinline preload="none" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/15e9a168-bd07-4e2d-b395-706fdcff2de6.webp" aria-hidden="true"></video>
+<img class="ls-static" alt="Rotan hanglamp die aan is, met een lichtpatroon op de muur" loading="lazy" data-src="https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/15e9a168-bd07-4e2d-b395-706fdcff2de6.webp">
+<div class="ls-copy"><h2>Eén lamp, een hele sfeer</h2><p>Scroll en zie wat warm licht door een open vlechtwerk doet.</p></div>
+<div class="ls-steps">
+<div class="ls-step" data-from="0.03" data-to="0.30"><b>Kies een lamp die ook uit mooi is</b><span>Overdag is een hanglamp een object in je kamer. Vorm en materiaal tellen net zo zwaar als het licht.</span></div>
+<div class="ls-step" data-from="0.30" data-to="0.66"><b>Warm wit: 2700 kelvin</b><span>Warm licht voelt huiselijk. Kies voor sfeer altijd warm wit, en liefst een dimbare lamp.</span></div>
+<div class="ls-step" data-from="0.66" data-to="1.01"><b>Open vlechtwerk tovert patronen</b><span>Rotan en riet laten licht door de gaten vallen: een speels patroon op tafel, muur en plafond.</span><a href="/rotan-hanglamp-eettafel">Bekijk rotan hanglampen →</a></div>
+</div>
+<div class="ls-loader">Laden… <span>0%</span></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded',()=>{
+  const sec=document.getElementById('lamp-scroll'),vid=sec.querySelector('video'),stat=sec.querySelector('.ls-static');
+  const loader=sec.querySelector('.ls-loader'),pct=loader.querySelector('span'),steps=[...sec.querySelectorAll('.ls-step')];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||innerWidth<768||!window.gsap){sec.classList.add('is-static');stat.src=stat.dataset.src;loader.remove();return;}
+  // het licht gaat in de eerste 0,8 s van de clip aan: dat deel krijgt 30% van de scroll, het draaien de rest
+  const timeAt=p=>{const d=vid.duration||5;return p<.3?p/.3*.8:.8+(p-.3)/.7*(d-.85);};
+  const steer=p=>steps.forEach(s=>s.classList.toggle('on',p>=+s.dataset.from&&p<+s.dataset.to));
+  let target=0,raf=0;
+  const seek=()=>{raf=0;if(Math.abs(vid.currentTime-target)>.01)vid.currentTime=target;};
+  const start=()=>{
+    vid.src='https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/961bec51-feca-4c80-8d3b-3a1161b68263.mp4';vid.preload='auto';vid.load();
+    const prog=()=>{try{const b=vid.buffered;if(b.length&&vid.duration)pct.textContent=Math.min(100,Math.round(b.end(b.length-1)/vid.duration*100))+'%';}catch(e){}};
+    vid.addEventListener('progress',prog);
+    let done=false;const ready=()=>{if(done)return;done=true;sec.classList.add('is-ready');gsap.registerPlugin(ScrollTrigger);
+      ScrollTrigger.create({trigger:sec,start:'top top',end:'+=250%',pin:true,scrub:true,anticipatePin:1,
+        onUpdate:s=>{target=timeAt(s.progress);steer(s.progress);if(!raf)raf=requestAnimationFrame(seek);}});};
+    vid.addEventListener('canplaythrough',ready);setTimeout(()=>{if(vid.readyState>=2)ready();},6000);
+  };
+  const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();start();}},{rootMargin:'1200px 0px'});io.observe(sec);
+});
+</script>
+</section>
+
+
 <section style="padding-bottom:64px">
 <h2>Verlichting in de woonkamer</h2>
 <p style="margin:0 0 20px;font-size:17px;line-height:1.6;max-width:780px;color:#5C605A">Van basislicht tot sfeerlampen: zo maak je een lichtplan voor de woonkamer, met per soort lamp de juiste maat, plek en onze keuzes.</p>

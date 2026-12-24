@@ -311,7 +311,7 @@ function draw(){const s=1.78,cx=350,fl=496,Y=c=>fl-c*s,tw=cur.m*s,top=Y(75),lb=Y
   <path d="M0 ${ce}H700M0 ${fl}H700" stroke="#4a564f" stroke-width="2"/><text class="q" x="18" y="${ce+(big?34:24)}">plafond 2,60 m</text>
   ${G}${L}${legs}<rect x="${cx-tw/2}" y="${top}" width="${tw}" height="11" rx="${oval?5.5:2}" fill="#B08D66"/>
   <path d="M${mx} ${lb+4}V${top-4}M${mx-6} ${lb+4}h12M${mx-6} ${top-4}h12" stroke="#F2C14E" stroke-width="1.6" fill="none"/>${big&&tw>430?`<text x="${mx+4}" y="${lb-14}" text-anchor="end">65 cm</text>`:`<text x="${mx+11}" y="${(lb+top)/2+6}">65 cm</text>`}
-  <text class="q" x="${cx}" y="${fl-16}" text-anchor="middle">${Math.round(cur.m)} cm</text>`;}
+  <text class="q" x="${S.v==='rond'?cx+(big?92:70):cx}" y="${top+(big?46:38)}" text-anchor="middle">${S.m} cm</text>`;}
 function tick(){raf=0;const g=goal();let busy=false;cur.n=g.n;for(const k of['m','d','span']){const e=g[k]-cur[k];if(Math.abs(e)>.15){cur[k]+=calm?e:e*.2;busy=true;}else cur[k]=g[k];}draw();if(busy)raf=requestAnimationFrame(tick);}
 function upd(){text();if(!raf)raf=requestAnimationFrame(tick);}
 $('len').addEventListener('input',e=>{S.m=+e.target.value;upd();});

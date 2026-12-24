@@ -1,326 +1,343 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Concept homepage – Sfeerlichtgids</title>
-<meta name="robots" content="noindex, nofollow">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<title>Sfeerlichtgids: sfeerverlichting kiezen voor huis en tuin</title>
+<meta name="description" content="Kies sfeerverlichting die past bij je tafel, kamer en tuin. Zie direct hoe groot je lamp moet zijn, hoe hoog hij hangt en welke lampen erbij passen.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://sfeerlichtgids.nl/">
+<link rel="preload" as="image" href="/img/home/hero-aan.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F7F2E8;--paper:#FFFDF8;--ink:#1F2622;--mut:#5C605A;--line:#E3DACA;--acc:#1E5B4F;--glow:#F2C14E;--night:#141A17;--serif:Newsreader,"Iowan Old Style",Georgia,serif;--sans:Figtree,system-ui,sans-serif}
+@property --r{syntax:'<percentage>';inherits:false;initial-value:0%}
+:root{--cream:#F7F2E8;--paper:#FFFDF8;--ink:#1F2622;--mut:#575C56;--line:#DED6C6;--green:#1E5B4F;--glow:#F2C14E;--night:#141A17;--serif:Newsreader,"Iowan Old Style",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
-a{color:inherit}
-img{display:block;max-width:100%}
-.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:15px 26px;min-height:48px;transition:transform .25s,box-shadow .25s,background .25s}
-.btn.y{background:var(--glow);color:var(--ink);box-shadow:0 8px 30px rgba(242,193,78,.35)}
-.btn.y:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(242,193,78,.5)}
-.btn.o{border:1px solid rgba(255,255,255,.5);color:#fff}
-.btn.o:hover{background:rgba(255,255,255,.1)}
-.btn.g{background:var(--acc);color:#fff}
-.eyebrow{font-size:15px;font-weight:600;color:var(--acc);margin:0 0 12px}
-.rv{opacity:0;transform:translateY(28px)}
-.no-js .rv,.reduce .rv{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.concept{position:fixed;left:16px;bottom:16px;z-index:60;background:var(--ink);color:#fff;font-size:13px;padding:8px 14px;border-radius:999px;opacity:.85}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.06;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,56px)}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+.w{max-width:1240px;margin:0 auto;padding-inline:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:10px;font-weight:700;text-decoration:none;transition:background .2s,transform .2s}
+.btn:active{transform:translateY(1px)}
+.y{background:var(--glow);color:var(--ink)}.y:hover{background:#FFD56E}
+.g{background:var(--green);color:#fff}.g:hover{background:#174A40}
+.tl{font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:10px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://sfeerlichtgids.nl/#website", "url": "https://sfeerlichtgids.nl/", "name": "Sfeerlichtgids", "inLanguage": "nl-NL", "publisher": {"@id": "https://sfeerlichtgids.nl/#organization"}}, {"@type": "Organization", "@id": "https://sfeerlichtgids.nl/#organization", "name": "Sfeerlichtgids", "url": "https://sfeerlichtgids.nl/", "sameAs": ["https://www.pinterest.com/sfeerlichtgids/"]}, {"@type": "CollectionPage", "@id": "https://sfeerlichtgids.nl/#page", "url": "https://sfeerlichtgids.nl/", "name": "Sfeerverlichting kiezen voor huis en tuin", "inLanguage": "nl-NL", "isPartOf": {"@id": "https://sfeerlichtgids.nl/#website"}, "dateModified": "2026-12-24", "hasPart": [{"@type": "WebPage", "url": "https://sfeerlichtgids.nl/hanglamp-boven-de-eettafel", "name": "Hanglamp boven de eettafel"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/verlichting-woonkamer", "name": "Verlichting woonkamer"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/lamp-slaapkamer", "name": "Lamp slaapkamer"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/solar-tuinverlichting", "name": "Solar tuinverlichting"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/buitenverlichting", "name": "Buitenverlichting"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/railverlichting", "name": "Railverlichting"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/rotan-hanglamp", "name": "Rotan hanglamp"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/lumen-en-lichtkleur", "name": "Lumen en lichtkleur"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/keukenverlichting", "name": "Keukenverlichting"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/wandlamp-binnen", "name": "Wandlamp binnen"}, {"@type": "WebPage", "url": "https://sfeerlichtgids.nl/rookglas-lamp", "name": "Rookglas lamp"}]}]}</script>
 </head>
-<body class="no-js">
-<script>document.body.classList.remove('no-js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.body.classList.add('reduce')</script>
-<div class="concept">Concept, nog niet live</div>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
 
-<!-- HEADER -->
 <style>
-.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
-.hd .in{display:flex;align-items:center;gap:28px;height:72px}
-.hd .logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:23px;color:#fff;text-decoration:none;font-weight:600}
-.hd nav{display:flex;gap:22px;margin-left:auto}
-.hd nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:500;opacity:.9}
-.hd nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
-.hd .btn{padding:10px 18px;min-height:42px;font-size:15px}
-.hd.solid{background:rgba(255,253,248,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
-.hd.solid .logo,.hd.solid nav a{color:var(--ink)}
-@media(max-width:900px){.hd nav{display:none}.hd .btn{margin-left:auto}}
+.hd{position:fixed;inset:0 0 auto;z-index:40;color:#fff;transition:background .3s,color .3s}
+.hd .w{display:flex;align-items:center;gap:26px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:700;text-decoration:none;margin-right:auto}
+.hd nav{display:flex;gap:22px}.hd nav a{text-decoration:none;font-size:16px;font-weight:500;padding:8px 0}
+.hd nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hd .btn{min-height:42px;padding:8px 18px;font-size:16px}
+.hd.solid{background:var(--paper);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.mb{display:none}
+@media(max-width:1020px){.hd>.w>nav{display:none}.mb{display:block;position:relative}.mb summary{list-style:none;min-height:44px;display:flex;align-items:center;font-weight:600;padding:0 4px;cursor:pointer}.mb summary::-webkit-details-marker{display:none}
+.mb nav{position:absolute;right:0;top:52px;flex-direction:column;gap:0;background:var(--paper);color:var(--ink);border-radius:14px;padding:10px 20px;min-width:210px;box-shadow:0 18px 50px rgba(20,26,23,.25)}.mb nav a{padding:11px 0;border-bottom:1px solid var(--line)}.mb nav a:last-child{border:0}.hd .w{gap:16px}}
+@media(max-width:480px){.hd .btn{display:none}}
 </style>
-<header class="hd" id="hd"><div class="wrap in">
-<a class="logo" href="/"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v6"/><path d="M5 15a7 7 0 0 1 14 0z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg>Sfeerlichtgids</a>
-<nav aria-label="Hoofdmenu"><a href="/hanglamp-boven-de-eettafel">Eettafel</a><a href="/verlichting-woonkamer">Woonkamer</a><a href="/lamp-slaapkamer">Slaapkamer</a><a href="/buitenverlichting">Buiten</a><a href="/hanglamp-eettafel-per-stijl">Stijlen</a><a href="/kennisbank">Kennisbank</a></nav>
-<a class="btn y" href="/lampkiezer?bron=concept-header">Lampkiezer</a>
+<header class="hd" id="hd"><div class="w">
+<a class="logo" href="/"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg>Sfeerlichtgids</a>
+<nav aria-label="Hoofdmenu"><a href="/hanglamp-boven-de-eettafel">Eettafel</a><a href="/verlichting-woonkamer">Woonkamer</a><a href="/lamp-slaapkamer">Slaapkamer</a><a href="/buitenverlichting">Tuin</a><a href="/hanglamp-eettafel-per-stijl">Stijlen</a><a href="/railverlichting">Railverlichting</a><a href="/hanglamp-eettafel-kopen">Beste lampen</a></nav>
+<a class="btn y" href="/lampkiezer?bron=home-kop">Lampkiezer</a>
+<details class="mb"><summary>Menu</summary><nav aria-label="Mobiel menu"><a href="/hanglamp-boven-de-eettafel">Eettafel</a><a href="/verlichting-woonkamer">Woonkamer</a><a href="/lamp-slaapkamer">Slaapkamer</a><a href="/buitenverlichting">Tuin</a><a href="/hanglamp-eettafel-per-stijl">Stijlen</a><a href="/railverlichting">Railverlichting</a><a href="/hanglamp-eettafel-kopen">Beste lampen</a><a href="/lampkiezer?bron=home-kop">Lampkiezer</a></nav></details>
 </div></header>
 
-<!-- HERO -->
+<main id="inhoud">
 <style>
-.hero{position:relative;min-height:100svh;display:grid;align-items:end;background:var(--night);color:#fff;overflow:hidden}
-.hero .bg{position:absolute;inset:-6% 0 0;background:url(https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140951_18cdfb8a-75f8-4004-804d-ae78bab3e712.png) center/cover;transform-origin:center;will-change:transform}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,26,23,.92) 0%,rgba(20,26,23,.62) 45%,rgba(20,26,23,.1) 100%),linear-gradient(0deg,rgba(20,26,23,.85),transparent 45%)}
-.hero .glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.28),transparent 65%);pointer-events:none;z-index:1;left:60%;top:20%;transform:translate(-50%,-50%);transition:left .6s ease-out,top .6s ease-out}
-.hero .in{position:relative;z-index:2;padding-top:140px;padding-bottom:72px;width:100%}
-.hero h1{font-size:clamp(44px,7vw,96px);max-width:900px;color:#fff}
-.hero h1 em{font-style:italic;color:var(--glow)}
-.hero .lead{font-size:clamp(18px,1.6vw,21px);max-width:560px;color:#E5DFD3;margin:22px 0 32px}
-.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
-.trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:15px;color:#D9D3C7}
-.trust b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:#fff;line-height:1.1}
-.scrollhint{position:absolute;right:28px;bottom:28px;z-index:2;font-size:13px;color:#D9D3C7;display:flex;align-items:center;gap:8px}
-.scrollhint i{width:1px;height:42px;background:linear-gradient(#fff,transparent);animation:drop 1.8s infinite}
-@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(max-width:700px){.scrollhint{display:none}.trust{gap:14px 22px}.trust b{font-size:24px}}
+.hero{position:relative;height:100svh;min-height:600px;max-height:1000px;background:#1b1f27;color:#fff;overflow:hidden;--x:62%;--y:26%}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero .on{--r:0%;-webkit-mask-image:radial-gradient(circle farthest-corner at var(--x) var(--y),#000 calc(var(--r) - 45%),transparent var(--r));mask-image:radial-gradient(circle farthest-corner at var(--x) var(--y),#000 calc(var(--r) - 45%),transparent var(--r));transition:--r 1.7s cubic-bezier(.3,.1,.2,1)}
+.hero.lit .on{--r:150%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,17,11,.74),rgba(24,17,11,.5) 34%,rgba(24,17,11,0) 60%),linear-gradient(180deg,rgba(24,17,11,.5),rgba(24,17,11,0) 18%)}
+.hero .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;pointer-events:none}
+.hero .w>*{pointer-events:auto}
+.hero h1{font-size:clamp(42px,5.6vw,80px);max-width:9.5em}
+.hero .in{font-size:clamp(18px,1.5vw,21px);max-width:25em;margin:20px 0 30px;color:#F3ECDF}
+.cta{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.cord{position:absolute;z-index:3;left:0;top:0;width:64px;margin-left:-32px;height:150px;border:0;background:none;padding:0;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none}
+.cord:active{cursor:grabbing}
+.cord i{position:absolute;left:31px;top:0;width:2px;height:calc(86px + var(--p,0px));background:#F3E3C2;box-shadow:0 0 3px rgba(0,0,0,.6)}
+.cord b{position:absolute;left:23px;top:calc(84px + var(--p,0px));width:18px;height:26px;border-radius:7px 7px 10px 10px;background:linear-gradient(90deg,#E9C992,#A87B43);box-shadow:0 3px 10px rgba(0,0,0,.45)}
+.cord.back i,.cord.back b{transition:height .5s cubic-bezier(.3,2.2,.5,1),top .5s cubic-bezier(.3,2.2,.5,1)}
+.cord.hint i,.cord.hint b{animation:sway 2.6s ease-in-out infinite}.cord i{transform-origin:50% 0}.cord b{transform-origin:50% -84px}
+@keyframes sway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+.cord span{position:absolute;left:52px;top:80px;white-space:nowrap;font-size:15px;font-weight:600;color:#fff;background:rgba(20,26,23,.78);border-radius:8px;padding:5px 11px;pointer-events:none}
+@media(max-width:760px){.hero{max-height:820px}.hero>img{object-position:66% 50%}.hero .w{justify-content:flex-end;padding-bottom:34px}.hero::after{background:linear-gradient(0deg,rgba(24,17,11,.94) 12%,rgba(24,17,11,.72) 46%,rgba(24,17,11,0) 70%),linear-gradient(180deg,rgba(24,17,11,.55),rgba(24,17,11,0) 14%)}.hero .in{margin:14px 0 22px}.cta .btn{width:100%}.cord{height:112px}.cord i{height:calc(46px + var(--p,0px))}.cord b{top:calc(44px + var(--p,0px));transform-origin:50% -44px}.cord span{top:42px}}
 </style>
-<section class="hero" id="hero">
-<div class="bg" id="herobg" role="img" aria-label="Hanglamp boven een eettafel in de avond"></div>
-<div class="glow" id="glow"></div>
-<div class="wrap in">
-<h1 class="h-l"><span class="ln">Het juiste licht</span> <span class="ln">boven <em>jouw</em> eettafel</span></h1>
-<p class="lead h-l">Maat, hoogte en sfeer in één minuut geregeld. Onze lampkiezer rekent het voor je tafel uit en laat zien welke lampen echt passen.</p>
-<div class="ctas h-l"><a class="btn y" href="/lampkiezer?bron=concept-hero">Vind jouw lamp in 1 minuut <span aria-hidden="true">→</span></a><a class="btn o" href="/beste-hanglamp-eettafel">Bekijk de beste lampen</a></div>
-<div class="trust h-l"><span><b data-count="26">0</b>lampen vergeleken</span><span><b>60–75 cm</b>de juiste ophanghoogte</span><span><b data-count="85">0</b>begrippen uitgelegd</span><span><b>17 dec</b>prijzen gecontroleerd</span></div>
+<section class="hero lit" id="hero">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.getElementById("hero").classList.remove("lit")</script>
+<img src="/img/home/hero-uit.jpg" alt="" width="1920" height="1072">
+<img class="on" src="/img/home/hero-aan.jpg" alt="Eettafel met twee rotan hanglampen die warm licht geven" width="1920" height="1072" fetchpriority="high">
+<button class="cord" id="cord" type="button" aria-pressed="true" aria-label="Licht aan of uit"><i></i><b></b><span id="cordt">Trek aan het koord</span></button>
+<div class="w">
+<h1>Vind het licht dat bij jouw tafel past</h1>
+<p class="in">Wij helpen je kiezen: hoe groot de lamp moet zijn, hoe hoog hij hangt en welke lampen daarbij passen.</p>
+<div class="cta"><a class="btn y" href="/lampkiezer?bron=home-hero">Start de lampkiezer</a><a class="tl" href="/beste-hanglamp-eettafel">Bekijk de beste lampen</a></div>
 </div>
-<div class="scrollhint"><i></i>Scroll</div>
 </section>
 
-<!-- TAFELVORM -->
 <style>
-.shape{padding:110px 0 90px;background:var(--paper)}
-.shape .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
-.shape h2{font-size:clamp(36px,4.6vw,60px)}
-.shape .top p{color:var(--mut);margin:0;max-width:460px}
-.shapes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.sh{position:relative;background:var(--bg);border-radius:22px;padding:26px 24px 24px;text-decoration:none;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
-.sh:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(31,38,34,.12)}
-.sh svg{width:100%;height:150px}
-.sh .lamp{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.sh:hover .lamp{transform:translateY(10px)}
-.sh .beam{opacity:.35;transition:opacity .4s}
-.sh:hover .beam{opacity:.9}
-.sh h3{font-size:26px;margin-top:10px}
-.sh p{margin:4px 0 0;color:var(--mut);font-size:15px}
-.sh .go{position:absolute;right:20px;bottom:22px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:background .3s,transform .3s}
-.sh:hover .go{background:var(--acc);transform:rotate(-45deg)}
-@media(max-width:900px){.shape .top{grid-template-columns:1fr}.shapes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.calc{padding:96px 0 104px}
+.calc .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.calc .sub{color:var(--mut);margin:16px 0 28px;max-width:30em}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border:0;padding:0;margin:0 0 26px}
+.seg button{border:1.5px solid var(--line);background:var(--paper);border-radius:12px;padding:12px 4px 9px;font-size:15px;font-weight:600;display:grid;justify-items:center;gap:7px;min-height:78px;transition:border-color .2s,background .2s}
+.seg button:hover{border-color:var(--green)}
+.seg button[aria-pressed=true]{border-color:var(--green);background:var(--green);color:#fff}
+.seg svg{width:42px;height:28px}
+.len{display:flex;justify-content:space-between;align-items:baseline;font-weight:600}
+.len output{font-family:var(--serif);font-size:32px;font-weight:500}
+input[type=range]{width:100%;height:44px;margin:0 0 14px;accent-color:var(--green);cursor:pointer}
+.out{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:20px 0 26px;margin:0}
+.out dt{font-size:14px;color:var(--mut)}.out dd{margin:2px 0 0;font-family:var(--serif);font-size:clamp(20px,1.9vw,25px);line-height:1.2}
+.draw{background:#1F2622;border-radius:20px;overflow:hidden}
+.draw svg{display:block;width:100%;height:auto}
+.draw text{font:600 15px Figtree,sans-serif;fill:#F2C14E}
+.draw .q{fill:#B9BFB6;font-weight:500}
+@media(max-width:600px){.draw text{font-size:25px}}
+@media(max-width:900px){.calc{padding:80px 0 72px}.calc .w{grid-template-columns:1fr;gap:26px}.draw{order:-1;margin-inline:-8px}}
+@media(max-width:420px){.out{grid-template-columns:1fr 1fr}.seg button{font-size:13px}}
 </style>
-<section class="shape" id="vorm"><div class="wrap">
-<div class="top"><div><p class="eyebrow rv">Begin bij je tafel</p><h2 class="rv">Welke vorm heeft jouw eettafel?</h2></div><p class="rv">Kies je tafel en de lampkiezer start meteen met de juiste maat. Daarna zie je welke lampen passen, hoe hoog ze hangen en hoeveel licht je nodig hebt.</p></div>
-<div class="shapes"><a class="sh" href="/lampkiezer?vorm=rond&amp;bron=concept-vorm"><svg viewBox="0 0 300 150" aria-hidden="true"><defs></defs><path d="M112 66H188L236 116H64Z" fill="#F2C14E" class="beam"/><g class="lamp"><line x1="150" y1="0" x2="150" y2="34" stroke="#8b8b8b"/><path d="M110 64a40 32 0 0 1 80 0z" fill="#C9A26A"/></g><ellipse cx="150" cy="128" rx="95" ry="14" fill="#a88763"/></svg><h3>Rond</h3><p>Eén lamp, half zo breed als je tafel</p><span class="go" aria-hidden="true">→</span></a><a class="sh" href="/lampkiezer?vorm=vierkant&amp;bron=concept-vorm"><svg viewBox="0 0 300 150" aria-hidden="true"><defs></defs><path d="M112 66H188L236 116H64Z" fill="#F2C14E" class="beam"/><g class="lamp"><line x1="150" y1="0" x2="150" y2="34" stroke="#8b8b8b"/><path d="M110 64a40 32 0 0 1 80 0z" fill="#C9A26A"/></g><rect x="70" y="116" width="160" height="22" rx="4" fill="#a88763"/></svg><h3>Vierkant</h3><p>Eén lamp of een kleine groep</p><span class="go" aria-hidden="true">→</span></a><a class="sh" href="/lampkiezer?vorm=recht&amp;bron=concept-vorm"><svg viewBox="0 0 300 150" aria-hidden="true"><defs></defs><path d="M84 64H216L262 116H38Z" fill="#F2C14E" class="beam"/><g class="lamp"><line x1="100" y1="0" x2="100" y2="44" stroke="#8b8b8b"/><path d="M84 62a16 16 0 0 1 32 0z" fill="#1F2622"/><line x1="150" y1="0" x2="150" y2="44" stroke="#8b8b8b"/><path d="M134 62a16 16 0 0 1 32 0z" fill="#1F2622"/><line x1="200" y1="0" x2="200" y2="44" stroke="#8b8b8b"/><path d="M184 62a16 16 0 0 1 32 0z" fill="#1F2622"/></g><rect x="30" y="116" width="240" height="22" rx="4" fill="#a88763"/></svg><h3>Rechthoekig</h3><p>Een balk of twee à drie lampen</p><span class="go" aria-hidden="true">→</span></a><a class="sh" href="/lampkiezer?vorm=ovaal&amp;bron=concept-vorm"><svg viewBox="0 0 300 150" aria-hidden="true"><defs></defs><path d="M84 64H216L262 116H38Z" fill="#F2C14E" class="beam"/><g class="lamp"><line x1="100" y1="0" x2="100" y2="44" stroke="#8b8b8b"/><path d="M84 62a16 16 0 0 1 32 0z" fill="#1F2622"/><line x1="150" y1="0" x2="150" y2="44" stroke="#8b8b8b"/><path d="M134 62a16 16 0 0 1 32 0z" fill="#1F2622"/><line x1="200" y1="0" x2="200" y2="44" stroke="#8b8b8b"/><path d="M184 62a16 16 0 0 1 32 0z" fill="#1F2622"/></g><ellipse cx="150" cy="128" rx="125" ry="14" fill="#a88763"/></svg><h3>Ovaal</h3><p>Een rij lampen of een lange balk</p><span class="go" aria-hidden="true">→</span></a></div>
-</div></section>
-
-<!-- VUISTREGELS -->
-<style>
-.rules{background:var(--night);color:#fff;padding:120px 0;overflow:hidden}
-.rules .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:center}
-.rules h2{font-size:clamp(36px,4.6vw,60px);color:#fff}
-.rules .eyebrow{color:var(--glow)}
-.rules .intro{color:#C9C3B6;max-width:480px;margin:18px 0 34px}
-.rl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid rgba(255,255,255,.12)}
-.rl b{font-family:var(--serif);font-size:34px;font-weight:500;color:var(--glow);line-height:1}
-.rl span{color:#E5DFD3}.rl small{display:block;color:#A9AFA6;font-size:14px}
-.rl a{color:#fff}
-.diagram{position:relative;aspect-ratio:1/1;max-width:560px;margin-left:auto;width:100%}
-.diagram svg{width:100%;height:100%}
-@media(max-width:900px){.rules .grid{grid-template-columns:1fr}.diagram{margin:0 auto}}
-</style>
-<section class="rules"><div class="wrap grid">
-<div><p class="eyebrow rv">De vuistregels in tien seconden</p><h2 class="rv">Zo hangt een lamp altijd goed</h2><p class="intro rv">Vier regels waar elke goede eettafellamp aan voldoet. De lampkiezer past ze toe op jouw tafel en plafond.</p>
-<div class="rl rv"><b>60–75</b><span>centimeter tussen tafelblad en onderkant van de lamp<small><a href="/hoogte-hanglamp-boven-eettafel">Hoe hoog hang je een lamp</a></small></span></div>
-<div class="rl rv"><b>½</b><span>van de tafel: zo breed is de lamp boven een ronde of vierkante tafel<small><a href="/hanglamp-per-tafel-en-formaat">Tafel en formaat</a></small></span></div>
-<div class="rl rv"><b>⅓–½</b><span>van de lengte: zo breed is een balk boven een lange tafel<small><a href="/hanglampen-boven-lange-eettafel">Lange eettafel</a></small></span></div>
-<div class="rl rv"><b>2700K</b><span>warm wit, met 800 tot 1.500 lumen boven een gemiddelde tafel<small><a href="/hoeveel-lumen-boven-eettafel">Hoeveel lumen</a></small></span></div>
+<section class="calc" id="tafel"><div class="w">
+<div>
+<h2>Hoe groot is je tafel?</h2>
+<p class="sub">Schuif, en je ziet op schaal welke lamp erboven past.</p>
+<div class="seg" id="seg" role="group" aria-label="Vorm van je tafel">
+<button type="button" data-v="rond" aria-pressed="false"><svg viewBox="0 0 42 28" aria-hidden="true"><circle cx="21" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2"/></svg>Rond</button>
+<button type="button" data-v="vierkant" aria-pressed="false"><svg viewBox="0 0 42 28" aria-hidden="true"><rect x="9" y="2" width="24" height="24" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>Vierkant</button>
+<button type="button" data-v="recht" aria-pressed="true"><svg viewBox="0 0 42 28" aria-hidden="true"><rect x="2" y="6" width="38" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>Lang</button>
+<button type="button" data-v="ovaal" aria-pressed="false"><svg viewBox="0 0 42 28" aria-hidden="true"><ellipse cx="21" cy="14" rx="19" ry="9" fill="none" stroke="currentColor" stroke-width="2"/></svg>Ovaal</button>
 </div>
-<div class="diagram rv" aria-hidden="true"><svg viewBox="0 0 500 500">
-<defs><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2C14E" stop-opacity=".55"/><stop offset="1" stop-color="#F2C14E" stop-opacity=".04"/></linearGradient></defs>
-<line x1="0" y1="40" x2="500" y2="40" stroke="#3a4640" stroke-width="2"/>
-<g id="dlamp"><line x1="250" y1="40" x2="250" y2="200" stroke="#9a9a9a" stroke-width="2"/><path d="M175 262 A75 62 0 0 1 325 262 Z" fill="#C9A26A"/><path d="M188 238h124M180 252h140" stroke="#8a6a3e" stroke-width="2"/><ellipse cx="250" cy="262" rx="75" ry="6" fill="#FFE6A3"/></g>
-<path id="dbeam" d="M178 266 L322 266 L410 372 L90 372 Z" fill="url(#beam)" opacity="0"/>
-<rect x="90" y="372" width="320" height="12" rx="4" fill="#a88763"/><rect x="104" y="384" width="10" height="96" fill="#8a6a3e"/><rect x="386" y="384" width="10" height="96" fill="#8a6a3e"/>
-<line x1="0" y1="480" x2="500" y2="480" stroke="#3a4640"/>
-<g id="dim" opacity="0"><line x1="440" y1="268" x2="440" y2="370" stroke="#F2C14E" stroke-dasharray="4 4"/><text x="450" y="324" fill="#F2C14E" font-family="Figtree" font-size="18">65 cm</text></g>
-<g id="dw" opacity="0"><line x1="175" y1="292" x2="325" y2="292" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/><text x="250" y="312" text-anchor="middle" fill="#fff" fill-opacity=".75" font-family="Figtree" font-size="15">½ tafel</text></g>
-</svg></div>
-</div></section>
-
-<!-- FAVORIETEN -->
-<style>
-.picks{padding:120px 0;background:var(--bg)}
-.picks .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}
-.picks h2{font-size:clamp(36px,4.6vw,60px)}
-.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.pc{background:var(--paper);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
-.pc:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(31,38,34,.12)}
-.pc .im{background:#fff;aspect-ratio:1/1;position:relative;overflow:hidden}
-.pc .im img{width:100%;height:100%;object-fit:contain;padding:24px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.pc:hover .im img{transform:scale(1.06)}
-.pc .tag{position:absolute;top:16px;left:16px;background:var(--ink);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
-.pc .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
-.pc h3{font-size:25px}.pc .why{color:var(--mut);font-size:15px;margin:0 0 10px}
-.pc .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
-.pc .pr{font-weight:800;font-size:22px}
-.pc .btn{padding:11px 18px;min-height:44px;font-size:15px}
-.disc{color:var(--mut);font-size:13px;margin-top:22px}
-@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
-</style>
-<section class="picks"><div class="wrap">
-<div class="top"><div><p class="eyebrow rv">Onze favorieten</p><h2 class="rv">Drie lampen die bijna altijd goed vallen</h2></div><a class="btn g rv" href="/beste-hanglamp-eettafel">Alle beste lampen van 2027 →</a></div>
-<div class="pgrid"><article class="pc"><div class="im"><img src="https://www.meerdanlicht.nl/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/6/0/600091_3.jpg" alt="Lighto Eclipse" loading="lazy" width="600" height="600"><span class="tag">Beste keus</span></div><div class="bd"><h3>Lighto Eclipse</h3><p class="why">Rotan Ø63 cm: warm licht met een speels patroon op tafel.</p><div class="row"><span class="pr">€69,95</span><a class="btn g" href="/go/hanglamp-rotan-naturel-63cm-eclipse?utm_content=concept_home" rel="sponsored nofollow">Bekijk</a></div></div></article><article class="pc"><div class="im"><img src="https://www.meerdanlicht.nl/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/6/0/600030_2.jpg" alt="Lighto Nala" loading="lazy" width="600" height="600"><span class="tag">Beste prijs</span></div><div class="bd"><h3>Lighto Nala</h3><p class="why">Zes rookglazen bollen voor een lange tafel, veel sfeer.</p><div class="row"><span class="pr">€49,95</span><a class="btn g" href="/go/design-hanglamp-zwart-met-smoke-glas-6-lichts-nala?utm_content=concept_home" rel="sponsored nofollow">Bekijk</a></div></div></article><article class="pc"><div class="im"><img src="https://www.meerdanlicht.nl/media/catalog/product/cache/f8158826193ba5faa8b862a9bd1eb9e9/6/0/600031_2.jpg" alt="Lighto Elin" loading="lazy" width="600" height="600"><span class="tag">Voor lange tafels</span></div><div class="bd"><h3>Lighto Elin</h3><p class="why">Vier rookglazen kappen op een rij, rustig en luxe.</p><div class="row"><span class="pr">€99,95</span><a class="btn g" href="/go/hanglamp-zwart-met-smoke-glas-4-lichts-elin?utm_content=concept_home" rel="sponsored nofollow">Bekijk</a></div></div></article></div>
-<p class="disc">Prijzen bij Meerdanlicht, gecontroleerd op 17 december 2026. Sfeerlichtgids is zakelijk verbonden aan Meerdanlicht; koop je via een link, dan krijgen wij een vergoeding en betaal jij hetzelfde. <a href="/hoe-wij-kiezen">Hoe wij kiezen</a>.</p>
-</div></section>
-
-<!-- STIJL MARQUEE -->
-<style>
-.mq{background:var(--acc);color:#fff;padding:26px 0;overflow:hidden}
-.mq .track{display:flex;gap:16px;width:max-content;animation:mq 38s linear infinite}
-.mq:hover .track{animation-play-state:paused}
-.mq a{display:inline-flex;align-items:center;gap:14px;font-family:var(--serif);font-size:clamp(26px,3vw,40px);text-decoration:none;white-space:nowrap;padding:0 8px}
-.mq a::after{content:"✦";font-size:.5em;color:var(--glow)}
-.mq a:hover{color:var(--glow)}
-@keyframes mq{to{transform:translateX(-50%)}}
-</style>
-<section class="mq" aria-label="Stijlen"><div class="track"><a href="/japandi-hanglamp-eettafel">Japandi</a><a href="/rotan-hanglamp-eettafel">Rotan</a><a href="/art-deco-lamp">Art deco</a><a href="/scandinavische-hanglamp-eettafel">Scandinavisch</a><a href="/industriele-hanglamp-eettafel">Industrieel</a><a href="/landelijke-hanglamp-eettafel">Landelijk</a><a href="/rookglas-hanglamp-eettafel">Rookglas</a><a href="/moderne-hanglamp-eettafel">Modern</a><a href="/houten-hanglamp-eettafel">Houten lampen</a><a href="/glazen-hanglamp-eettafel">Glas</a><a aria-hidden="true" tabindex="-1" href="/japandi-hanglamp-eettafel">Japandi</a><a aria-hidden="true" tabindex="-1" href="/rotan-hanglamp-eettafel">Rotan</a><a aria-hidden="true" tabindex="-1" href="/art-deco-lamp">Art deco</a><a aria-hidden="true" tabindex="-1" href="/scandinavische-hanglamp-eettafel">Scandinavisch</a><a aria-hidden="true" tabindex="-1" href="/industriele-hanglamp-eettafel">Industrieel</a><a aria-hidden="true" tabindex="-1" href="/landelijke-hanglamp-eettafel">Landelijk</a><a aria-hidden="true" tabindex="-1" href="/rookglas-hanglamp-eettafel">Rookglas</a><a aria-hidden="true" tabindex="-1" href="/moderne-hanglamp-eettafel">Modern</a><a aria-hidden="true" tabindex="-1" href="/houten-hanglamp-eettafel">Houten lampen</a><a aria-hidden="true" tabindex="-1" href="/glazen-hanglamp-eettafel">Glas</a></div></section>
-
-<!-- RUIMTES BENTO -->
-<style>
-.rooms{padding:120px 0;background:var(--paper)}
-.rooms h2{font-size:clamp(36px,4.6vw,60px);margin-bottom:40px}
-.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:260px;gap:16px}
-.tile{position:relative;border-radius:24px;overflow:hidden;text-decoration:none;color:#fff;background:var(--night)}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.tile:hover img{transform:scale(1.07)}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,26,23,.82),rgba(20,26,23,0) 60%)}
-.tile .tx{position:absolute;left:24px;right:24px;bottom:22px;z-index:1}
-.tile h3{font-size:30px;color:#fff}.tile p{margin:4px 0 0;color:#E5DFD3;font-size:15px}
-.tile.big{grid-column:span 2;grid-row:span 2}.tile.big h3{font-size:44px}
-.tile.wide{grid-column:span 2}
-.tile.plain{background:var(--glow);color:var(--ink)}.tile.plain::after{display:none}.tile.plain h3{color:var(--ink)}.tile.plain p{color:var(--ink)}
-@media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:220px}.tile.big{grid-column:span 2;grid-row:span 1}.tile.big h3{font-size:34px}}
-</style>
-<section class="rooms"><div class="wrap">
-<p class="eyebrow rv">Per ruimte</p><h2 class="rv">Licht voor elke plek in huis</h2>
-<div class="bento"><a class="tile big" href="/hanglamp-boven-de-eettafel"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_140951_18cdfb8a-75f8-4004-804d-ae78bab3e712.png" alt="" loading="lazy"><div class="tx"><h3>Eettafel</h3><p>De hoofdgids: maat, hoogte, licht en onze keuzes</p></div></a><a class="tile " href="/verlichting-woonkamer"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261222_093355_266bb7de-618f-461b-ad4b-8c04043f100f.a68fa5315a4bf06cc5085b777b26f232da175bd3ac40098bdbc67adda9a98f67.png" alt="" loading="lazy"><div class="tx"><h3>Woonkamer</h3><p>Licht in lagen</p></div></a><a class="tile " href="/lamp-slaapkamer"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261222_094101_7af1471c-ede7-4f34-a16c-f4f2d45ead55.894719c1649286ba79c9d27edc435c0379e0ee5f0c3be5931e7cb3ba6b623f0f.png" alt="" loading="lazy"><div class="tx"><h3>Slaapkamer</h3><p>Rustig licht om in te slapen</p></div></a><a class="tile " href="/hanglamp-eettafel-per-stijl"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261211_144149_2f50729e-a18c-4239-bf73-240b3f17a489.png" alt="" loading="lazy"><div class="tx"><h3>Per stijl</h3><p>Van japandi tot art deco</p></div></a><a class="tile " href="/licht-en-hoogte-boven-eettafel"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261215_125129_ff3bda82-70c6-4d48-a600-9eacc4b37abc.png" alt="" loading="lazy"><div class="tx"><h3>Licht en hoogte</h3><p>Lumen, kelvin en ophanghoogte</p></div></a><a class="tile wide" href="/sfeerlampen-woonkamer"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/hf_20261222_093356_84928239-55f4-4dce-ad65-5f5171d68677.63a5669839992b5eaeb78c8d0ac45342e46ecb40aed52e183ee03654c815aa41.png" alt="" loading="lazy"><div class="tx"><h3>Sfeerlampen</h3><p>Tafel- en vloerlampen voor de avond</p></div></a><a class="tile plain" href="/buitenverlichting"><div class="tx"><h3>Buiten en tuin</h3><p>Buitenlampen, sensoren en solar →</p></div></a></div>
-</div></section>
-
-<!-- SCROLL LAMP -->
-<section id="lamp-scroll" aria-label="Een rotan hanglamp die draait en aangaat" style="position:relative;width:100%;margin:0">
-<style>
-#lamp-scroll .ls-stage{position:relative;height:100vh;height:100svh;overflow:hidden;background:#070908}
-#lamp-scroll video,#lamp-scroll .ls-static{position:absolute;inset:0;width:100%;height:100%}
-#lamp-scroll .ls-static{display:none;object-fit:cover}
-#lamp-scroll video{object-fit:cover}
-#lamp-scroll.is-static video{display:none}
-#lamp-scroll.is-static .ls-static{display:block}
-#lamp-scroll.is-static .ls-stage{height:auto;aspect-ratio:16/9;min-height:420px}
-#lamp-scroll .ls-copy{position:absolute;left:0;right:0;top:7vh;padding:0 24px;text-align:center;color:#FFFFFF;pointer-events:none}
-#lamp-scroll .ls-copy h2{margin:0;font-size:clamp(30px,4.4vw,56px);line-height:1.08;color:#FFFFFF}
-#lamp-scroll .ls-copy p{margin:12px auto 0;max-width:620px;font-size:clamp(16px,1.5vw,20px);color:#D9D3C7}
-#lamp-scroll .ls-steps{position:absolute;left:0;right:0;bottom:7vh;padding:0 24px;text-align:center;color:#FFFFFF}
-#lamp-scroll .ls-step{position:absolute;left:0;right:0;bottom:0;opacity:0;transform:translateY(12px);transition:opacity .45s,transform .45s}
-#lamp-scroll .ls-step.on{opacity:1;transform:none}
-#lamp-scroll .ls-step b{display:block;font-size:clamp(20px,2vw,26px);margin-bottom:6px}
-#lamp-scroll .ls-step span{display:block;max-width:560px;margin:0 auto;font-size:16px;color:#D9D3C7}
-#lamp-scroll .ls-step a{display:inline-block;margin-top:14px;background:#1E5B4F;color:#FFFFFF;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:10px}
-#lamp-scroll.is-static .ls-step{position:static;opacity:1;transform:none;margin-top:18px}
-#lamp-scroll.is-static .ls-step:not(:last-child){display:none}
-#lamp-scroll .ls-loader{position:absolute;inset:0;display:grid;place-items:center;color:#D9D3C7;font-size:15px;transition:opacity .4s}
-#lamp-scroll.is-ready .ls-loader{opacity:0;pointer-events:none}
-</style>
-<div class="ls-stage">
-<video muted playsinline preload="none" poster="https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/15e9a168-bd07-4e2d-b395-706fdcff2de6.webp" aria-hidden="true"></video>
-<img class="ls-static" alt="Rotan hanglamp die aan is, met een lichtpatroon op de muur" width="1920" height="1080" loading="lazy" data-src="https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/15e9a168-bd07-4e2d-b395-706fdcff2de6.webp">
-<div class="ls-copy"><h2>Eén lamp, een hele sfeer</h2><p>Scroll en zie wat warm licht door een open vlechtwerk doet.</p></div>
-<div class="ls-steps">
-<div class="ls-step" data-from="0.03" data-to="0.30"><b>Kies een lamp die ook uit mooi is</b><span>Overdag is een hanglamp een object in je kamer. Vorm en materiaal tellen net zo zwaar als het licht.</span></div>
-<div class="ls-step" data-from="0.30" data-to="0.66"><b>Warm wit: 2700 kelvin</b><span>Warm licht voelt huiselijk. Kies voor sfeer altijd warm wit, en liefst een dimbare lamp.</span></div>
-<div class="ls-step" data-from="0.66" data-to="1.01"><b>Open vlechtwerk tovert patronen</b><span>Rotan en riet laten licht door de gaten vallen: een speels patroon op tafel, muur en plafond.</span><a href="/rotan-hanglamp-eettafel">Bekijk rotan hanglampen →</a></div>
+<div class="len"><label for="len" id="lenl">Lengte</label><output id="lenv" for="len">200 cm</output></div>
+<input type="range" id="len" min="120" max="300" step="10" value="200">
+<dl class="out" aria-live="polite"><div><dt>Lamp</dt><dd id="o1">65 tot 100 cm breed</dd></div><div><dt>Boven het blad</dt><dd>60 tot 75 cm</dd></div><div><dt>Licht samen</dt><dd id="o3">800 tot 1.500 lumen</dd></div></dl>
+<a class="btn g" id="calcgo" href="/lampkiezer?vorm=recht&amp;maat=200&amp;bron=home-tafel">Toon lampen voor deze tafel</a>
 </div>
-<div class="ls-loader">Laden… <span>0%</span></div>
-</div>
-<script>
-window.addEventListener('DOMContentLoaded',()=>{
-  const sec=document.getElementById('lamp-scroll'),vid=sec.querySelector('video'),stat=sec.querySelector('.ls-static');
-  const loader=sec.querySelector('.ls-loader'),pct=loader.querySelector('span'),steps=[...sec.querySelectorAll('.ls-step')];
-  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduce||innerWidth<768||!window.gsap){sec.classList.add('is-static');stat.src=stat.dataset.src;loader.remove();return;}
-  // het licht gaat in de eerste 0,8 s van de clip aan: dat deel krijgt 30% van de scroll, het draaien de rest
-  const timeAt=p=>{const d=vid.duration||5;return p<.3?p/.3*.8:.8+(p-.3)/.7*(d-.85);};
-  const steer=p=>steps.forEach(s=>s.classList.toggle('on',p>=+s.dataset.from&&p<+s.dataset.to));
-  let target=0,raf=0;
-  const seek=()=>{raf=0;if(Math.abs(vid.currentTime-target)>.01)vid.currentTime=target;};
-  const start=()=>{
-    vid.src='https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/961bec51-feca-4c80-8d3b-3a1161b68263.mp4';vid.preload='auto';vid.load();
-    const prog=()=>{try{const b=vid.buffered;if(b.length&&vid.duration)pct.textContent=Math.min(100,Math.round(b.end(b.length-1)/vid.duration*100))+'%';}catch(e){}};
-    vid.addEventListener('progress',prog);
-    let done=false;const ready=()=>{if(done)return;done=true;sec.classList.add('is-ready');gsap.registerPlugin(ScrollTrigger);
-      ScrollTrigger.create({trigger:sec,start:'top top',end:'+=250%',pin:true,scrub:true,anticipatePin:1,
-        onUpdate:s=>{target=timeAt(s.progress);steer(s.progress);if(!raf)raf=requestAnimationFrame(seek);}});};
-    vid.addEventListener('canplaythrough',ready);setTimeout(()=>{if(vid.readyState>=2)ready();},6000);
-  };
-  const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){io.disconnect();start();}},{rootMargin:'1200px 0px'});io.observe(sec);
-});
-</script>
-</section>
-
-<!-- KENNIS + FINAL CTA -->
-<style>
-.final{padding:120px 0;background:var(--bg)}
-.final .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
-.card{border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:14px}
-.card h3{font-size:clamp(30px,3vw,42px)}
-.card p{margin:0;max-width:480px}
-.card.k{background:var(--paper);border:1px solid var(--line)}
-.card.c{background:var(--night);color:#fff;position:relative;overflow:hidden}
-.card.c h3{color:#fff}.card.c p{color:#D9D3C7}
-.card.c::before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.35),transparent 65%)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.chips a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;text-decoration:none;background:var(--bg)}
-.chips a:hover{border-color:var(--acc);color:var(--acc)}
-.card .btn{align-self:flex-start;margin-top:auto}
-@media(max-width:900px){.final .grid{grid-template-columns:1fr}}
-</style>
-<section class="final"><div class="wrap grid">
-<div class="card k rv"><p class="eyebrow" style="margin:0">Kennisbank</p><h3>Lumen, kelvin, E27? In gewone taal.</h3><p>85 verlichtingsbegrippen van A tot Z, elk met een voorbeeld uit huis.</p>
-<div class="chips"><a href="/kennisbank#lumen-lm">Lumen</a><a href="/kennisbank#kelvin-k">Kelvin</a><a href="/e27-fitting">E27</a><a href="/gu10-fitting">GU10</a><a href="/ip-waarde-verlichting">IP44</a><a href="/cri-kleurweergave">CRI</a><a href="/led-dimmer">Leddimmer</a></div>
-<a class="btn g" href="/kennisbank">Naar de kennisbank →</a></div>
-<div class="card c rv"><p class="eyebrow" style="margin:0;color:var(--glow)">Nog aan het twijfelen?</p><h3>Acht vragen, en je weet welke lamp past.</h3><p>Maat, ophanghoogte, lichtbronnen en totaalprijs, met een schets op schaal boven jouw eigen tafel.</p><a class="btn y" href="/lampkiezer?bron=concept-final">Start de lampkiezer →</a></div>
+<div class="draw"><svg id="draw" viewBox="0 0 700 520" role="img" aria-label="Schets op schaal van je tafel met de passende lamp erboven"></svg></div>
 </div></section>
 
 <style>
-.ft{background:var(--night);color:#C9C3B6;padding:56px 0 40px;font-size:15px}
-.ft .in{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between}
-.ft a{color:#fff;text-decoration:none}.ft a:hover{text-decoration:underline}
-.ft p{max-width:520px;margin:0}
-.ft nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.picks{background:var(--paper);padding:96px 0 88px}
+.picks .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 30px;margin-bottom:36px}
+.pg{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.pc{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.pc.f{grid-column:span 12;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.pc.h{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.pc .ph{overflow:hidden;background:#fff}.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .ph img{transform:scale(1.035)}
+.pc.f .ph{height:440px}.pc.h .ph img{object-fit:contain;padding:16px}
+.pc .b{padding:30px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;justify-content:center}
+.pc.f .b{padding:40px}.pc h3{font-size:27px}.pc.f h3{font-size:40px}
+.pc .fit{font-weight:600;color:var(--green)}.pc .con{color:var(--mut);font-size:15px}
+.pr{font-size:25px;font-weight:700;margin-top:6px}
+.disc{font-size:14px;color:var(--mut);margin-top:24px;max-width:62em}
+@media(max-width:1000px){.pc.h{grid-column:span 12}}
+@media(max-width:700px){.picks{padding:80px 0}.pc.f,.pc.h{grid-template-columns:1fr}.pc.f .ph{height:250px}.pc.h .ph{height:270px}.pc .b,.pc.f .b{padding:22px}.pc.f h3{font-size:32px}.pc .btn{width:100%}}
 </style>
-<footer class="ft"><div class="wrap in"><p><strong style="color:#fff;font-family:var(--serif);font-size:20px">Sfeerlichtgids</strong><br>Vuistregels en eerlijke keuzes voor sfeervol licht in huis. We zijn zakelijk verbonden aan webshop Meerdanlicht; al onze productlinks gaan daarheen.</p>
-<nav aria-label="Footer"><a href="/lampkiezer">Lampkiezer</a><a href="/hanglamp-boven-de-eettafel">Eettafel</a><a href="/kennisbank">Kennisbank</a><a href="/hoe-wij-kiezen">Hoe wij kiezen</a><a href="/over-ons">Over ons</a></nav></div></footer>
+<section class="picks" id="reviews"><div class="w">
+<div class="top"><h2>Drie lampen om mee te beginnen</h2><a class="tl" href="/beste-hanglamp-eettafel">Alle beste lampen van 2027</a></div>
+<div class="pg"><article class="pc f"><div class="ph"><img src="/img/home/stijl-japandi.jpg" alt="Lighto Eclipse van rotan boven een ronde eettafel" width="1440" height="806" loading="lazy"></div><div class="b"><h3>Lighto Eclipse</h3><p class="fit">Voor een ronde tafel van zo’n 120 cm</p><p>Groot open vlechtwerk van 63 cm breed. Geeft veel licht op tafel en een duidelijk patroon op de muur.</p><p class="con">Let op: boven een kleinere tafel is hij te groot.</p><p class="pr">€69,95</p><a class="btn g" href="/go/hanglamp-rotan-naturel-63cm-eclipse?utm_content=home_1" rel="sponsored nofollow" target="_blank">Bekijk bij Meerdanlicht</a></div></article><article class="pc h"><div class="ph"><img src="/img/home/lamp-nala.jpg" alt="Lighto Nala met zes kappen van rookglas" width="800" height="800" loading="lazy"></div><div class="b"><h3>Lighto Nala</h3><p class="fit">Voor een lange tafel, klein budget</p><p>Zes lichtpunten aan één plafondplaat.</p><p class="con">Let op: rookglas dempt het licht, kies fellere lampen.</p><p class="pr">€49,95</p><a class="btn g" href="/go/design-hanglamp-zwart-met-smoke-glas-6-lichts-nala?utm_content=home_2" rel="sponsored nofollow" target="_blank">Bekijk bij Meerdanlicht</a></div></article><article class="pc h"><div class="ph"><img src="/img/home/lamp-elin.jpg" alt="Lighto Elin met vier verschillende kappen van rookglas" width="800" height="800" loading="lazy"></div><div class="b"><h3>Lighto Elin</h3><p class="fit">Voor een lange tafel, meer karakter</p><p>Vier kappen, elk met een eigen vorm.</p><p class="con">Let op: rookglas dempt het licht, kies fellere lampen.</p><p class="pr">€99,95</p><a class="btn g" href="/go/hanglamp-zwart-met-smoke-glas-4-lichts-elin?utm_content=home_3" rel="sponsored nofollow" target="_blank">Bekijk bij Meerdanlicht</a></div></article></div>
+<p class="disc">Prijzen bij Meerdanlicht, gecontroleerd op 17 december 2026. We zijn zakelijk verbonden aan webshop Meerdanlicht, en al onze productlinks gaan daarheen. Koop je via zo'n link, dan krijgen wij een vergoeding; jij betaalt hetzelfde.</p>
+</div></section>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<style>
+.st{position:relative;height:92svh;min-height:600px;max-height:940px;background:var(--night);color:#fff;overflow:hidden}
+.st .im{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .8s,transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.st .im.on{opacity:1;transform:none}
+.st::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(17,14,11,.93) 4%,rgba(17,14,11,.7) 30%,rgba(17,14,11,0) 56%)}
+.st .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px}
+.st h2{margin-bottom:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:2px 28px;margin-bottom:22px}
+.tabs button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:6px 0;font-size:19px;font-weight:600;color:#EFE8DB;min-height:44px;white-space:nowrap}
+.tabs button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+.tabs button[aria-selected=true]{border-color:var(--glow);color:#fff}
+.sd{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;justify-content:space-between}
+.sd p{max-width:34em;font-size:18px;color:#F3ECDF;min-height:2lh}
+.sd div{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+@media(max-width:760px){.st{height:86svh;min-height:560px}.st .w{padding-bottom:28px}.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-24px;padding-inline:24px;scrollbar-width:none;gap:2px 24px}.tabs::-webkit-scrollbar{display:none}.sd p{font-size:17px}.sd .btn{width:100%}.sd div{width:100%}}
+</style>
+<section class="st" id="stijlen" aria-label="Stijlen">
+<img class="im on" src="/img/home/stijl-art-deco.jpg" alt="Eettafel in art deco" width="1440" height="810" loading=lazy>
+<img class="im" data-src="/img/home/stijl-japandi.jpg" alt="Eettafel in japandi" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-industrieel.jpg" alt="Eettafel in industriële stijl" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-scandinavisch.jpg" alt="Eettafel in Scandinavische stijl" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-rotan.jpg" alt="Eettafel in rotan" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-landelijk.jpg" alt="Eettafel in landelijke stijl" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-modern.jpg" alt="Eettafel in moderne stijl" width="1440" height="810">
+<img class="im" data-src="/img/home/stijl-retro.jpg" alt="Eettafel in retrostijl" width="1440" height="810">
+<div class="w"><h2>Welke stijl is van jou?</h2>
+<div class="tabs" id="tabs" role="tablist" aria-label="Kies een stijl"><button type="button" role="tab" aria-controls="stp" aria-selected="true">Art deco</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Japandi</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Industrieel</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Scandinavisch</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Rotan</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Landelijk</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Modern</button><button type="button" role="tab" aria-controls="stp" aria-selected="false">Retro</button></div>
+<div class="sd" id="stp" role="tabpanel"><p id="std"></p><div><a class="btn y" id="stk" href="/lampkiezer"></a><a class="tl" id="stg" href="/hanglamp-eettafel-per-stijl"></a></div></div>
+<noscript><a href="/art-deco-lamp">Art deco</a> <a href="/japandi-hanglamp-eettafel">Japandi</a> <a href="/industriele-hanglamp-eettafel">Industrieel</a> <a href="/scandinavische-hanglamp-eettafel">Scandinavisch</a> <a href="/rotan-hanglamp-eettafel">Rotan</a> <a href="/landelijke-hanglamp-eettafel">Landelijk</a> <a href="/moderne-hanglamp-eettafel">Modern</a> <a href="/retro-hanglamp-eettafel">Retro</a></noscript>
+</div></section>
+
+<style>
+.rm{padding:96px 0}
+.rm h2{margin-bottom:34px}
+.rg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.rg a{text-decoration:none;display:block}
+.rg .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5}
+.rg img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.rg a:hover img{transform:scale(1.045)}.rg h3{font-size:27px;margin:16px 0 2px}.rg p{color:var(--mut);font-size:16px}
+.rg a:hover h3{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+@media(max-width:900px){.rm{padding:80px 0}.rg{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.rg h3{font-size:23px;margin-top:12px}.rg p{font-size:15px}}
+</style>
+<section class="rm"><div class="w"><h2>Ook licht voor de rest van je huis</h2><div class="rg"><a href="/verlichting-woonkamer"><div class="ph"><img src="/img/home/ruimte-woonkamer.jpg" alt="" width="900" height="675" loading="lazy"></div><h3>Woonkamer</h3><p>Drie lagen licht rond de bank</p></a><a href="/lamp-slaapkamer"><div class="ph"><img src="/img/home/ruimte-slaapkamer.jpg" alt="" width="900" height="675" loading="lazy"></div><h3>Slaapkamer</h3><p>Rustig licht en een goede leeslamp</p></a><a href="/keukenverlichting"><div class="ph"><img src="/img/home/ruimte-keuken.jpg" alt="" width="900" height="675" loading="lazy"></div><h3>Keuken</h3><p>Helder op het werkblad, warm erboven</p></a><a href="/buitenverlichting"><div class="ph"><img src="/img/home/ruimte-buiten.jpg" alt="" width="900" height="675" loading="lazy"></div><h3>Tuin</h3><p>Licht bij de deur, het pad en de tafel</p></a></div></div></section>
+
+<style>
+.spin{background:#070908;color:#fff;height:200vh;position:relative}
+.spin .s{position:sticky;top:0;height:100vh;overflow:hidden}
+.spin video,.spin .po{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spin .po{display:none}
+.spin .s::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,9,8,.86),rgba(7,9,8,.25) 42%,rgba(7,9,8,0) 60%)}
+.spin .w{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px}
+.spin h2{max-width:8em}.spin p{max-width:21em;color:#E3DCCF}
+.spin.still{height:auto}.spin.still .s{position:relative;height:auto}.spin.still video{display:none}.spin.still .po{display:block;position:static;height:auto;aspect-ratio:16/10}.spin.still .s::after{display:none}.spin.still .w{height:auto;padding-block:30px 56px}
+</style>
+<section class="spin" id="spin"><div class="s">
+<video muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<img class="po" alt="Brandende rotan hanglamp met een lichtpatroon op de muur" width="1280" height="720" loading="lazy" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/15e9a168-bd07-4e2d-b395-706fdcff2de6.webp">
+<div class="w"><h2>Rotan tekent schaduw op je muur</h2><p>Licht valt door het open vlechtwerk en geeft een patroon op tafel, muur en plafond. Kies een warme lamp van 2700 kelvin.</p><a class="btn y" href="/rotan-hanglamp-eettafel">Bekijk rotan hanglampen</a></div>
+</div></section>
+
+<style>
+.dir{background:var(--paper);padding:88px 0}
+.dir .w{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px}
+.dir .side p{color:var(--mut);margin:14px 0 20px;max-width:24em}
+.ac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;align-items:start}
+.ac details{border-top:1px solid var(--line)}
+.ac summary{display:flex;justify-content:space-between;align-items:center;min-height:58px;cursor:pointer;font-weight:600;font-size:18px;list-style:none}
+.ac summary::-webkit-details-marker{display:none}
+.ac summary::after{content:"";width:9px;height:9px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 6px 4px;transition:transform .25s}
+.ac details[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.ac ul{list-style:none;margin:0;padding:0 0 18px}.ac li a{display:block;padding:6px 0;text-decoration:none}.ac li a:hover{text-decoration:underline;text-underline-offset:4px}
+.end{background:var(--green);color:#fff;padding:80px 0}
+.end .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px 48px}
+.end p{margin-top:12px;max-width:34em;color:#E4EFEB}
+.how{padding:44px 0;font-size:16px}.how p{max-width:56em}
+.bar{position:fixed;inset:auto 0 0;z-index:35;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--paper);box-shadow:0 -1px 0 var(--line);transform:translateY(110%);transition:transform .3s;display:none;visibility:hidden}
+.bar .btn{width:100%}
+@media(max-width:760px){.bar{display:block}.bar.on{transform:none;visibility:visible}}
+@media(max-width:900px){.dir{padding:80px 0}.dir .w{grid-template-columns:1fr;gap:26px}}
+@media(max-width:600px){.ac{grid-template-columns:1fr}.end{padding:60px 0}.end .btn{width:100%}}
+</style>
+<section class="dir"><div class="w">
+<div class="side"><h2>Zoek je iets anders?</h2><p>Alle gidsen op onderwerp. Kom je een woord tegen dat je niet kent, kijk dan in de kennisbank.</p><a class="tl" href="/kennisbank">Naar de kennisbank</a></div>
+<div class="ac"><details><summary>Eettafel</summary><ul><li><a href="/hanglamp-boven-de-eettafel">Hanglamp boven de eettafel</a></li><li><a href="/hoogte-hanglamp-boven-eettafel">Hoe hoog hang je de lamp</a></li><li><a href="/hanglamp-per-tafel-en-formaat">Tafel en formaat</a></li><li><a href="/hanglampen-boven-lange-eettafel">Lampen bij een lange tafel</a></li><li><a href="/lichtpunt-niet-boven-eettafel">Lichtpunt niet boven de tafel</a></li><li><a href="/licht-en-hoogte-boven-eettafel">Licht en hoogte</a></li><li><a href="/lichtbron-hanglamp-eettafel">Welke lichtbron</a></li><li><a href="/dimbare-hanglamp-eettafel">Dimbaar of slim</a></li><li><a href="/hanglamp-eettafel-onder-100-euro">Hanglampen onder €100</a></li><li><a href="/rookglas-hanglamp-eettafel">Rookglas boven de eettafel</a></li><li><a href="/hanglamp-eettafel-per-stijl">Alle stijlen</a></li></ul></details><details><summary>Woonkamer</summary><ul><li><a href="/verlichting-woonkamer">Verlichting in de woonkamer</a></li><li><a href="/hanglamp-woonkamer">Hanglamp</a></li><li><a href="/plafondlamp-woonkamer">Plafondlamp</a></li><li><a href="/wandlamp-woonkamer">Wandlamp</a></li><li><a href="/sfeerlampen-woonkamer">Sfeerlampen</a></li></ul></details><details><summary>Slaapkamer</summary><ul><li><a href="/lamp-slaapkamer">Licht in de slaapkamer</a></li><li><a href="/hanglamp-slaapkamer">Hanglamp</a></li><li><a href="/wandlamp-slaapkamer">Wandlamp</a></li><li><a href="/nachtlampje-slaapkamer">Nachtlampje</a></li><li><a href="/lampjes-slaapkamer">Kleine lampjes</a></li></ul></details><details><summary>Keuken</summary><ul><li><a href="/keukenverlichting">Keukenverlichting</a></li><li><a href="/hanglamp-keuken">Hanglamp</a></li><li><a href="/plafondlamp-keuken">Plafondlamp</a></li><li><a href="/kastverlichting">Kastverlichting</a></li></ul></details><details><summary>Buiten</summary><ul><li><a href="/buitenverlichting">Buitenverlichting</a></li><li><a href="/buitenlamp-met-sensor">Buitenlamp met sensor</a></li><li><a href="/wandlamp-buiten">Wandlamp buiten</a></li><li><a href="/grondspots-buiten">Grondspots</a></li><li><a href="/buitenlamp-op-batterij">Op batterij</a></li><li><a href="/landelijke-buitenlamp">Landelijke buitenlamp</a></li></ul></details><details><summary>Solar</summary><ul><li><a href="/solar-tuinverlichting">Solar tuinverlichting</a></li><li><a href="/solar-lantaarn-buiten">Lantaarns</a></li><li><a href="/solar-tafellamp-buiten">Tafellampen</a></li><li><a href="/buitenlamp-zonne-energie">Buitenlamp met sensor</a></li><li><a href="/solar-schutting-verlichting">Schuttingverlichting</a></li></ul></details><details><summary>Railverlichting</summary><ul><li><a href="/railverlichting">Zo plan je een rail</a></li><li><a href="/railverlichting-keuken">In de keuken</a></li><li><a href="/railverlichting-woonkamer">In de woonkamer</a></li><li><a href="/railverlichting-hanglamp">Hanglamp aan de rail</a></li><li><a href="/1-fase-railverlichting">1-fase rail uitgelegd</a></li></ul></details><details><summary>Wandlampen</summary><ul><li><a href="/wandlamp-binnen">Wandlampen voor binnen</a></li><li><a href="/wandlamp-e27">Met E27-fitting</a></li><li><a href="/wandlamp-gu10">Met GU10-spot</a></li></ul></details><details><summary>Rotan en rookglas</summary><ul><li><a href="/rotan-hanglamp">Rotan hanglampen</a></li><li><a href="/grote-rotan-hanglamp">Grote rotan hanglamp</a></li><li><a href="/kleine-rotan-hanglamp">Kleine rotan hanglamp</a></li><li><a href="/rotan-of-riet">Rotan, riet of bamboe</a></li><li><a href="/rookglas-lamp">Lampen van rookglas</a></li><li><a href="/rookglas-hanglamp">Rookglas hanglamp</a></li><li><a href="/rookglas-plafondlamp">Rookglas plafondlamp</a></li></ul></details><details><summary>Licht uitgelegd</summary><ul><li><a href="/lumen-en-lichtkleur">Lumen en lichtkleur</a></li><li><a href="/watt-naar-lumen">Watt naar lumen</a></li><li><a href="/kleurtemperatuur">Kleurtemperatuur</a></li><li><a href="/2700k-warm-wit">2700K warm wit</a></li><li><a href="/hoeveel-lumen-per-kamer">Lumen per kamer</a></li></ul></details></div>
+</div></section>
+
+<section class="end" id="slot"><div class="w"><div><h2>Twijfel je nog?</h2><p>Beantwoord acht korte vragen. Je krijgt lampen die passen bij je tafel, plafond en stijl, met de lichtbronnen en de totaalprijs erbij.</p></div><a class="btn y" href="/lampkiezer?bron=home-slot">Start de lampkiezer</a></div></section>
+
+<section class="how"><div class="w"><p><strong>Zo werken we.</strong> We kiezen lampen op specificaties, maat, licht en prijs, en noemen bij elke lamp ook het nadeel. Lees meer in <a href="/hoe-wij-kiezen">hoe wij kiezen</a> en <a href="/over-ons">over ons</a>.</p></div></section>
+</main>
+<div class="bar" id="bar"><a class="btn y" href="/lampkiezer?bron=home-balk">Vind jouw lamp</a></div>
+
+<style>.sf{background:#1F2622;color:#FFFFFF;padding:56px 24px 28px;font-size:15px}.sf a{color:#FFFFFF;text-decoration:none;opacity:.85}.sf a:hover{opacity:1;text-decoration:underline;color:#FFFFFF}.sf-in{max-width:1200px;margin:0 auto}.sf-cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}.sf h2{font-size:16px;font-weight:600;margin:0 0 14px;color:#FFFFFF}.sf ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}.sf-logo{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:700;opacity:1!important;margin-bottom:12px}.sf-intro{margin:0;line-height:1.6;opacity:.85;max-width:300px}@media (max-width:860px){.sf-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.sf-brand{grid-column:1/-1}}@media (max-width:480px){.sf-cols{grid-template-columns:minmax(0,1fr)}}
+
+.sf h2{font-family:Figtree,system-ui,sans-serif;letter-spacing:0}</style>
+<footer class="sf">
+<div class="sf-in" style="max-width:1152px">
+<div class="sf-cols">
+<div class="sf-brand"><a href="/" class="sf-logo"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="#1E5B4F" stroke-width="2"><path d="M14 2v6"/><path d="M5 18c0-5 4-10 9-10s9 5 9 10z"/><path d="M11 22a3 3 0 0 0 6 0"/></svg><span>Sfeerlicht<span style="color:#1E5B4F">gids</span></span></a><p class="sf-intro">Hulp bij het kiezen van sfeerverlichting in huis en tuin. Begin bij de hanglamp boven de eettafel: maat, hoogte, lichtkleur en stijl.</p><p class="sf-social" style="margin:14px 0 0"><a href="https://www.pinterest.com/sfeerlichtgids/" rel="me noopener" target="_blank" style="display:inline-flex;align-items:center;gap:8px;color:#FFFFFF;font-weight:600;text-decoration:none"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="7"/><path d="M12 17v5"/><circle cx="12" cy="10" r="2"/></svg>Volg ons op Pinterest</a></p></div>
+<nav aria-label="Onderwerpen"><h2>Onderwerpen</h2><ul><li><a href="/verlichting-woonkamer">Verlichting woonkamer</a></li><li><a href="/lamp-slaapkamer">Lamp slaapkamer</a></li><li><a href="/solar-tuinverlichting">Solar tuinverlichting</a></li><li><a href="/buitenverlichting">Buitenverlichting</a></li><li><a href="/railverlichting">Railverlichting</a></li><li><a href="/rotan-hanglamp">Rotan hanglamp</a></li><li><a href="/keukenverlichting">Keukenverlichting</a></li><li><a href="/wandlamp-binnen">Wandlamp binnen</a></li><li><a href="/rookglas-lamp">Rookglas lamp</a></li><li><a href="/lumen-en-lichtkleur">Lumen en lichtkleur</a></li><li><a href="/hanglamp-eettafel-per-stijl">Per stijl</a></li><li><a href="/hanglamp-eettafel-materiaal-en-kleur">Materiaal en kleur</a></li><li><a href="/hanglamp-per-tafel-en-formaat">Tafel en formaat</a></li><li><a href="/licht-en-hoogte-boven-eettafel">Licht en hoogte</a></li><li><a href="/hanglamp-eettafel-soorten">Soort lamp</a></li><li><a href="/hanglamp-eettafel-jouw-situatie">Jouw situatie</a></li><li><a href="/hanglamp-eettafel-kopen">Kopen en vergelijken</a></li></ul></nav>
+<nav aria-label="Handig"><h2>Handig</h2><ul><li><a href="/lampkiezer">Lampkiezer</a></li><li><a href="/kennisbank">Kennisbank</a></li><li><a href="/hanglamp-boven-de-eettafel#maatwijzer">Maatwijzer</a></li><li><a href="/hanglamp-boven-de-eettafel#reviews">Onze favorieten</a></li><li><a href="/hanglamp-boven-de-eettafel#faq">Veelgestelde vragen</a></li></ul></nav>
+<nav aria-label="Over deze site"><h2>Over deze site</h2><ul><li><a href="/over-ons">Over ons</a></li><li><a href="/hoe-wij-kiezen">Hoe wij kiezen</a></li><li><a href="https://www.meerdanlicht.nl/" rel="sponsored nofollow">meerdanlicht.nl</a></li></ul></nav>
+</div>
+</div>
+</footer>
+
 <script>
 {
-const reduce=document.body.classList.contains('reduce');
-const hd=document.getElementById('hd');
-addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>innerHeight*.75),{passive:true});
-// lichtgloed volgt de muis in de hero
-const hero=document.getElementById('hero'),glow=document.getElementById('glow');
-hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();glow.style.left=(e.clientX-r.left)+'px';glow.style.top=(e.clientY-r.top)+'px';});
-// tellers
-const count=el=>{const n=+el.dataset.count,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
-if(reduce||!window.gsap){document.querySelectorAll('[data-count]').forEach(el=>el.textContent=el.dataset.count);
-  ['dbeam','dim','dw'].forEach(i=>document.getElementById(i).setAttribute('opacity','1'));}
-else{
-  gsap.registerPlugin(ScrollTrigger);
-  gsap.from('.hero .h-l',{y:40,opacity:0,duration:1.1,ease:'power3.out',stagger:.14,delay:.15,onComplete:()=>document.querySelectorAll('[data-count]').forEach(count)});
-  gsap.fromTo('#herobg',{scale:1.12},{scale:1,duration:2.2,ease:'power2.out'});
-  gsap.to('#herobg',{yPercent:12,ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.utils.toArray('.rv').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
-  gsap.from('.sh',{y:60,opacity:0,duration:.9,ease:'power3.out',stagger:.1,scrollTrigger:{trigger:'.shapes',start:'top 85%'}});
-  gsap.from('.pc',{y:60,opacity:0,duration:.9,ease:'power3.out',stagger:.12,scrollTrigger:{trigger:'.pgrid',start:'top 85%'}});
-  gsap.from('.tile',{y:50,opacity:0,scale:.97,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:'.bento',start:'top 85%'}});
-  // lamp zakt naar 65 cm en gaat aan
-  const tl=gsap.timeline({scrollTrigger:{trigger:'.diagram',start:'top 75%'}});
-  tl.from('#dlamp',{y:-150,duration:1.3,ease:'bounce.out'}).to('#dbeam',{attr:{opacity:1},duration:.8},'-=.2').to('#dim',{attr:{opacity:1},duration:.5}).to('#dw',{attr:{opacity:1},duration:.5},'<');
-}
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- hero: licht aan en uit ---- */
+const hero=$('hero'),cord=$('cord'),on=hero.querySelector('.on');
+const LAMP=[.6195,.315]; // onderkant grote lamp, als deel van de foto
+function place(){const W=hero.clientWidth,H=hero.clientHeight,s=Math.max(W/1920,H/1072),op=parseFloat(getComputedStyle(on).objectPosition)/100;
+  const x=(W-1920*s)*op+1920*s*LAMP[0],y=(H-1072*s)*.5+1072*s*LAMP[1];
+  hero.style.setProperty('--x',x+'px');hero.style.setProperty('--y',(y-40*s)+'px');cord.style.left=x+'px';cord.style.top=(y-3)+'px';}
+place();addEventListener('resize',place);
+let used=false;
+function light(v){hero.classList.toggle('lit',v);cord.setAttribute('aria-pressed',v);}
+function pull(){used=true;cord.classList.remove('hint');$('cordt').hidden=true;light(!hero.classList.contains('lit'));}
+if(!calm){light(false);const go=()=>setTimeout(()=>{if(!used){light(true);cord.classList.add('hint');}},1000);on.complete?go():on.addEventListener('load',go,{once:true});}
+let y0=null,p=0;
+cord.addEventListener('pointerdown',e=>{y0=e.clientY;p=0;cord.classList.remove('back','hint');cord.setPointerCapture(e.pointerId);});
+cord.addEventListener('pointermove',e=>{if(y0===null)return;p=Math.max(0,Math.min(60,e.clientY-y0));cord.style.setProperty('--p',p+'px');});
+const drop=()=>{if(y0===null)return;y0=null;if(p<4&&!calm)cord.style.setProperty('--p','26px');requestAnimationFrame(()=>{cord.classList.add('back');cord.style.setProperty('--p','0px');});};
+cord.addEventListener('pointerup',drop);cord.addEventListener('pointercancel',drop);
+cord.addEventListener('click',pull);
+
+/* ---- kop en mobiele knop ---- */
+const seen=new Map(),sync=()=>{$('hd').classList.toggle('solid',!seen.get(hero));$('bar').classList.toggle('on',!seen.get(hero)&&!seen.get($('slot'))&&!seen.get($('tafel'))&&!seen.get($('stijlen')));};
+const io=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target,e.isIntersecting));sync();},{rootMargin:'-70px 0px 0px 0px'});
+[hero,$('slot'),$('tafel'),$('stijlen')].forEach(e=>io.observe(e));
+
+/* ---- tafel op schaal ---- */
+const S={v:'recht',m:200},cur={m:200,round:0,d:30,n:3,span:85};let raf=0;
+const long=()=>S.v==='recht'||S.v==='ovaal',nl=x=>x.toLocaleString('nl-NL');
+function goal(){const m=S.m;if(!long())return{m,d:m/2,n:1,span:0};const n=m<=180?2:3;return{m,d:m<=180?32:34,n,span:m*(n===2?.36:.5)};}
+function text(){const m=S.m;let a,b;
+  if(!long()){const d=Math.round(m/2);a=`Ø ${d-5} tot ${d+5} cm`;b=m>=150?[1000,1500]:[800,1200];}
+  else{a=`${Math.round(m/15)*5} tot ${Math.round(m/10)*5} cm breed`;b=m>=220?[1500,2500]:[800,1500];}
+  $('o1').textContent=a;$('o3').textContent=`${nl(b[0])} tot ${nl(b[1])} lumen`;
+  $('lenv').textContent=m+' cm';$('lenl').textContent=long()?'Lengte':S.v==='rond'?'Doorsnee':'Breedte';
+  $('calcgo').href=`/lampkiezer?vorm=${S.v}&maat=${m}&bron=home-tafel`;}
+function draw(){const s=1.78,cx=350,fl=496,Y=c=>fl-c*s,tw=cur.m*s,top=Y(75),lb=Y(140),ce=Y(260);
+  const n=Math.round(cur.n),xs=n===1?[0]:n===2?[-.5,.5]:[-.5,0,.5],r=cur.d*s/2,h=r*(n===1?.92:1.05);
+  const oval=S.v==='rond'||S.v==='ovaal';let L='',G='';
+  xs.forEach(k=>{const x=cx+k*cur.span*s;
+    G+=`<path d="M${x-r*.9} ${lb}H${x+r*.9}L${x+r*.9+58} ${top}H${x-r*.9-58}Z" fill="url(#bm)"/>`;
+    L+=`<path d="M${x} ${ce}V${lb-h}" stroke="#8d948c" stroke-width="2"/><path d="M${x-r} ${lb}A${r} ${h} 0 0 1 ${x+r} ${lb}Z" fill="#C9A26A"/>`;
+    for(let i=1;i<4;i++){const q=i/4,w=r*Math.sqrt(1-q*q);L+=`<path d="M${x-w} ${lb-h*q}H${x+w}" stroke="#8a6a3e" stroke-width="1.4" opacity=".7"/>`;}
+    L+=`<ellipse cx="${x}" cy="${lb}" rx="${r}" ry="4.5" fill="#FFE6A3"/>`;});
+  const legs=S.v==='rond'?`<path d="M${cx-9} ${top+12}h18l5 ${fl-top-22}h-28z" fill="#8a6a3e"/><rect x="${cx-42}" y="${fl-9}" width="84" height="9" rx="4" fill="#8a6a3e"/>`:`<rect x="${cx-tw/2+14}" y="${top+10}" width="10" height="${fl-top-10}" fill="#8a6a3e"/><rect x="${cx+tw/2-24}" y="${top+10}" width="10" height="${fl-top-10}" fill="#8a6a3e"/>`;
+  const mx=cx+tw/2+18,big=innerWidth<=600;
+  $('draw').innerHTML=`<defs><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2C14E" stop-opacity=".5"/><stop offset="1" stop-color="#F2C14E" stop-opacity=".08"/></linearGradient></defs>
+  <path d="M0 ${ce}H700M0 ${fl}H700" stroke="#4a564f" stroke-width="2"/><text class="q" x="18" y="${ce+(big?34:24)}">plafond 2,60 m</text>
+  ${G}${L}${legs}<rect x="${cx-tw/2}" y="${top}" width="${tw}" height="11" rx="${oval?5.5:2}" fill="#B08D66"/>
+  <path d="M${mx} ${lb+4}V${top-4}M${mx-6} ${lb+4}h12M${mx-6} ${top-4}h12" stroke="#F2C14E" stroke-width="1.6" fill="none"/>${big&&tw>430?`<text x="${mx+4}" y="${lb-14}" text-anchor="end">65 cm</text>`:`<text x="${mx+11}" y="${(lb+top)/2+6}">65 cm</text>`}
+  <text class="q" x="${cx}" y="${fl-16}" text-anchor="middle">${Math.round(cur.m)} cm</text>`;}
+function tick(){raf=0;const g=goal();let busy=false;cur.n=g.n;for(const k of['m','d','span']){const e=g[k]-cur[k];if(Math.abs(e)>.15){cur[k]+=calm?e:e*.2;busy=true;}else cur[k]=g[k];}draw();if(busy)raf=requestAnimationFrame(tick);}
+function upd(){text();if(!raf)raf=requestAnimationFrame(tick);}
+$('len').addEventListener('input',e=>{S.m=+e.target.value;upd();});
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const was=long();S.v=b.dataset.v;
+  $('seg').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const l=$('len');if(was!==long()){l.min=long()?120:80;l.max=long()?300:160;S.m=long()?200:120;l.value=S.m;}upd();});
+Object.assign(cur,goal());text();draw();
+
+/* ---- stijlen ---- */
+const ST=[{"k": "art deco", "q": "stijl=deco", "u": "/art-deco-lamp", "t": "Rookglas, messing en diepe kleuren. Gedempt licht met een vleugje luxe."}, {"k": "japandi", "q": "stijl=japandi", "u": "/japandi-hanglamp-eettafel", "t": "Rotan, riet en licht hout met rustige, ronde vormen. Weinig spullen, warm licht."}, {"k": "industriële stijl", "q": "stijl=industrie", "u": "/industriele-hanglamp-eettafel", "t": "Grote metalen kappen boven ruw hout. Het licht valt gericht op tafel."}, {"k": "Scandinavische stijl", "q": "stijl=scandi", "u": "/scandinavische-hanglamp-eettafel", "t": "Opaal glas en blank hout. Zacht licht dat niet verblindt."}, {"k": "rotan", "q": "stijl=natuur", "u": "/rotan-hanglamp-eettafel", "t": "Vlechtwerk dat een patroon van licht en schaduw op de muur tekent."}, {"k": "landelijke stijl", "q": "stijl=landelijk", "u": "/landelijke-hanglamp-eettafel", "t": "Hout, riet en warme lampjes op een rij boven een stevige tafel."}, {"k": "moderne stijl", "q": "stijl=modern", "u": "/moderne-hanglamp-eettafel", "t": "Strakke zwarte lijnen en één opvallende vorm in een lichte ruimte."}, {"k": "retrostijl", "q": "licht=gloed", "u": "/retro-hanglamp-eettafel", "t": "Amberkleurig glas en teakhout, met een warme gloed uit de jaren zeventig."}];
+const tabs=[...$('tabs').children],ims=[...document.querySelectorAll('.st .im')];
+const load=i=>{if(ims[i].dataset.src){ims[i].src=ims[i].dataset.src;delete ims[i].dataset.src;}};
+function style(i,focus){load(i);tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1;});
+  const im=ims[i],show=()=>{if(tabs[i].getAttribute('aria-selected')==='true')ims.forEach((x,j)=>x.classList.toggle('on',j===i));};im.complete&&im.naturalWidth?show():im.addEventListener('load',show,{once:true});
+  const d=ST[i];$('std').textContent=d.t;$('stk').textContent=`Vind jouw lamp in ${d.k}`;$('stk').href=`/lampkiezer?${d.q}&bron=home-stijl`;$('stg').textContent='Lees de stijlgids';$('stg').href=d.u;$('stg').setAttribute('aria-label','Lees de stijlgids over '+d.k);
+  if(focus)tabs[i].focus();const b=tabs[i].parentNode;if(b.scrollWidth>b.clientWidth)b.scrollTo({left:tabs[i].offsetLeft-b.offsetLeft-24,behavior:calm?'auto':'smooth'});}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>style(i));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();style((i+k+tabs.length)%tabs.length,true);}});});
+style(0);new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();ims.forEach((_,i)=>load(i));}},{rootMargin:'500px'}).observe($('stijlen'));
+
+/* ---- draaiende lamp ---- */
+const sp=$('spin'),vid=sp.querySelector('video');
+if(calm||innerWidth<=900)sp.classList.add('still');
+else{let to=.9,rq=0;const seek=()=>{rq=0;if(vid.readyState>=2&&!vid.seeking&&Math.abs(vid.currentTime-to)>.015)vid.currentTime=to;};
+  vid.addEventListener('seeked',()=>{if(Math.abs(vid.currentTime-to)>.03&&!rq)rq=requestAnimationFrame(seek);});
+  const mv=()=>{const r=sp.getBoundingClientRect(),q=Math.max(0,Math.min(1,(innerHeight-r.top)/(r.height)));to=.9+q*((vid.duration||5)-1);if(!rq)rq=requestAnimationFrame(seek);};
+  new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();vid.src='https://d2ol7oe51mr4n9.cloudfront.net/user_3GAabZTSn39CfRhhb7tqdkV56nl/961bec51-feca-4c80-8d3b-3a1161b68263.mp4';vid.preload='auto';vid.addEventListener('loadeddata',mv);vid.addEventListener('error',()=>sp.classList.add('still'));addEventListener('scroll',mv,{passive:true});}},{rootMargin:'1000px'}).observe(sp);}
 }
 </script>
 </body>

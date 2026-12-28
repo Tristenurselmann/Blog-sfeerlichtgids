@@ -1,0 +1,23 @@
+name: IndexNow (Bing)
+# Meldt gewijzigde pagina's na elke publicatie op main.
+on:
+  push:
+    branches: [main]
+    paths: ["*.html"]
+permissions:
+  contents: read
+jobs:
+  melden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wachten tot Vercel de site heeft bijgewerkt
+        run: sleep 120
+      - name: Pagina's melden
+        env:
+          OUD: ${{ github.event.before }}
+          NIEUW: ${{ github.sha }}
+        run: python3 scripts/indexnow.py "$OUD" "$NIEUW"

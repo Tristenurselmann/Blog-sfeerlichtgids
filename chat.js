@@ -19,7 +19,8 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #1
 .log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px;overscroll-behavior:contain}
 .m{max-width:90%;overflow-wrap:anywhere}.ik{align-self:flex-end;background:#EAF1EC;border-radius:12px;padding:9px 14px}
 .bot p{margin:0;white-space:pre-line}
-.tips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.tips button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid #1E5B4F;border-radius:10px;background:none;color:#1E5B4F;cursor:pointer}.kort{flex-flow:row wrap;margin-top:10px}.bot .terug{margin-top:10px;font-weight:600}
+.tips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.tips button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid #1E5B4F;border-radius:10px;background:none;color:#1E5B4F;cursor:pointer}.kort{flex-flow:row wrap;margin-top:10px}.bot a{color:#1E5B4F;font-weight:600;text-underline-offset:3px}.bot .adv{margin-top:6px;font-size:14px;color:#5C605A}
+.bot .terug{margin-top:10px;font-weight:600}
 .tips button:hover{background:#EAF1EC}
 form{display:flex;gap:8px;padding:12px 14px 6px;border-top:1px solid #DED6C6}
 textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A7E;border-radius:10px;background:#fff}
@@ -39,6 +40,20 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
   const eerder = [{ v: '', a: 'Voor welke ruimte zoek je licht?' }];
   let bezig = false;
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  // Zet het antwoord neer als tekst en maakt alleen de meegegeven lampnamen klikbaar.
+  function toon(p, tekst, links) {
+    p.textContent = '';
+    let rest = tekst;
+    links.map(l => ({ l, i: tekst.indexOf(l.naam) })).filter(x => x.i >= 0).sort((x, y) => x.i - y.i).forEach(({ l }) => {
+      const i = rest.indexOf(l.naam);
+      if (i < 0) return;
+      const a = el('a', '', l.naam);
+      a.href = l.url; a.target = '_blank'; a.rel = 'sponsored nofollow noopener';
+      p.append(rest.slice(0, i), a);
+      rest = rest.slice(i + l.naam.length);
+    });
+    p.append(rest);
+  }
   function knoppen(lijst) {
     const d = el('div', 'tips kort');
     lijst.forEach(k => { const b = el('button', '', k); b.type = 'button'; b.onclick = () => vraag(k); d.append(b); });
@@ -61,7 +76,8 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
     b.append(p); log.append(b); log.scrollTop = log.scrollHeight;
     try {
       const j = await haal({ vraag: v, eerder: eerder.slice(-12) });
-      p.textContent = j.antwoord;
+      toon(p, j.antwoord, j.links || []);
+      if (j.links) b.append(el('p', 'adv', 'Advertentielinks naar Meerdanlicht. Koop je via zo’n link, dan krijgen wij een vergoeding; jij betaalt hetzelfde.'));
       if (j.vraag) b.append(el('p', 'terug', j.vraag));
       if (j.keuzes && j.keuzes.length) b.append(knoppen(j.keuzes));
       eerder.push({ v, a: j.antwoord + (j.vraag ? '\n' + j.vraag : '') });

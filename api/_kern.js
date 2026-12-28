@@ -80,7 +80,7 @@
 
   function maakBot(corpus) {
     const zoek = Zoek.maakIndex(corpus);
-    const producten = corpus.filter(f => f.p).map(f => ({ t: f.t, e: f.e, d: f.d, g: f.g, pag: f.g.split(', '), nw: new Set(Zoek.woorden(f.t)), w: new Set(Zoek.woorden(f.t + ' ' + f.g)) }));
+    const producten = corpus.filter(f => f.p).map(f => ({ t: f.t, u: f.u, e: f.e, d: f.d, g: f.g, pag: f.g.split(', '), nw: new Set(Zoek.woorden(f.t)), w: new Set(Zoek.woorden(f.t + ' ' + f.g)) }));
     const ADVIES = /\b(welke|zoek|advies|aanrader|beste|help|nieuwe|kiezen|kies|tips?)\b/i;
 
     async function zoekAntwoord(vraag, eerder, s, llm) {
@@ -107,7 +107,12 @@
       const st = G.stand(eerder), { s, laatste } = st;
       const open = st.open && st.open !== 'maat' && !G.JA.test(vraag) && G.losseRuimte(vraag) ? 'ruimte' : st.open;
       // Elk antwoord eindigt met één vraag die het advies verder brengt.
-      const met = (r, thema) => { const v = G.volgende(s, thema); return Object.assign(r, { vraag: v.vraag, keuzes: v.keuzes }); };
+      // Alleen concreet genoemde lampen uit het productbestand krijgen een link naar de winkel.
+      const linksIn = t => producten.filter(p => t.includes(`• ${p.t}: €`) || t.startsWith(`De ${p.t} kost €`)).map(p => ({ naam: p.t, url: p.u }));
+      const met = (r, thema) => {
+        const links = r.soort === 'vast' ? linksIn(r.antwoord) : [];
+        if (links.length) r.links = links;
+        const v = G.volgende(s, thema); return Object.assign(r, { vraag: v.vraag, keuzes: v.keuzes }); };
       const vast = t => ({ soort: 'vast', antwoord: t });
 
       if (!vraag) return met(vast('Typ een vraag over verlichting, dan denk ik met je mee.'));

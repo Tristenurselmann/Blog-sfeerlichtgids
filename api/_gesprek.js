@@ -123,7 +123,7 @@
     const max = s.budget > 0 ? s.budget : Infinity, m = tafel && lampmaat(s);
     const ruim = !s.ruimte ? producten : tafel ? producten.filter(p => p.pag.some(x => /eettafel/.test(x))) : producten.filter(p => p.pag.some(x => x.includes(s.ruimte) || (s.ruimte === 'buiten' && /buiten|solar/.test(x))));
     let pool = ruim, wens = '';
-    if (tafel && STIJLPAG[s.stijl]) { pool = producten.filter(p => heeft(p, STIJLPAG[s.stijl])); wens = s.stijl === 'rotan' ? ' van rotan' : ' in de stijl ' + s.stijl; }
+    if (tafel && STIJLPAG[s.stijl]) { pool = producten.filter(p => heeft(p, STIJLPAG[s.stijl]) || (s.stijl === 'rotan' && /rotan/i.test(p.t) && ruim.includes(p))); wens = s.stijl === 'rotan' ? ' van rotan' : ' in de stijl ' + s.stijl; }
     const pag = (SOORT[s.ruimte] || {})[s.soort];
     if (pag) pool = producten.filter(p => heeft(p, pag));
     const past = p => { if (!m || !enkel) return true; const d = p.t.match(/Ø\s*(\d+)/); return !!d && +d[1] >= m.min - 7 && +d[1] <= m.max + 7; };

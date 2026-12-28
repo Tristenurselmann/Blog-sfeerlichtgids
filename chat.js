@@ -75,7 +75,7 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
     const b = el('div', 'm bot'), p = el('p', '', 'Ik zoek het op…');
     b.append(p); log.append(b); log.scrollTop = log.scrollHeight;
     try {
-      const j = await haal({ vraag: v, eerder: eerder.slice(-12) });
+      const j = await haal({ vraag: v, eerder: eerder.slice(-20) });
       toon(p, j.antwoord, j.links || []);
       if (j.links) b.append(el('p', 'adv', 'Advertentielinks naar Meerdanlicht. Koop je via zo’n link, dan krijgen wij een vergoeding; jij betaalt hetzelfde.'));
       if (j.vraag) b.append(el('p', 'terug', j.vraag));

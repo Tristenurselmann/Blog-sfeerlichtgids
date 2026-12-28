@@ -27,6 +27,7 @@
     soort: { t: 'Wat voor lamp heb je in gedachten?', k: [] },
     budget: { t: 'Wat wil je maximaal uitgeven?', k: ['50 euro', '100 euro', '200 euro', 'Maakt niet uit'] },
     dimbaar: { t: 'Staat er op de verpakking van je lichtbron dat hij dimbaar is?', k: ['Ja', 'Nee'] },
+    meerlampen: { t: 'Wil je nog meer lampen zien?', k: ['Ja', 'Nee'] },
     hoogte: { t: 'Wil je weten hoe hoog je de lamp hangt?', k: ['Ja', 'Nee'], q: 'Hoe hoog hangt een lamp boven de eettafel?' },
     licht: { t: 'Wil je weten hoeveel lumen je nodig hebt?', k: ['Ja', 'Nee'] },
     kleur: { t: 'Zal ik uitleggen welke lichtkleur sfeervol is?', k: ['Ja', 'Nee'], q: 'Hoeveel kelvin is warm licht?' },
@@ -74,6 +75,8 @@
       lees(s, e.v, open);
       if (!antw) laatste = e.v;
       open = openVraag(e.a);
+      if (open === 'meerlampen' && !antw) s.lijstvraag = e.v; // hiermee is de lijst gevonden
+      else if (open === 'meerlampen' && !JA.test(e.v)) s.lijstvraag = '';
       if (open) s.gesteld[open] = (s.gesteld[open] || 0) + 1;
     }
     return { s, open, laatste };
@@ -93,7 +96,7 @@
   function volgende(s, thema) {
     const vaak = k => (s.gesteld[k] || 0) >= 2, ooit = k => s.gesteld[k];
     let k;
-    if (thema && !ooit(thema)) k = thema;
+    if (thema === 'meerlampen' || (thema && !ooit(thema))) k = thema;
     else if (!s.ruimte && (s.gesteld.ruimte || 0) < 5) k = 'ruimte';
     else {
       const rij = s.ruimte === 'eettafel' ? ['vorm', 'maat', 'stijl', 'budget'] : s.ruimte ? ['soort', 'budget'] : [];
@@ -112,36 +115,42 @@
     return { min: r5(s.maat / 3 + 1), max: r5(s.maat / 2), t: x => s.maat >= 160 ? `een langwerpige lamp van ongeveer ${x.min} tot ${x.max} cm, of twee tot drie lampen die samen zo breed zijn` : `een lamp van ongeveer ${x.min} tot ${x.max} cm breed` };
   }
   const eur = n => '€\u00a0' + n.toFixed(2).replace('.', ',');
-  function lampen(s, producten) {
-    const heeft = (p, x) => p.pag.includes(x);
-    let pool, wens = '';
-    if (s.ruimte === 'eettafel') {
-      pool = producten.filter(p => p.pag.some(x => /eettafel/.test(x)));
-      if (STIJLPAG[s.stijl]) { pool = producten.filter(p => heeft(p, STIJLPAG[s.stijl])); wens = ' in de stijl ' + s.stijl; if (s.stijl === 'rotan') wens = ' van rotan'; }
-    } else {
-      const pag = (SOORT[s.ruimte] || {})[s.soort];
-      pool = pag ? producten.filter(p => heeft(p, pag)) : producten.filter(p => p.pag.some(x => x.includes(s.ruimte)));
-    }
-    const m = s.ruimte === 'eettafel' && lampmaat(s);
-    let krap = false;
-    if (m && (s.vorm === 'rond' || s.vorm === 'vierkant')) {
-      const past = pool.filter(p => { const d = p.t.match(/Ø\s*(\d+)/); return d && +d[1] >= m.min - 7 && +d[1] <= m.max + 7; });
-      if (past.length) pool = past; else krap = true;
-    }
-    const max = s.budget > 0 ? s.budget : Infinity;
-    const punt = p => (m && s.vorm !== 'rond' && s.vorm !== 'vierkant' && s.maat >= 160 && (heeft(p, 'hanglampen boven lange eettafel') || heeft(p, 'balk hanglamp eettafel') || /[2-9]-lichts/.test(p.t)) ? 2 : 0) + (heeft(p, 'beste hanglamp eettafel') ? 1 : 0);
-    const binnen = pool.filter(p => p.e <= max).sort((a, b) => punt(b) - punt(a) || b.e - a.e);
-    const kies = (binnen.length ? binnen : pool.slice().sort((a, b) => a.e - b.e).slice(0, 2)).slice(0, 3);
-    if (!kies.length) return 'Voor deze combinatie staat er nog geen lamp in de gids.';
-    const kop = binnen.length ? (kies.length === 1 ? `Deze lamp${wens} past bij wat je vertelde:` : `Deze lampen${wens} passen bij wat je vertelde:`) : `Tot ${eur(max).replace(',00', '')} vind ik niets${wens}. Dit komt het dichtst in de buurt:`;
-    const maat = m ? `Boven jouw tafel van ${s.maat} cm past ${m.t(m)}.\n` : '';
-    return maat + kop + '\n' + kies.map(p => `• ${p.t}: ${eur(p.e)}`).join('\n') + `\nPrijzen van ${kies[0].d} bij Meerdanlicht; ze kunnen zijn veranderd.` + (s.ruimte === 'eettafel' ? (krap ? ' Let op: qua maat wijken deze af van het advies.' : ' Controleer nog wel de precieze maat.') : '');
+  // Geeft altijd lampen terug. 'gezien' zijn lampen die al genoemd zijn. Volgorde: precies passend,
+  // dan zelfde budget maar andere stijl of soort, dan iets duurder.
+  function lampen(s, producten, gezien) {
+    gezien = gezien || new Set();
+    const heeft = (p, x) => p.pag.includes(x), tafel = s.ruimte === 'eettafel', enkel = s.vorm === 'rond' || s.vorm === 'vierkant';
+    const max = s.budget > 0 ? s.budget : Infinity, m = tafel && lampmaat(s);
+    const ruim = !s.ruimte ? producten : tafel ? producten.filter(p => p.pag.some(x => /eettafel/.test(x))) : producten.filter(p => p.pag.some(x => x.includes(s.ruimte) || (s.ruimte === 'buiten' && /buiten|solar/.test(x))));
+    let pool = ruim, wens = '';
+    if (tafel && STIJLPAG[s.stijl]) { pool = producten.filter(p => heeft(p, STIJLPAG[s.stijl])); wens = s.stijl === 'rotan' ? ' van rotan' : ' in de stijl ' + s.stijl; }
+    const pag = (SOORT[s.ruimte] || {})[s.soort];
+    if (pag) pool = producten.filter(p => heeft(p, pag));
+    const past = p => { if (!m || !enkel) return true; const d = p.t.match(/Ø\s*(\d+)/); return !!d && +d[1] >= m.min - 7 && +d[1] <= m.max + 7; };
+    const lang = p => m && !enkel && s.maat >= 160 && (heeft(p, 'hanglampen boven lange eettafel') || heeft(p, 'balk hanglamp eettafel') || /[2-9]-lichts/.test(p.t));
+    const punt = p => (lang(p) ? 2 : 0) + (heeft(p, 'beste hanglamp eettafel') ? 1 : 0);
+    const nieuw = l => l.filter(p => !gezien.has(p.t));
+    const best = l => nieuw(l).sort((a, b) => punt(b) - punt(a) || b.e - a.e);
+    const goedkoopst = l => nieuw(l).sort((a, b) => a.e - b.e).slice(0, 2);
+    const eerder = gezien.size > 0, tot = max < Infinity ? ' tot €\u00a0' + max : '';
+    const anders = tafel ? 'een andere stijl' : 'een ander soort';
+    const stappen = [
+      [best(pool.filter(p => p.e <= max && past(p))), n => eerder ? (n === 1 ? 'Deze past ook:' : 'Deze passen ook:') : n === 1 ? `Deze lamp${wens} past bij wat je vertelde:` : `Deze lampen${wens} passen bij wat je vertelde:`],
+      [pool === ruim ? [] : best(ruim.filter(p => p.e <= max && past(p))), () => [...gezien].some(t => !pool.some(p => p.t === t)) ? `Deze passen ook, in ${anders}:` : `${eerder ? 'Andere lampen' : 'Lampen'}${wens || ' van dit soort'}${tot} heb ik niet${m && enkel ? ' in jouw maat' : ''}. In ${anders} wel:`],
+      [goedkoopst(pool.filter(p => p.e > max && past(p))), () => `${eerder ? 'Verder' : 'Hiervoor'} vind ik niets${tot}. Dit kost iets meer:`],
+      [best(pool.filter(p => p.e <= max)), () => 'Precies in jouw maat heb ik niets meer. Deze wijken af van het maatadvies:'],
+      [goedkoopst(pool), () => 'Dit komt het dichtst in de buurt:']
+    ];
+    const stap = stappen.find(x => x[0].length);
+    if (!stap) return null;
+    const kies = stap[0].slice(0, 3);
+    return (m && !eerder ? `Boven jouw tafel van ${s.maat} cm past ${m.t(m)}.\n` : '') + stap[1](kies.length) + '\n' + kies.map(p => `• ${p.t}: ${eur(p.e)}`).join('\n')
+      + `\nPrijzen van ${kies[0].d} bij Meerdanlicht; ze kunnen zijn veranderd.` + (tafel ? ' Controleer nog wel de precieze maat.' : '');
   }
   const kapitaal = t => t[0].toUpperCase() + t.slice(1);
   // Reactie op een gegeven antwoord, als er geen opzoekvraag loopt.
   function reactie(s, open, producten) {
-    if (s[open] === VRIJ && open !== 'budget') return 'Geen probleem, dan houd ik het breed.';
-    if (open === 'budget') return lampen(s, producten);
+    if (s[open] === VRIJ) return 'Geen probleem, dan houd ik het breed.';
     if (open === 'maat' || (open === 'vorm' && s.maat > 0)) { const m = lampmaat(s); return `Bij een ${s.vorm && s.vorm !== VRIJ ? { rond: 'ronde', ovaal: 'ovale', vierkant: 'vierkante', rechthoekig: 'rechthoekige' }[s.vorm] + ' ' : ''}tafel van ${s.maat} cm past ${m.t(m)}.`; }
     if (open === 'vorm') return { rond: 'Boven een ronde tafel hang je één ronde lamp in het midden.', vierkant: 'Boven een vierkante tafel hang je één lamp in het midden.', ovaal: 'Boven een ovale tafel past een langwerpige lamp, of twee lampen op een rij.', rechthoekig: 'Boven een rechthoekige tafel past een langwerpige lamp, of twee tot drie lampen op een rij.' }[s.vorm];
     if (open === 'stijl') return `${kapitaal(s.stijl)}, daar heb ik lampen bij.`;

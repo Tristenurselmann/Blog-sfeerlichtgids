@@ -19,7 +19,8 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #1
 .log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px;overscroll-behavior:contain}
 .m{max-width:90%;overflow-wrap:anywhere}.ik{align-self:flex-end;background:#EAF1EC;border-radius:12px;padding:9px 14px}
 .bot p{margin:0;white-space:pre-line}
-.tips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.tips button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid #1E5B4F;border-radius:10px;background:none;color:#1E5B4F;cursor:pointer}.tips button:hover{background:#EAF1EC}
+.tips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.tips button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid #1E5B4F;border-radius:10px;background:none;color:#1E5B4F;cursor:pointer}.kort{flex-flow:row wrap;margin-top:10px}.bot .terug{margin-top:10px;font-weight:600}
+.tips button:hover{background:#EAF1EC}
 form{display:flex;gap:8px;padding:12px 14px 6px;border-top:1px solid #DED6C6}
 textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A7E;border-radius:10px;background:#fff}
 .stuur{min-height:48px;padding:0 16px;border:0;border-radius:10px;background:#1E5B4F;color:#fff;font-weight:600;cursor:pointer}.stuur:disabled{opacity:.55;cursor:default}
@@ -29,15 +30,20 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
 <button class="knop" type="button" aria-haspopup="dialog">Vraag het de gids</button>
 <div class="venster" role="dialog" aria-label="Vraag het de gids" hidden>
 <div class="kop"><div><b>Vraag het de gids</b><span>AI-assistent, antwoordt uit deze site</span></div><button class="dicht" type="button" aria-label="Chat sluiten">×</button></div>
-<div class="log" role="log" aria-live="polite"><div class="m bot"><p>Waar kan ik je mee helpen? Ik zoek het op in de artikelen van Sfeerlichtgids.</p></div>
-<div class="tips"><button type="button">Hoe hoog hangt een lamp boven de eettafel?</button><button type="button">Hoeveel lumen heb ik nodig in de slaapkamer?</button><button type="button">Wat is het verschil tussen de Nala en de Elin?</button></div></div>
+<div class="log" role="log" aria-live="polite"><div class="m bot"><p>Ik help je een lamp kiezen en stel daarvoor een paar korte vragen.</p><p class="terug">Voor welke ruimte zoek je licht?</p></div>
+<div class="tips kort"><button type="button">Eettafel</button><button type="button">Woonkamer</button><button type="button">Slaapkamer</button><button type="button">Keuken</button><button type="button">Buiten</button></div></div>
 <form><textarea rows="1" maxlength="400" aria-label="Je vraag" placeholder="Stel je vraag over licht"></textarea><button class="stuur">Vraag</button></form>
 <p class="voet">AI kan fouten maken. Typ geen persoonlijke gegevens.</p></div></div>`;
   document.body.appendChild(host);
   const $ = q => s.querySelector(q), log = $('.log'), veld = $('textarea'), stuur = $('.stuur'), venster = $('.venster'), knop = $('.knop');
-  const eerder = [];
+  const eerder = [{ v: '', a: 'Voor welke ruimte zoek je licht?' }];
   let bezig = false;
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  function knoppen(lijst) {
+    const d = el('div', 'tips kort');
+    lijst.forEach(k => { const b = el('button', '', k); b.type = 'button'; b.onclick = () => vraag(k); d.append(b); });
+    return d;
+  }
   function open(aan) { venster.hidden = !aan; knop.hidden = aan; (aan ? veld : knop).focus(); }
   const haal = window.SG_LOKAAL || (async body => {
     const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
@@ -49,17 +55,19 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
     v = v.trim();
     if (!v || bezig) return;
     bezig = stuur.disabled = true; veld.value = '';
-    const tips = $('.tips'); if (tips) tips.remove();
+    s.querySelectorAll('.tips').forEach(t => t.remove());
     log.append(el('div', 'm ik', v));
     const b = el('div', 'm bot'), p = el('p', '', 'Ik zoek het op…');
     b.append(p); log.append(b); log.scrollTop = log.scrollHeight;
     try {
-      const j = await haal({ vraag: v, eerder });
+      const j = await haal({ vraag: v, eerder: eerder.slice(-12) });
       p.textContent = j.antwoord;
-      eerder.push({ v, a: j.antwoord });
+      if (j.vraag) b.append(el('p', 'terug', j.vraag));
+      if (j.keuzes && j.keuzes.length) b.append(knoppen(j.keuzes));
+      eerder.push({ v, a: j.antwoord + (j.vraag ? '\n' + j.vraag : '') });
     } catch (e) { p.textContent = 'Het lukt nu niet om te antwoorden. Probeer het zo nog eens.'; }
     bezig = stuur.disabled = false;
-    log.scrollTop = Math.max(0, b.offsetTop - log.offsetTop - 70);
+    log.scrollTop = Math.max(0, b.offsetTop - log.offsetTop - 60);
     veld.focus();
   }
   knop.onclick = () => open(true);

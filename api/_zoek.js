@@ -21,7 +21,7 @@
     return w;
   }
   function woorden(t) {
-    return (t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]+/g) || [])
+    return (t.toLowerCase().replace(/\bm2\b|m²/g, ' vierkante meter').normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]+/g) || [])
       .filter(w => !STOP.has(w) && (w.length > 1 || /\d/.test(w))).map(stam);
   }
   function maakIndex(corpus) {

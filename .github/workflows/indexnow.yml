@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
     paths: ["*.html"]
+  workflow_dispatch:
+    inputs:
+      vanaf:
+        description: Meld alles wat sinds deze commit is gewijzigd
+        required: true
 permissions:
   contents: read
 jobs:
@@ -18,6 +23,6 @@ jobs:
         run: sleep 120
       - name: Pagina's melden
         env:
-          OUD: ${{ github.event.before }}
+          OUD: ${{ github.event.inputs.vanaf || github.event.before }}
           NIEUW: ${{ github.sha }}
         run: python3 scripts/indexnow.py "$OUD" "$NIEUW"

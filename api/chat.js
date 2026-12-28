@@ -32,7 +32,7 @@ module.exports = async (req, res) => {
   try { host = new URL(req.headers.origin).host; } catch (e) { /* geen geldige origin */ }
   if (host !== req.headers.host) return res.status(403).json({ fout: 'Niet toegestaan' });
   const ip = String(req.headers['x-real-ip'] || req.headers['x-forwarded-for'] || '').split(',')[0];
-  if (teVeel(ip)) return res.status(429).json({ antwoord: 'Je hebt veel vragen achter elkaar gesteld. Probeer het over een paar minuten opnieuw.', bronnen: [] });
+  if (teVeel(ip)) return res.status(429).json({ antwoord: 'Je hebt veel vragen achter elkaar gesteld. Probeer het over een paar minuten opnieuw.' });
   let body;
   try { body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body; } catch (e) { body = null; }
   if (!body || typeof body !== 'object') return res.status(400).json({ fout: 'Ongeldige vraag' });

@@ -89,6 +89,14 @@ def net(t):
     return "\n".join(r for r in regels if r)
 
 
+def zonder_verwijzing(t):
+    """Haalt 'Lees meer'-zinnen en verwijzingen naar pagina's weg: de bot moet zelf antwoorden."""
+    t = re.sub(r"Lees (meer|ook|verder)\b[^\n→]*→", "", t)
+    t = re.sub(r"[^\n→.!?]{0,120}→", "", t)
+    zin = r"(?<![^\s])[A-Z][^.!?\n]*(?:[Ll]ampkiezer|[Mm]aatwijzer|[Ll]ees (?:meer|ook|verder|hoe|alles)|[Bb]ekijk (?:ook|dan|onze|alle|de)|staat in (?:onze|de) gids)[^.!?\n]*[.!?]?"
+    return net(re.sub(zin, "", t))
+
+
 def knip(t):
     uit, nu = [], ""
     for r in t.split("\n"):
@@ -111,8 +119,8 @@ def main():
         url = "/" if naam == "index.html" else "/" + naam[:-5]
         titel = net(p.h1).replace("\n", " ")
         for kop, tekst in p.stukken:
-            kop, tekst = net(kop).replace("\n", " "), net(tekst)
-            if len(tekst) < 60 or re.match(r"(Meer (over|kopen|\w+ en)|Past hier ook|Combineer met|Nog niet zeker)", kop):
+            kop, tekst = net(kop).replace("\n", " "), zonder_verwijzing(net(tekst))
+            if len(tekst) < 40 or re.match(r"(Meer (over|kopen|\w+ en)|Past hier ook|Combineer met|Nog niet zeker)", kop):
                 continue
             for deel in knip(tekst):
                 if deel in gezien:  # zelfde tekst op meerdere pagina's
@@ -128,7 +136,8 @@ def main():
         paginas = ", ".join(re.sub("-", " ", x[:-5]) for x in pr["paginas"])
         frag.append({"u": "/go/" + slug, "t": pr["naam"], "k": "Product bij Meerdanlicht",
                      "x": f"{pr['naam']}. Prijs € {prijs}, gecontroleerd op {int(dag)}-{int(m)}-{j}. "
-                          f"Op voorraad bij die controle. Genoemd op: {paginas}.", "p": 1})
+                          f"Op voorraad bij die controle. Genoemd op: {paginas}.", "p": 1,
+                     "e": pr["prijs"], "d": f"{int(dag)}-{int(m)}-{j}", "g": paginas})
     uit = os.path.join(ROOT, "api/_corpus.json")
     json.dump(frag, open(uit, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"{len(frag)} fragmenten, {len({f['u'] for f in frag if 'p' not in f})} pagina's, "

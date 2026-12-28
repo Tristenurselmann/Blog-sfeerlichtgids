@@ -18,9 +18,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #1
 .dicht{width:44px;height:44px;border:0;background:none;color:#fff;font-size:26px;line-height:1;cursor:pointer}.dicht:focus-visible{outline-color:#F2C14E}
 .log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px;overscroll-behavior:contain}
 .m{max-width:90%;overflow-wrap:anywhere}.ik{align-self:flex-end;background:#EAF1EC;border-radius:12px;padding:9px 14px}
-.bot p{margin:0;white-space:pre-line}.bron{display:flex;flex-direction:column;gap:6px;margin-top:10px;font-size:15px}
-.bron a{color:#1E5B4F;font-weight:600;text-underline-offset:3px}.bron small{color:#5C605A;font-size:14px;font-weight:400}
-.label{margin:0 0 4px!important;font-size:14px;color:#5C605A}
+.bot p{margin:0;white-space:pre-line}
 .tips{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.tips button{min-height:44px;text-align:left;padding:8px 14px;border:1px solid #1E5B4F;border-radius:10px;background:none;color:#1E5B4F;cursor:pointer}.tips button:hover{background:#EAF1EC}
 form{display:flex;gap:8px;padding:12px 14px 6px;border-top:1px solid #DED6C6}
 textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A7E;border-radius:10px;background:#fff}
@@ -58,19 +56,8 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
     try {
       const j = await haal({ vraag: v, eerder });
       p.textContent = j.antwoord;
-      if (j.soort === 'letterlijk') b.prepend(el('p', 'label', 'Letterlijk uit de gids:'));
-      if (j.bronnen && j.bronnen.length) {
-        const l = el('div', 'bron');
-        j.bronnen.forEach(x => {
-          const r = el('div'), a = el('a', '', x.titel); a.href = x.url;
-          r.append(a);
-          if (x.product) { a.rel = 'sponsored nofollow noopener'; a.target = '_blank'; r.append(el('small', '', ' bij Meerdanlicht, advertentielink')); }
-          l.append(r);
-        });
-        b.append(l);
-      }
       eerder.push({ v, a: j.antwoord });
-    } catch (e) { p.textContent = 'Het lukt nu niet om te antwoorden. Probeer het zo nog eens, of kijk in de kennisbank.'; }
+    } catch (e) { p.textContent = 'Het lukt nu niet om te antwoorden. Probeer het zo nog eens.'; }
     bezig = stuur.disabled = false;
     log.scrollTop = Math.max(0, b.offsetTop - log.offsetTop - 70);
     veld.focus();

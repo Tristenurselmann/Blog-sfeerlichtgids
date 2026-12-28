@@ -30,11 +30,11 @@ textarea{flex:1;height:48px;resize:none;padding:11px 12px;border:1px solid #8B8A
 </style><div class="r">
 <button class="knop" type="button" aria-haspopup="dialog">Vraag het de gids</button>
 <div class="venster" role="dialog" aria-label="Vraag het de gids" hidden>
-<div class="kop"><div><b>Vraag het de gids</b><span>AI-assistent, antwoordt uit deze site</span></div><button class="dicht" type="button" aria-label="Chat sluiten">×</button></div>
+<div class="kop"><div><b>Vraag het de gids</b><span>Automatische assistent, antwoordt uit deze site</span></div><button class="dicht" type="button" aria-label="Chat sluiten">×</button></div>
 <div class="log" role="log" aria-live="polite"><div class="m bot"><p>Ik help je een lamp kiezen en stel daarvoor een paar korte vragen.</p><p class="terug">Voor welke ruimte zoek je licht?</p></div>
 <div class="tips kort"><button type="button">Eettafel</button><button type="button">Woonkamer</button><button type="button">Slaapkamer</button><button type="button">Keuken</button><button type="button">Buiten</button></div></div>
 <form><textarea rows="1" maxlength="400" aria-label="Je vraag" placeholder="Stel je vraag over licht"></textarea><button class="stuur">Vraag</button></form>
-<p class="voet">AI kan fouten maken. Typ geen persoonlijke gegevens.</p></div></div>`;
+<p class="voet">De assistent kan fouten maken. Typ geen persoonlijke gegevens.</p></div></div>`;
   document.body.appendChild(host);
   const $ = q => s.querySelector(q), log = $('.log'), veld = $('textarea'), stuur = $('.stuur'), venster = $('.venster'), knop = $('.knop');
   const eerder = [{ v: '', a: 'Voor welke ruimte zoek je licht?' }];

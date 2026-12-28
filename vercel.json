@@ -1,5 +1,7 @@
 {
   "cleanUrls": true,
+  "buildCommand": "(python3 scripts/chatcorpus.py || echo 'corpus: vorige versie gebruikt') && python3 scripts/chatknop.py",
+  "outputDirectory": ".",
   "redirects": [
     {
       "source": "/go/:path*",

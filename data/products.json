@@ -1,6 +1,6 @@
 {
  "bron": "Magento Meerdanlicht (website 1, prijsindex klantgroep 0, final_price)",
- "gecontroleerd_op": "2026-12-17",
+ "gecontroleerd_op": "2026-12-30",
  "producten": {
   "art-deco-hanglamp-zwart-met-amber-glas-velo": {
    "sku": "6097716925981",
@@ -10,7 +10,8 @@
    "paginas": [
     "art-deco-lamp.html",
     "hanglamp-boven-de-eettafel.html",
-    "hanglamp-eettafel-onder-100-euro.html"
+    "hanglamp-eettafel-onder-100-euro.html",
+    "beste-hanglamp-eettafel.html"
    ]
   },
   "brilliant-hanglamp-avia-zwart-99561-76": {
@@ -110,9 +111,8 @@
    "sku": "6097724132166",
    "naam": "Lighto Julia, zwart Ø39 cm",
    "prijs": 34.95,
-   "op_voorraad": true,
+   "op_voorraad": false,
    "paginas": [
-    "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "moderne-hanglamp-eettafel.html",
     "werken-aan-de-eettafel-verlichting.html",
@@ -280,7 +280,8 @@
     "hanglamp-keuken.html",
     "keukenverlichting.html",
     "moderne-hanglamp-eettafel.html",
-    "zwarte-hanglamp-eettafel.html"
+    "zwarte-hanglamp-eettafel.html",
+    "hanglamp-boven-de-eettafel.html"
    ]
   },
   "nordlux-asti-hanglamp-o50cm-e27-hout": {
@@ -366,9 +367,8 @@
    "sku": "5704924011672",
    "naam": "Nordlux Porter, verzinkt Ø40 cm",
    "prijs": 89.95,
-   "op_voorraad": true,
+   "op_voorraad": false,
    "paginas": [
-    "beste-hanglamp-eettafel.html",
     "hanglamp-boven-ronde-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-eettafel-open-keuken.html",
@@ -1324,7 +1324,7 @@
    "sku": "6097719481446",
    "naam": "Lighto Suri, rotan naturel Ø40 cm",
    "prijs": 55.95,
-   "op_voorraad": true,
+   "op_voorraad": false,
    "paginas": [
     "rotan-of-riet.html"
    ]

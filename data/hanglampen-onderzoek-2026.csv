@@ -1,0 +1,37 @@
+﻿onderdeel;groep;aantal;aandeel_pct;middelste_prijs_eur
+breedte 1 lichtpunt;tot 20 cm;61;18;40
+breedte 1 lichtpunt;20 tot 30 cm;88;26;75
+breedte 1 lichtpunt;30 tot 40 cm;79;23;89
+breedte 1 lichtpunt;40 tot 50 cm;67;20;135
+breedte 1 lichtpunt;50 tot 60 cm;24;7;113
+breedte 1 lichtpunt;60 cm en breder;19;6;165
+materiaal;Rotan en zeegras;43;;65
+materiaal;Stof;16;;95
+materiaal;Glas;99;;100
+materiaal;Metaal;334;;106
+materiaal;Hout;58;;110
+materiaal;Papier en karton;21;;390
+breed genoeg voor tafel 120 cm (1 lichtpunt);minstens 40 cm;;33;
+breed genoeg voor tafel 120 cm (meer lichtpunten);minstens 40 cm;;82;
+breed genoeg voor tafel 140 cm (1 lichtpunt);minstens 47 cm;;17;
+breed genoeg voor tafel 140 cm (meer lichtpunten);minstens 47 cm;;72;
+breed genoeg voor tafel 160 cm (1 lichtpunt);minstens 53 cm;;8;
+breed genoeg voor tafel 160 cm (meer lichtpunten);minstens 53 cm;;71;
+breed genoeg voor tafel 180 cm (1 lichtpunt);minstens 60 cm;;6;
+breed genoeg voor tafel 180 cm (meer lichtpunten);minstens 60 cm;;63;
+breed genoeg voor tafel 200 cm (1 lichtpunt);minstens 67 cm;;3;
+breed genoeg voor tafel 200 cm (meer lichtpunten);minstens 67 cm;;54;
+breed genoeg voor tafel 240 cm (1 lichtpunt);minstens 80 cm;;2;
+breed genoeg voor tafel 240 cm (meer lichtpunten);minstens 80 cm;;46;
+snoer lang genoeg;plafond 250 cm;;100;
+snoer lang genoeg;plafond 260 cm;;99;
+snoer lang genoeg;plafond 270 cm;;93;
+snoer lang genoeg;plafond 280 cm;;80;
+snoer lang genoeg;plafond 300 cm;;70;
+snoer lang genoeg;plafond 320 cm;;64;
+snoer lang genoeg;plafond 350 cm;;54;
+fitting;E27;337;79;
+fitting;ingebouwde led;35;8;
+fitting;E14;25;6;
+fitting;GU10;18;4;
+fitting;G9;9;2;

@@ -4,6 +4,31 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/hanglamp-boven-vierkante-eettafel",
+      "destination": "/hanglamp-boven-ronde-eettafel",
+      "permanent": true
+    },
+    {
+      "source": "/hanglamp-boven-ovale-eettafel",
+      "destination": "/hanglamp-boven-ronde-eettafel",
+      "permanent": true
+    },
+    {
+      "source": "/grote-rotan-hanglamp",
+      "destination": "/rotan-hanglamp",
+      "permanent": true
+    },
+    {
+      "source": "/2700k-warm-wit",
+      "destination": "/kleurtemperatuur",
+      "permanent": true
+    },
+    {
+      "source": "/watt-naar-lumen",
+      "destination": "/lumen-en-lichtkleur",
+      "permanent": true
+    },
+    {
       "source": "/go/:path*",
       "destination": "https://www.meerdanlicht.nl/:path*?utm_source=sfeerlichtgids&utm_medium=affiliate&utm_campaign=hanglamp-eettafel",
       "permanent": false

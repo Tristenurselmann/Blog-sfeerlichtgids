@@ -45,8 +45,6 @@
    "op_voorraad": true,
    "paginas": [
     "grote-hanglamp-eettafel.html",
-    "hanglamp-boven-ovale-eettafel.html",
-    "hanglamp-boven-vierkante-eettafel.html",
     "houten-hanglamp-eettafel.html"
    ]
   },
@@ -77,7 +75,6 @@
    "paginas": [
     "balk-hanglamp-eettafel.html",
     "beste-hanglamp-eettafel.html",
-    "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-merken-vergelijken.html",
     "hanglampen-boven-lange-eettafel.html",
@@ -127,14 +124,14 @@
    "paginas": [
     "balk-hanglamp-eettafel.html",
     "hanglamp-boven-de-eettafel.html",
-    "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-eettafel-open-keuken.html",
     "hanglamp-merken-vergelijken.html",
     "hanglampen-boven-lange-eettafel.html",
     "lighto-nala-vs-elin.html",
     "rookglas-hanglamp-eettafel.html",
-    "rookglas-hanglamp.html"
+    "rookglas-hanglamp.html",
+    "hanglamp-boven-ronde-eettafel.html"
    ]
   },
   "hanglamp-cafe-zwart-met-opaal-glas-20cm-evie": {
@@ -175,16 +172,14 @@
    "paginas": [
     "beste-hanglamp-eettafel.html",
     "grote-hanglamp-eettafel.html",
-    "grote-rotan-hanglamp.html",
     "hanglamp-boven-de-eettafel.html",
-    "hanglamp-boven-ovale-eettafel.html",
     "hanglamp-boven-ronde-eettafel.html",
-    "hanglamp-boven-vierkante-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-merken-vergelijken.html",
     "japandi-hanglamp-eettafel.html",
     "lighto-eclipse-rotan-hanglamp-review.html",
-    "rotan-hanglamp-eettafel.html"
+    "rotan-hanglamp-eettafel.html",
+    "rotan-hanglamp.html"
    ]
   },
   "hanglamp-rotan-vana-60cm": {
@@ -194,7 +189,6 @@
    "op_voorraad": true,
    "paginas": [
     "grote-hanglamp-eettafel.html",
-    "grote-rotan-hanglamp.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "japandi-hanglamp-eettafel.html",
     "rotan-hanglamp.html"
@@ -219,7 +213,6 @@
    "prijs": 34.95,
    "op_voorraad": true,
    "paginas": [
-    "grote-rotan-hanglamp.html",
     "hanglamp-boven-de-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-slaapkamer.html",
@@ -291,7 +284,6 @@
    "op_voorraad": true,
    "paginas": [
     "hanglamp-boven-ronde-eettafel.html",
-    "hanglamp-boven-vierkante-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-merken-vergelijken.html",
     "landelijke-hanglamp-eettafel.html",
@@ -307,7 +299,6 @@
     "beste-hanglamp-eettafel.html",
     "glazen-hanglamp-eettafel.html",
     "hanglamp-boven-kleine-eettafel.html",
-    "hanglamp-boven-vierkante-eettafel.html",
     "hanglamp-eettafel-laag-plafond.html",
     "hanglamp-merken-vergelijken.html",
     "scandinavische-hanglamp-eettafel.html",
@@ -369,7 +360,6 @@
    "prijs": 89.95,
    "op_voorraad": false,
    "paginas": [
-    "hanglamp-boven-ronde-eettafel.html",
     "hanglamp-eettafel-onder-100-euro.html",
     "hanglamp-eettafel-open-keuken.html",
     "industriele-hanglamp-eettafel.html",
@@ -464,7 +454,6 @@
    "prijs": 39.95,
    "op_voorraad": true,
    "paginas": [
-    "grote-rotan-hanglamp.html",
     "hanglamp-woonkamer.html",
     "rotan-hanglamp.html",
     "verlichting-woonkamer.html"
@@ -659,7 +648,6 @@
    "prijs": 40.95,
    "op_voorraad": true,
    "paginas": [
-    "grote-rotan-hanglamp.html",
     "hanglamp-slaapkamer.html"
    ]
   },
@@ -1253,7 +1241,7 @@
    "prijs": 19.95,
    "op_voorraad": true,
    "paginas": [
-    "grote-rotan-hanglamp.html"
+    "rotan-hanglamp.html"
    ]
   },
   "hanglamp-rotan-cane-25cm": {
@@ -1335,7 +1323,7 @@
    "prijs": 89.95,
    "op_voorraad": true,
    "paginas": [
-    "grote-rotan-hanglamp.html"
+    "rotan-hanglamp.html"
    ]
   },
   "a60smd9we27": {
@@ -1345,8 +1333,7 @@
    "op_voorraad": true,
    "paginas": [
     "hoeveel-lumen-per-kamer.html",
-    "lumen-en-lichtkleur.html",
-    "watt-naar-lumen.html"
+    "lumen-en-lichtkleur.html"
    ]
   },
   "300126": {
@@ -1356,8 +1343,7 @@
    "op_voorraad": true,
    "paginas": [
     "hoeveel-lumen-per-kamer.html",
-    "lumen-en-lichtkleur.html",
-    "watt-naar-lumen.html"
+    "lumen-en-lichtkleur.html"
    ]
   },
   "302114": {
@@ -1365,9 +1351,7 @@
    "naam": "Lighto LED-kogellamp E27, 5 W, 400 lumen",
    "prijs": 2.25,
    "op_voorraad": true,
-   "paginas": [
-    "watt-naar-lumen.html"
-   ]
+   "paginas": []
   },
   "g1254wcldime27": {
    "sku": "G1254WcldimE27",
@@ -1384,9 +1368,7 @@
    "prijs": 2.55,
    "op_voorraad": true,
    "paginas": [
-    "2700k-warm-wit.html",
-    "kleurtemperatuur.html",
-    "watt-naar-lumen.html"
+    "kleurtemperatuur.html"
    ]
   },
   "302116": {
@@ -1404,7 +1386,6 @@
    "prijs": 17.95,
    "op_voorraad": true,
    "paginas": [
-    "2700k-warm-wit.html",
     "kleurtemperatuur.html",
     "lumen-en-lichtkleur.html"
    ]
@@ -1415,7 +1396,6 @@
    "prijs": 4.89,
    "op_voorraad": true,
    "paginas": [
-    "2700k-warm-wit.html",
     "kleurtemperatuur.html"
    ]
   },
